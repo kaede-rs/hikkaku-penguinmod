@@ -1,13 +1,13 @@
-<img src="https://raw.githubusercontent.com/pnsk-lab/hikkaku/refs/heads/main/docs/assets/logo.svg" alt="Hikkaku Logo" width="128" height="128" align="right" />
+<img src="https://raw.githubusercontent.com/kaede-rs/hikkaku-penguinmod/refs/heads/main/docs/assets/logo.svg" alt="Hikkaku Logo" width="128" height="128" align="right" />
 
 
 # Hikkaku
 
+[![CI](https://github.com/kaede-rs/hikkaku-penguinmod/actions/workflows/ci.yml/badge.svg)](https://github.com/kaede-rs/hikkaku-penguinmod/actions/workflows/ci.yml) [![Fork of pnsk-lab/hikkaku](https://img.shields.io/badge/fork-pnsk--lab%2Fhikkaku-blue)](https://github.com/pnsk-lab/hikkaku)
+
 > **Fork:** PenguinMod-target fork. See [../../PENGUINMOD.md](../../PENGUINMOD.md).
 
-[PenguinMod fork notes](../../PENGUINMOD.md) | [Upstream Docs](https://pnsk-lab.github.io/hikkaku/) | [Upstream Playground](https://pnsk-lab.github.io/playground/)
-
-_This is a fork: the npm/codecov badges and the docs/playground above belong to [upstream Hikkaku](https://github.com/pnsk-lab/hikkaku), not to this fork. PenguinMod-specific behavior is documented in [PENGUINMOD.md](../../PENGUINMOD.md) only._
+[PenguinMod docs](../../PENGUINMOD.md) | [PenguinMod editor](https://studio.penguinmod.com/) | [Upstream Hikkaku](https://github.com/pnsk-lab/hikkaku)
 
 Scratch with TypeScript.
 
