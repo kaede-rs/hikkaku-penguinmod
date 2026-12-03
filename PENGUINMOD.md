@@ -74,6 +74,40 @@ Runnable example: `examples/penguinmod-simple/`
 (`bun install` at the repo root, then `bun run --cwd examples/penguinmod-simple build`
 emits `dist/project.pmp`).
 
+## Following upstream
+
+Upstream is active (last checked 2026-12-02). The PenguinMod changes are
+mostly additive, so rebase onto upstream instead of merging:
+
+```bash
+git fetch upstream
+git rebase upstream/main
+bun install
+bun fmt
+bun check
+bun typecheck # needs the MoonBit toolchain pinned in .github/workflows/ci.yml
+bun run --cwd packages/hikkaku test
+bun run --cwd packages/testing test
+bun run --cwd packages/moonscratch test
+```
+
+Conflicts usually land in `packages/hikkaku/src/core/project.ts`,
+`src/core/pack.ts`, `src/vite/index.ts`, and `src/blocks/index.ts`. Keep the
+upstream structure and re-apply the `target: 'penguinmod'` branches rather
+than moving the fork's code around.
+
+If upstream changes core blocks, opcodes, or an extension `getInfo()`,
+regenerate the block files (the scripts read a local `~/workspace/pm-src`
+dump; see `scripts/penguinmod-gen/README.md`):
+
+```bash
+python3 scripts/penguinmod-gen/parse_defs.py
+python3 scripts/penguinmod-gen/gen_core.py
+python3 scripts/penguinmod-gen/parse_ext.py
+python3 scripts/penguinmod-gen/gen_ext.py
+bun run ref:build
+```
+
 ## Verification status (2026-12-03)
 
 - Unit/serialization tests cover the PenguinMod core: `meta.vm`,
