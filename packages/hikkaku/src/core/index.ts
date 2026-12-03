@@ -1,4 +1,5 @@
 export * from './block-helper'
 export * from './composer'
+export * from './pack'
 export * from './project'
 export * from './types'
