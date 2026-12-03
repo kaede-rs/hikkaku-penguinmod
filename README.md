@@ -3,9 +3,11 @@
 
 # Hikkaku
 
-[![NPM Version](https://img.shields.io/npm/v/hikkaku)](https://www.npmjs.com/package/hikkaku) [![codecov](https://codecov.io/gh/pnsk-lab/hikkaku/graph/badge.svg)](https://codecov.io/gh/pnsk-lab/hikkaku)
+> **Fork:** this repository is a PenguinMod-target fork of upstream Hikkaku. See [PENGUINMOD.md](./PENGUINMOD.md) for what changes (`target: 'penguinmod'`, `.pmp` output, PenguinMod-only blocks).
 
-[Docs](https://pnsk-lab.github.io/hikkaku/) | [Playground](https://pnsk-lab.github.io/playground/)
+[PenguinMod fork notes](./PENGUINMOD.md) | [Upstream Docs](https://pnsk-lab.github.io/hikkaku/) | [Upstream Playground](https://pnsk-lab.github.io/playground/)
+
+_This is a fork: the npm/codecov badges and the docs/playground above belong to [upstream Hikkaku](https://github.com/pnsk-lab/hikkaku), not to this fork. PenguinMod-specific behavior is documented in [PENGUINMOD.md](./PENGUINMOD.md) only._
 
 Scratch with TypeScript.
 

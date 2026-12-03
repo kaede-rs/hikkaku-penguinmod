@@ -4,6 +4,7 @@ Package scope: `packages/hikkaku/**`
 
 - Public entrypoints are managed by `package.json` exports and `src/index.ts` plus `src/{assets,blocks,client,vite}/index.ts`.
 - Keep block APIs grouped by domain files under `src/blocks/` and keep core compiler logic under `src/core/`.
+- PenguinMod support: `src/blocks/penguinmod.ts` (PenguinMod-only blocks, opcodes verified against PenguinMod-Vm), `Project({ target: 'penguinmod' })` + `registerExtension` in `src/core/project.ts`, and `packProject` in `src/core/pack.ts` (.sb3/.pmp zip packing). See `../../PENGUINMOD.md`.
 - Run `bun run typecheck` after TypeScript API changes; run `bun run build` when build output behavior changes.
 - When exports, entrypoints, or package boundaries change, update this file and `README.md` in the same change.
 
