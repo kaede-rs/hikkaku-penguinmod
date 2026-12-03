@@ -8,21 +8,45 @@ import type { ModuleRunner } from 'vite/module-runner'
 import type { Project } from '../core'
 import { pluginScratchImport } from './plugin-scratch-import.ts'
 
-const BASE_URL = 'https://scratchfoundation.github.io/scratch-gui/'
-
 const VIRTUAL_MODULE_IDS = {
   project: '/@virtual/hikkaku-project',
 } as const
 
+export const EDITOR_BASE_URLS = {
+  scratch: 'https://scratchfoundation.github.io/scratch-gui/',
+  penguinmod: 'https://studio.penguinmod.com/',
+} as const
+
+export type HikkakuEditor = keyof typeof EDITOR_BASE_URLS
+
 export interface HikkakuViteInit {
   entry: string
+  /**
+   * Project file to emit on build. Default: 'sb3'.
+   * 'pmp' emits a PenguinMod project file (same zip container, .pmp name).
+   * Pair it with `new Project({ target: 'penguinmod' })` in the entry.
+   */
+  format?: 'sb3' | 'pmp'
+  /**
+   * Editor served by the dev preview. Default: 'penguinmod' when
+   * `format: 'pmp'`, otherwise 'scratch'. The PenguinMod editor is the
+   * TurboWarp-based GUI at studio.penguinmod.com; its VM and block set
+   * match the .pmp output, unlike the vanilla Scratch GUI.
+   */
+  editor?: HikkakuEditor
 }
+
+/** Resolve which editor the dev preview serves for this config. */
+export const resolveEditor = (init: HikkakuViteInit): HikkakuEditor =>
+  init.editor ?? (init.format === 'pmp' ? 'penguinmod' : 'scratch')
 
 interface BuildAssetEmitter {
   emitBuildAssets?: (outputDir: string) => Promise<void>
 }
 
 export default function hikkaku(init: HikkakuViteInit): PluginOption {
+  const editor = resolveEditor(init)
+  const baseUrl = EDITOR_BASE_URLS[editor]
   let runner: ModuleRunner | null = null
   let additionalAssets = new Map<string, Uint8Array>()
   const assetCache = new Map<string, Uint8Array | false>()
@@ -66,7 +90,7 @@ export default function hikkaku(init: HikkakuViteInit): PluginOption {
               p.name === 'vite-plugin-turbowarp-packager',
           ) as Plugin | undefined
           pluginPackager?.api.setEntry(
-            path.join(process.cwd(), 'dist', 'project.sb3'),
+            path.join(process.cwd(), 'dist', `project.${init.format ?? 'sb3'}`),
           )
         }
 
@@ -146,8 +170,8 @@ export default function hikkaku(init: HikkakuViteInit): PluginOption {
 
         this.emitFile({
           type: 'asset',
-          fileName: 'project.sb3',
-          name: 'project.sb3',
+          fileName: `project.${init.format ?? 'sb3'}`,
+          name: `project.${init.format ?? 'sb3'}`,
           source: zipData,
         })
         this.emitFile({
@@ -293,15 +317,18 @@ export default function hikkaku(init: HikkakuViteInit): PluginOption {
 
           // プロキシサーバー用
           if (req.url === '/') {
-            const html = (await fetch(BASE_URL).then((res) => res.text()))
-              .replace(
-                'gui.js',
-                'https://scratchfoundation.github.io/scratch-gui/gui.js',
-              )
-              .replace(
-                '</head>',
-                '<script src="/@vite/client" type="module"></script><script type="module" src="/@virtual/hikkaku-client"></script></head>',
-              )
+            const fetched = await fetch(baseUrl).then((res) => res.text())
+            const html = (
+              editor === 'scratch'
+                ? fetched.replace(
+                    'gui.js',
+                    'https://scratchfoundation.github.io/scratch-gui/gui.js',
+                  )
+                : fetched
+            ).replace(
+              '</head>',
+              '<script src="/@vite/client" type="module"></script><script type="module" src="/@virtual/hikkaku-client"></script></head>',
+            )
             res.setHeader('Content-Type', 'text/html')
             res.end(html)
             return
@@ -313,10 +340,15 @@ export default function hikkaku(init: HikkakuViteInit): PluginOption {
             req.url?.startsWith('/svgs') ||
             req.url?.startsWith('/images/') ||
             req.url?.startsWith('/session/') ||
+            req.url?.startsWith('/chunks/') ||
+            req.url?.startsWith('/libraries/') ||
+            req.url?.startsWith('/assets/') ||
+            req.url?.startsWith('/penguinmod.github.io/') ||
+            req.url === '/manifest.webmanifest' ||
             req.url === '/common.css' ||
             req.url === '/projects.css'
           ) {
-            const url = new URL(req.url.slice(1), BASE_URL)
+            const url = new URL(req.url.slice(1), baseUrl)
             const response = await fetch(url.toString())
             if (!response.ok) {
               res.statusCode = response.status
