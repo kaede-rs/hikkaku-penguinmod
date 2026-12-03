@@ -1,0 +1,1784 @@
+[
+  {
+    "opcode": "control_backToGreenFlag",
+    "name": "backToGreenFlag",
+    "source": "vm",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "control_case",
+    "name": "caseBlock",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "CONDITION"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      }
+    ]
+  },
+  {
+    "opcode": "control_case_next",
+    "name": "caseNext",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "CONDITION"
+      }
+    ]
+  },
+  {
+    "opcode": "control_delete_clones_of",
+    "name": "deleteClonesOf",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "CLONE_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "control_error",
+    "name": "errorValue",
+    "source": "blocks",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "control_exitCase",
+    "name": "exitCase",
+    "source": "blocks",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "control_from_to",
+    "name": "fromTo",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SHADOW"
+      },
+      {
+        "type": "input_value",
+        "name": "FROM"
+      },
+      {
+        "type": "input_value",
+        "name": "TO"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      }
+    ]
+  },
+  {
+    "opcode": "control_from_to_index",
+    "name": "fromToIndex",
+    "source": "blocks",
+    "kind": "reporter<HikkakuNumber>",
+    "args": []
+  },
+  {
+    "opcode": "control_if_return_else_return",
+    "name": "ifReturnElseReturn",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber | HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "boolean"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT2"
+      }
+    ]
+  },
+  {
+    "opcode": "control_is_clone",
+    "name": "isClone",
+    "source": "blocks",
+    "kind": "reporter<HikkakuBool>",
+    "args": []
+  },
+  {
+    "opcode": "control_javascript_command",
+    "name": "javascriptCommand",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "JS"
+      }
+    ]
+  },
+  {
+    "opcode": "control_new_script",
+    "name": "newScript",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      }
+    ]
+  },
+  {
+    "opcode": "control_run_as_sprite",
+    "name": "runAsSprite",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "RUN_AS_OPTION"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      }
+    ]
+  },
+  {
+    "opcode": "control_set_counter",
+    "name": "setCounter",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      }
+    ]
+  },
+  {
+    "opcode": "control_stop_sprite",
+    "name": "stopSprite",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "STOP_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "control_switch",
+    "name": "switchBlock",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "CONDITION"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      }
+    ]
+  },
+  {
+    "opcode": "control_switch_default",
+    "name": "switchDefault",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "CONDITION"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK1"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK2"
+      }
+    ]
+  },
+  {
+    "opcode": "control_throw_error",
+    "name": "throwError",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ERROR"
+      }
+    ]
+  },
+  {
+    "opcode": "control_try_catch",
+    "name": "tryCatch",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK2"
+      }
+    ]
+  },
+  {
+    "opcode": "data_amountinlist",
+    "name": "amountinlist",
+    "source": "blocks",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      },
+      {
+        "type": "field_variable",
+        "name": "LIST"
+      }
+    ]
+  },
+  {
+    "opcode": "data_arraylist",
+    "name": "arraylist",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      },
+      {
+        "type": "field_variable",
+        "name": "LIST"
+      }
+    ]
+  },
+  {
+    "opcode": "data_filterlist",
+    "name": "filterlist",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_variable",
+        "name": "LIST"
+      },
+      {
+        "type": "input_value",
+        "name": "INDEX"
+      },
+      {
+        "type": "input_value",
+        "name": "ITEM"
+      },
+      {
+        "type": "input_value",
+        "name": "BOOL"
+      }
+    ]
+  },
+  {
+    "opcode": "data_filterlistindex",
+    "name": "filterlistindex",
+    "source": "blocks",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "data_filterlistitem",
+    "name": "filterlistitem",
+    "source": "blocks",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "data_listarray",
+    "name": "listarray",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "field_variable",
+        "name": "LIST"
+      }
+    ]
+  },
+  {
+    "opcode": "data_listforeachitem",
+    "name": "listforeachitem",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_variable",
+        "name": "LIST"
+      },
+      {
+        "type": "field_variable",
+        "name": "VARIABLE"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      }
+    ]
+  },
+  {
+    "opcode": "data_listforeachnum",
+    "name": "listforeachnum",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_variable",
+        "name": "LIST"
+      },
+      {
+        "type": "field_variable",
+        "name": "VARIABLE"
+      },
+      {
+        "type": "input_statement",
+        "name": "SUBSTACK"
+      }
+    ]
+  },
+  {
+    "opcode": "data_listindexall",
+    "name": "listindexall",
+    "source": "blocks",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "field_numberdropdown",
+        "name": "INDEX"
+      }
+    ]
+  },
+  {
+    "opcode": "data_listindexrandom",
+    "name": "listindexrandom",
+    "source": "blocks",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "field_numberdropdown",
+        "name": "INDEX"
+      }
+    ]
+  },
+  {
+    "opcode": "data_shiftlist",
+    "name": "shiftlist",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_variable",
+        "name": "LIST"
+      },
+      {
+        "type": "input_value",
+        "name": "INDEX"
+      }
+    ]
+  },
+  {
+    "opcode": "event_always",
+    "name": "always",
+    "source": "vm",
+    "kind": "hat",
+    "args": []
+  },
+  {
+    "opcode": "event_whenanything",
+    "name": "whenanything",
+    "source": "vm",
+    "kind": "hat",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ANYTHING"
+      }
+    ]
+  },
+  {
+    "opcode": "event_whenjavascript",
+    "name": "whenjavascript",
+    "source": "vm",
+    "kind": "hat",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "JS"
+      }
+    ]
+  },
+  {
+    "opcode": "event_whenkeyhit",
+    "name": "whenkeyhit",
+    "source": "vm",
+    "kind": "hat",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "KEY_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "event_whenmousescrolled",
+    "name": "whenmousescrolled",
+    "source": "vm",
+    "kind": "hat",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "KEY_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "event_whenstopclicked",
+    "name": "whenstopclicked",
+    "source": "vm",
+    "kind": "hat",
+    "args": []
+  },
+  {
+    "opcode": "looks_changeStretch",
+    "name": "changeStretch",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "X"
+      },
+      {
+        "type": "input_value",
+        "name": "Y"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_changeVisibilityOfSprite",
+    "name": "changeVisibilityOfSprite",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "VISIBLE_TYPE"
+      },
+      {
+        "type": "input_value",
+        "name": "VISIBLE_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_changeVisibilityOfSpriteHide",
+    "name": "changeVisibilityOfSpriteHide",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "VISIBLE_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_changeVisibilityOfSpriteShow",
+    "name": "changeVisibilityOfSpriteShow",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "VISIBLE_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_changestretchby",
+    "name": "changestretchby",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "CHANGE"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_getEffectValue",
+    "name": "getEffectValue",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "EFFECT"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_getOtherSpriteVisible",
+    "name": "getOtherSpriteVisible",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "VISIBLE_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_getSpriteVisible",
+    "name": "getSpriteVisible",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": []
+  },
+  {
+    "opcode": "looks_getinputofcostume",
+    "name": "getinputofcostume",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "INPUT"
+      },
+      {
+        "type": "input_value",
+        "name": "COSTUME"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_goTargetLayer",
+    "name": "goTargetLayer",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "FORWARD_BACKWARD"
+      },
+      {
+        "type": "input_value",
+        "name": "VISIBLE_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_hideallsprites",
+    "name": "hideallsprites",
+    "source": "blocks",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "looks_layersGetLayer",
+    "name": "layersGetLayer",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": []
+  },
+  {
+    "opcode": "looks_layersSetLayer",
+    "name": "layersSetLayer",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "NUM"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_previousbackdrop",
+    "name": "previousbackdrop",
+    "source": "vm",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "looks_previouscostume",
+    "name": "previouscostume",
+    "source": "vm",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "looks_sayHeight",
+    "name": "sayHeight",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "looks_sayWidth",
+    "name": "sayWidth",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "looks_setColor",
+    "name": "setColor",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "prop"
+      },
+      {
+        "type": "input_value",
+        "name": "color"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_setFont",
+    "name": "setFont",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "font"
+      },
+      {
+        "type": "input_value",
+        "name": "size"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_setShape",
+    "name": "setShape",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "prop"
+      },
+      {
+        "type": "input_value",
+        "name": "color"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_setStretch",
+    "name": "setStretch",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "X"
+      },
+      {
+        "type": "input_value",
+        "name": "Y"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_setTintColor",
+    "name": "setTintColor",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "color"
+      }
+    ]
+  },
+  {
+    "opcode": "looks_stoptalking",
+    "name": "stoptalking",
+    "source": "vm",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "looks_stretchGetX",
+    "name": "stretchGetX",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "looks_stretchGetY",
+    "name": "stretchGetY",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "looks_tintColor",
+    "name": "tintColor",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "motion_align_scene",
+    "name": "alignScene",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "ALIGNMENT"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_changebyxy",
+    "name": "changebyxy",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "DX"
+      },
+      {
+        "type": "input_value",
+        "name": "DY"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_glidedirectionstepsinseconds",
+    "name": "glidedirectionstepsinseconds",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "STEPS"
+      },
+      {
+        "type": "field_dropdown",
+        "name": "DIRECTION"
+      },
+      {
+        "type": "input_value",
+        "name": "SECS"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_ifonspritebounce",
+    "name": "ifonspritebounce",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SPRITE"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_ifonxybounce",
+    "name": "ifonxybounce",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "X"
+      },
+      {
+        "type": "input_value",
+        "name": "Y"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_move_sprite_to_scene_side",
+    "name": "moveSpriteToSceneSide",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "ALIGNMENT"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_moveupdownsteps",
+    "name": "moveupdownsteps",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "DIRECTION"
+      },
+      {
+        "type": "input_value",
+        "name": "STEPS"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_pointinrandomdirection",
+    "name": "pointinrandomdirection",
+    "source": "vm",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "motion_scroll_right",
+    "name": "scrollRight",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "DISTANCE"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_scroll_up",
+    "name": "scrollUp",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "DISTANCE"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_turnleftaroundxy",
+    "name": "turnleftaroundxy",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "DEGREES"
+      },
+      {
+        "type": "input_value",
+        "name": "X"
+      },
+      {
+        "type": "input_value",
+        "name": "Y"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_turnrightaroundxy",
+    "name": "turnrightaroundxy",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "DEGREES"
+      },
+      {
+        "type": "input_value",
+        "name": "X"
+      },
+      {
+        "type": "input_value",
+        "name": "Y"
+      }
+    ]
+  },
+  {
+    "opcode": "motion_xscroll",
+    "name": "xscroll",
+    "source": "blocks",
+    "kind": "reporter<HikkakuNumber>",
+    "args": []
+  },
+  {
+    "opcode": "motion_yscroll",
+    "name": "yscroll",
+    "source": "blocks",
+    "kind": "reporter<HikkakuNumber>",
+    "args": []
+  },
+  {
+    "opcode": "operator_advMath",
+    "name": "advMath",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ONE"
+      },
+      {
+        "type": "field_dropdown",
+        "name": "OPTION"
+      },
+      {
+        "type": "input_value",
+        "name": "TWO"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_advMathExpanded",
+    "name": "advMathExpanded",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ONE"
+      },
+      {
+        "type": "input_value",
+        "name": "TWO"
+      },
+      {
+        "type": "field_dropdown",
+        "name": "OPTION"
+      },
+      {
+        "type": "input_value",
+        "name": "THREE"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_advlog",
+    "name": "advlog",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "NUM1"
+      },
+      {
+        "type": "input_value",
+        "name": "NUM2"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_boolify",
+    "name": "boolify",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ONE"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_character_to_code",
+    "name": "characterToCode",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ONE"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_code_to_character",
+    "name": "codeToCharacter",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ONE"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_countAppearTimes",
+    "name": "countAppearTimes",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT2"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_getLettersFromIndexToIndexInText",
+    "name": "getLettersFromIndexToIndexInText",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "INDEX1"
+      },
+      {
+        "type": "input_value",
+        "name": "INDEX2"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_indexOfTextInText",
+    "name": "indexOfTextInText",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT2"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_javascript_boolean",
+    "name": "javascriptBoolean",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "JS"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_javascript_output",
+    "name": "javascriptOutput",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "JS"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_lastIndexOfTextInText",
+    "name": "lastIndexOfTextInText",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT2"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_readLineInMultilineText",
+    "name": "readLineInMultilineText",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "LINE"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_regexmatch",
+    "name": "regexmatch",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "text"
+      },
+      {
+        "type": "input_value",
+        "name": "reg"
+      },
+      {
+        "type": "input_value",
+        "name": "regrule"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_stringify",
+    "name": "stringify",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ONE"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_textIncludesLetterFrom",
+    "name": "textIncludesLetterFrom",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT2"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_textStartsOrEndsWith",
+    "name": "textStartsOrEndsWith",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      },
+      {
+        "type": "field_dropdown",
+        "name": "OPTION"
+      },
+      {
+        "type": "input_value",
+        "name": "TEXT2"
+      }
+    ]
+  },
+  {
+    "opcode": "operator_toUpperLowerCase",
+    "name": "toUpperLowerCase",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT"
+      },
+      {
+        "type": "field_dropdown",
+        "name": "OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "procedures_definition_return",
+    "name": "definitionReturn",
+    "source": "blocks",
+    "kind": "hat",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "custom_block"
+      }
+    ]
+  },
+  {
+    "opcode": "procedures_return",
+    "name": "returnBlock",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "return"
+      }
+    ]
+  },
+  {
+    "opcode": "procedures_set",
+    "name": "set",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "PARAM"
+      },
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_directionTo",
+    "name": "directionTo",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "x2"
+      },
+      {
+        "type": "input_value",
+        "name": "y2"
+      },
+      {
+        "type": "input_value",
+        "name": "x1"
+      },
+      {
+        "type": "input_value",
+        "name": "y1"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_distanceTo",
+    "name": "sensingDistanceTo",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "x1"
+      },
+      {
+        "type": "input_value",
+        "name": "y1"
+      },
+      {
+        "type": "input_value",
+        "name": "x2"
+      },
+      {
+        "type": "input_value",
+        "name": "y2"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_fingerdown",
+    "name": "fingerdown",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "FINGER_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_fingertapped",
+    "name": "fingertapped",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "FINGER_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_fingerx",
+    "name": "fingerx",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "FINGER_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_fingery",
+    "name": "fingery",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "FINGER_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_getbrowser",
+    "name": "getbrowser",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_getclipboard",
+    "name": "getclipboard",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_getdragmode",
+    "name": "getdragmode",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_getoperatingsystem",
+    "name": "getoperatingsystem",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_getspritewithattrib",
+    "name": "getspritewithattrib",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "var"
+      },
+      {
+        "type": "input_value",
+        "name": "val"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_geturl",
+    "name": "geturl",
+    "source": "vm",
+    "kind": "reporter<HikkakuString>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_getxyoftouchingsprite",
+    "name": "getxyoftouchingsprite",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "XY"
+      },
+      {
+        "type": "input_value",
+        "name": "SPRITE"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_isUpperCase",
+    "name": "isUpperCase",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "text"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_keyhit",
+    "name": "keyhit",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "KEY_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_loggedin",
+    "name": "loggedin",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_mobile",
+    "name": "mobile",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_mouseclicked",
+    "name": "mouseclicked",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": []
+  },
+  {
+    "opcode": "sensing_mousescrolling",
+    "name": "mousescrolling",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SCROLL_OPTION"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_objecttouchingclonesprite",
+    "name": "objecttouchingclonesprite",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "FULLTOUCHINGOBJECTMENU"
+      },
+      {
+        "type": "input_value",
+        "name": "SPRITETOUCHINGOBJECTMENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_objecttouchingobject",
+    "name": "objecttouchingobject",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "FULLTOUCHINGOBJECTMENU"
+      },
+      {
+        "type": "input_value",
+        "name": "SPRITETOUCHINGOBJECTMENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_regextest",
+    "name": "regextest",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "text"
+      },
+      {
+        "type": "input_value",
+        "name": "reg"
+      },
+      {
+        "type": "input_value",
+        "name": "regrule"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_set_of",
+    "name": "setOf",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "PROPERTY"
+      },
+      {
+        "type": "input_value",
+        "name": "OBJECT"
+      },
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_setclipboard",
+    "name": "setclipboard",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "ITEM"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_thing_has_number",
+    "name": "thingHasNumber",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_thing_has_text",
+    "name": "thingHasText",
+    "source": "blocks",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_thing_is_number",
+    "name": "thingIsNumber",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_thing_is_text",
+    "name": "thingIsText",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "TEXT1"
+      }
+    ]
+  },
+  {
+    "opcode": "sensing_userid",
+    "name": "userid",
+    "source": "blocks",
+    "kind": "reporter<HikkakuNumber>",
+    "args": []
+  },
+  {
+    "opcode": "sound_getEffectValue",
+    "name": "soundGetEffectValue",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "field_dropdown",
+        "name": "EFFECT"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_getLength",
+    "name": "getLength",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_getSoundVolume",
+    "name": "getSoundVolume",
+    "source": "vm",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_getTimePosition",
+    "name": "getTimePosition",
+    "source": "blocks",
+    "kind": "reporter<HikkakuNumber>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_isSoundPlaying",
+    "name": "isSoundPlaying",
+    "source": "vm",
+    "kind": "reporter<HikkakuBool>",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_pause",
+    "name": "pause",
+    "source": "blocks",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_pauseallsounds",
+    "name": "pauseallsounds",
+    "source": "blocks",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "sound_play_at_seconds",
+    "name": "playAtSeconds",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      },
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_play_at_seconds_until_done",
+    "name": "playAtSecondsUntilDone",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      },
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_playallsounds",
+    "name": "playallsounds",
+    "source": "vm",
+    "kind": "statement",
+    "args": []
+  },
+  {
+    "opcode": "sound_set_stop_fadeout_to",
+    "name": "setStopFadeoutTo",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "VALUE"
+      },
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      }
+    ]
+  },
+  {
+    "opcode": "sound_stop",
+    "name": "soundStop",
+    "source": "vm",
+    "kind": "statement",
+    "args": [
+      {
+        "type": "input_value",
+        "name": "SOUND_MENU"
+      }
+    ]
+  }
+]
