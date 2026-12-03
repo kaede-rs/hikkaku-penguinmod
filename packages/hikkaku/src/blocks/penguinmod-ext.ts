@@ -18,6 +18,8 @@ import type {
 // Vanilla Scratch extensions that hikkaku already ships (music, pen,
 // text2speech, translate, videoSensing) are not duplicated here.
 // Menu arguments are passed as menu shadow blocks via menuInput.
+// Doc comments show the serialized opcode as `extension_opcode`; menu
+// arguments list their accepted menu values after an em dash.
 
 type Num = PrimitiveSource<HikkakuNumber>
 type Str = PrimitiveSource<HikkakuString>
@@ -39,13 +41,13 @@ const menuShadow = (
   })
 
 // ---- Extension: DTcameracontrols (dt_cameracontrols/index.js) ----
-/** [DTcameracontrols] moveSteps */
+/** `DTcameracontrols_moveSteps` */
 export const dTcameracontrolsMoveSteps = (val: Num) => {
   return block('DTcameracontrols_moveSteps', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] rotateCW */
+/** `DTcameracontrols_rotateCW` */
 export const dTcameracontrolsRotateCW = (image: Str, val: Num) => {
   return block('DTcameracontrols_rotateCW', {
     inputs: {
@@ -54,7 +56,7 @@ export const dTcameracontrolsRotateCW = (image: Str, val: Num) => {
     },
   })
 }
-/** [DTcameracontrols] rotateCCW */
+/** `DTcameracontrols_rotateCCW` */
 export const dTcameracontrolsRotateCCW = (image: Str, val: Num) => {
   return block('DTcameracontrols_rotateCCW', {
     inputs: {
@@ -63,7 +65,7 @@ export const dTcameracontrolsRotateCCW = (image: Str, val: Num) => {
     },
   })
 }
-/** [DTcameracontrols] goTo */
+/** `DTcameracontrols_goTo` */
 export const dTcameracontrolsGoTo = (sprite: Str) => {
   return block('DTcameracontrols_goTo', {
     inputs: {
@@ -73,7 +75,7 @@ export const dTcameracontrolsGoTo = (sprite: Str) => {
     },
   })
 }
-/** [DTcameracontrols] setBoth */
+/** `DTcameracontrols_setBoth` */
 export const dTcameracontrolsSetBoth = (x: Num, y: Num) => {
   return block('DTcameracontrols_setBoth', {
     inputs: {
@@ -82,13 +84,13 @@ export const dTcameracontrolsSetBoth = (x: Num, y: Num) => {
     },
   })
 }
-/** [DTcameracontrols] setDirection */
+/** `DTcameracontrols_setDirection` */
 export const dTcameracontrolsSetDirection = (val: Num) => {
   return block('DTcameracontrols_setDirection', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] pointTowards */
+/** `DTcameracontrols_pointTowards` */
 export const dTcameracontrolsPointTowards = (sprite: Str) => {
   return block('DTcameracontrols_pointTowards', {
     inputs: {
@@ -98,71 +100,71 @@ export const dTcameracontrolsPointTowards = (sprite: Str) => {
     },
   })
 }
-/** [DTcameracontrols] changeX */
+/** `DTcameracontrols_changeX` */
 export const dTcameracontrolsChangeX = (val: Num) => {
   return block('DTcameracontrols_changeX', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] setX */
+/** `DTcameracontrols_setX` */
 export const dTcameracontrolsSetX = (val: Num) => {
   return block('DTcameracontrols_setX', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] changeY */
+/** `DTcameracontrols_changeY` */
 export const dTcameracontrolsChangeY = (val: Num) => {
   return block('DTcameracontrols_changeY', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] setY */
+/** `DTcameracontrols_setY` */
 export const dTcameracontrolsSetY = (val: Num) => {
   return block('DTcameracontrols_setY', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] getX */
+/** `DTcameracontrols_getX` */
 export const dTcameracontrolsGetX = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('DTcameracontrols_getX', {})
 }
-/** [DTcameracontrols] getY */
+/** `DTcameracontrols_getY` */
 export const dTcameracontrolsGetY = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('DTcameracontrols_getY', {})
 }
-/** [DTcameracontrols] getDirection */
+/** `DTcameracontrols_getDirection` */
 export const dTcameracontrolsGetDirection = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'DTcameracontrols_getDirection',
     {},
   )
 }
-/** [DTcameracontrols] changeZoom */
+/** `DTcameracontrols_changeZoom` */
 export const dTcameracontrolsChangeZoom = (val: Num) => {
   return block('DTcameracontrols_changeZoom', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] setZoom */
+/** `DTcameracontrols_setZoom` */
 export const dTcameracontrolsSetZoom = (val: Num) => {
   return block('DTcameracontrols_setZoom', {
     inputs: { val: fromPrimitiveSource(InputType.Number, val, 0) },
   })
 }
-/** [DTcameracontrols] getZoom */
+/** `DTcameracontrols_getZoom` */
 export const dTcameracontrolsGetZoom = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'DTcameracontrols_getZoom',
     {},
   )
 }
-/** [DTcameracontrols] setCol */
+/** `DTcameracontrols_setCol` */
 export const dTcameracontrolsSetCol = (val: Str) => {
   return block('DTcameracontrols_setCol', {
     inputs: { val: fromPrimitiveSource(InputType.String, val, '') },
   })
 }
-/** [DTcameracontrols] getCol */
+/** `DTcameracontrols_getCol` */
 export const dTcameracontrolsGetCol = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'DTcameracontrols_getCol',
@@ -171,7 +173,7 @@ export const dTcameracontrolsGetCol = () => {
 }
 
 // ---- Extension: Gamepad (GamepadExtension/index.js) ----
-/** [Gamepad] gamepadConnected — menu values (pad: "any", "1", "2", "3", "4") */
+/** `Gamepad_gamepadConnected` — menu values (pad: "any", "1", "2", "3", "4") */
 export const gamepadGamepadConnected = (pad: Num) => {
   return valueBlock<HikkakuBool>('Gamepad_gamepadConnected', {
     inputs: {
@@ -181,7 +183,7 @@ export const gamepadGamepadConnected = (pad: Num) => {
     },
   })
 }
-/** [Gamepad] buttonDown — menu values (b: "any", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"; i: "any", "1", "2", "3", "4") */
+/** `Gamepad_buttonDown` — menu values (b: "any", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"; i: "any", "1", "2", "3", "4") */
 export const gamepadButtonDown = (b: Num, i: Num) => {
   return valueBlock<HikkakuBool>('Gamepad_buttonDown', {
     inputs: {
@@ -194,7 +196,7 @@ export const gamepadButtonDown = (b: Num, i: Num) => {
     },
   })
 }
-/** [Gamepad] buttonValue — menu values (b: "any", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"; i: "any", "1", "2", "3", "4") */
+/** `Gamepad_buttonValue` — menu values (b: "any", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"; i: "any", "1", "2", "3", "4") */
 export const gamepadButtonValue = (b: Num, i: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('Gamepad_buttonValue', {
     inputs: {
@@ -207,7 +209,7 @@ export const gamepadButtonValue = (b: Num, i: Num) => {
     },
   })
 }
-/** [Gamepad] axisValue — menu values (b: "1", "2", "3", "4"; i: "any", "1", "2", "3", "4") */
+/** `Gamepad_axisValue` — menu values (b: "1", "2", "3", "4"; i: "any", "1", "2", "3", "4") */
 export const gamepadAxisValue = (b: Num, i: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('Gamepad_axisValue', {
     inputs: {
@@ -220,7 +222,7 @@ export const gamepadAxisValue = (b: Num, i: Num) => {
     },
   })
 }
-/** [Gamepad] axisDirection — menu values (axis: "1", "3"; pad: "any", "1", "2", "3", "4") */
+/** `Gamepad_axisDirection` — menu values (axis: "1", "3"; pad: "any", "1", "2", "3", "4") */
 export const gamepadAxisDirection = (axis: Num, pad: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('Gamepad_axisDirection', {
     inputs: {
@@ -233,7 +235,7 @@ export const gamepadAxisDirection = (axis: Num, pad: Num) => {
     },
   })
 }
-/** [Gamepad] axisMagnitude — menu values (axis: "1", "3"; pad: "any", "1", "2", "3", "4") */
+/** `Gamepad_axisMagnitude` — menu values (axis: "1", "3"; pad: "any", "1", "2", "3", "4") */
 export const gamepadAxisMagnitude = (axis: Num, pad: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('Gamepad_axisMagnitude', {
     inputs: {
@@ -246,7 +248,7 @@ export const gamepadAxisMagnitude = (axis: Num, pad: Num) => {
     },
   })
 }
-/** [Gamepad] buttonPressedReleased — menu values (b: "press", "release"; pr: "press", "release"; i: "any", "1", "2", "3", "4") */
+/** `Gamepad_buttonPressedReleased` — menu values (b: "press", "release"; pr: "press", "release"; i: "any", "1", "2", "3", "4") */
 export const gamepadButtonPressedReleased = (
   b: Num,
   pr: Num,
@@ -270,7 +272,7 @@ export const gamepadButtonPressedReleased = (
   attachStack(res.id, stack)
   return res
 }
-/** [Gamepad] axisMoved — menu values (b: "any", "1", "2", "3", "4"; i: "any", "1", "2", "3", "4") */
+/** `Gamepad_axisMoved` — menu values (b: "any", "1", "2", "3", "4"; i: "any", "1", "2", "3", "4") */
 export const gamepadAxisMoved = (b: Num, i: Num, stack?: () => void) => {
   const res = block('Gamepad_axisMoved', {
     inputs: {
@@ -286,7 +288,7 @@ export const gamepadAxisMoved = (b: Num, i: Num, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [Gamepad] rumble — menu values (t: "any", "1", "2", "3", "4"; i: "any", "1", "2", "3", "4") */
+/** `Gamepad_rumble` — menu values (t: "any", "1", "2", "3", "4"; i: "any", "1", "2", "3", "4") */
 export const gamepadRumble = (s: Num, w: Num, t: Num, i: Num) => {
   return block('Gamepad_rumble', {
     inputs: {
@@ -303,18 +305,18 @@ export const gamepadRumble = (s: Num, w: Num, t: Num, i: Num) => {
 }
 
 // ---- Extension: JgFilesBlocks (jg_files/packager-friendly.js) ----
-/** [JgFilesBlocks] isFileReaderSupported */
+/** `JgFilesBlocks_isFileReaderSupported` */
 export const jgFilesBlocksIsFileReaderSupported = () => {
   return valueBlock<HikkakuBool>('JgFilesBlocks_isFileReaderSupported', {})
 }
-/** [JgFilesBlocks] askUserForFile */
+/** `JgFilesBlocks_askUserForFile` */
 export const jgFilesBlocksAskUserForFile = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'JgFilesBlocks_askUserForFile',
     {},
   )
 }
-/** [JgFilesBlocks] askUserForFileOfType */
+/** `JgFilesBlocks_askUserForFileOfType` */
 export const jgFilesBlocksAskUserForFileOfType = (fileType: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'JgFilesBlocks_askUserForFileOfType',
@@ -325,7 +327,7 @@ export const jgFilesBlocksAskUserForFileOfType = (fileType: Str) => {
     },
   )
 }
-/** [JgFilesBlocks] downloadFile */
+/** `JgFilesBlocks_downloadFile` */
 export const jgFilesBlocksDownloadFile = (fileContent: Str, fileName: Str) => {
   return block('JgFilesBlocks_downloadFile', {
     inputs: {
@@ -336,7 +338,7 @@ export const jgFilesBlocksDownloadFile = (fileContent: Str, fileName: Str) => {
 }
 
 // ---- Extension: JgPermissionBlocks (jg_permissions/index.js) ----
-/** [JgPermissionBlocks] requestPermission */
+/** `JgPermissionBlocks_requestPermission` */
 export const jgPermissionBlocksRequestPermission = (permission: Str) => {
   return valueBlock<HikkakuBool>('JgPermissionBlocks_requestPermission', {
     inputs: {
@@ -351,7 +353,7 @@ export const jgPermissionBlocksRequestPermission = (permission: Str) => {
     },
   })
 }
-/** [JgPermissionBlocks] requestPermission2 */
+/** `JgPermissionBlocks_requestPermission2` */
 export const jgPermissionBlocksRequestPermission2 = (permission: Str) => {
   return valueBlock<HikkakuBool>('JgPermissionBlocks_requestPermission2', {
     inputs: {
@@ -366,11 +368,11 @@ export const jgPermissionBlocksRequestPermission2 = (permission: Str) => {
     },
   })
 }
-/** [JgPermissionBlocks] requestAllPermission */
+/** `JgPermissionBlocks_requestAllPermission` */
 export const jgPermissionBlocksRequestAllPermission = () => {
   return valueBlock<HikkakuBool>('JgPermissionBlocks_requestAllPermission', {})
 }
-/** [JgPermissionBlocks] requestSitePermission */
+/** `JgPermissionBlocks_requestSitePermission` */
 export const jgPermissionBlocksRequestSitePermission = (url: Str) => {
   return valueBlock<HikkakuBool>('JgPermissionBlocks_requestSitePermission', {
     inputs: { URL: fromPrimitiveSource(InputType.String, url, '') },
@@ -378,49 +380,49 @@ export const jgPermissionBlocksRequestSitePermission = (url: Str) => {
 }
 
 // ---- Extension: SPjavascriptV2 (sp_javascriptV2/index.js) ----
-/** [SPjavascriptV2] toggleSandbox */
+/** `SPjavascriptV2_toggleSandbox` */
 export const sPjavascriptV2ToggleSandbox = () => {
   return block('SPjavascriptV2_toggleSandbox', {})
 }
-/** [SPjavascriptV2] codeInput */
+/** `SPjavascriptV2_codeInput` */
 export const sPjavascriptV2CodeInput = (code: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('SPjavascriptV2_codeInput', {
     inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') },
   })
 }
-/** [SPjavascriptV2] argumentReport */
+/** `SPjavascriptV2_argumentReport` */
 export const sPjavascriptV2ArgumentReport = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'SPjavascriptV2_argumentReport',
     {},
   )
 }
-/** [SPjavascriptV2] returnData */
+/** `SPjavascriptV2_returnData` */
 export const sPjavascriptV2ReturnData = (data: Str) => {
   return block('SPjavascriptV2_returnData', {
     inputs: { DATA: fromPrimitiveSource(InputType.String, data, '') },
   })
 }
-/** [SPjavascriptV2] jsCommand */
+/** `SPjavascriptV2_jsCommand` */
 export const sPjavascriptV2JsCommand = (code: Str) => {
   return block('SPjavascriptV2_jsCommand', {
     inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') },
   })
 }
-/** [SPjavascriptV2] jsReporter */
+/** `SPjavascriptV2_jsReporter` */
 export const sPjavascriptV2JsReporter = (code: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'SPjavascriptV2_jsReporter',
     { inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') } },
   )
 }
-/** [SPjavascriptV2] jsBoolean */
+/** `SPjavascriptV2_jsBoolean` */
 export const sPjavascriptV2JsBoolean = (code: Str) => {
   return valueBlock<HikkakuBool>('SPjavascriptV2_jsBoolean', {
     inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') },
   })
 }
-/** [SPjavascriptV2] jsCommandBinded */
+/** `SPjavascriptV2_jsCommandBinded` */
 export const sPjavascriptV2JsCommandBinded = (code: Str, args: Str) => {
   return block('SPjavascriptV2_jsCommandBinded', {
     inputs: {
@@ -429,7 +431,7 @@ export const sPjavascriptV2JsCommandBinded = (code: Str, args: Str) => {
     },
   })
 }
-/** [SPjavascriptV2] jsReporterBinded */
+/** `SPjavascriptV2_jsReporterBinded` */
 export const sPjavascriptV2JsReporterBinded = (code: Str, args: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'SPjavascriptV2_jsReporterBinded',
@@ -441,7 +443,7 @@ export const sPjavascriptV2JsReporterBinded = (code: Str, args: Str) => {
     },
   )
 }
-/** [SPjavascriptV2] jsBooleanBinded */
+/** `SPjavascriptV2_jsBooleanBinded` */
 export const sPjavascriptV2JsBooleanBinded = (code: Str, args: Str) => {
   return valueBlock<HikkakuBool>('SPjavascriptV2_jsBooleanBinded', {
     inputs: {
@@ -450,7 +452,7 @@ export const sPjavascriptV2JsBooleanBinded = (code: Str, args: Str) => {
     },
   })
 }
-/** [SPjavascriptV2] defineGlobalFunc */
+/** `SPjavascriptV2_defineGlobalFunc` */
 export const sPjavascriptV2DefineGlobalFunc = (nameBlock: Str, code: Str) => {
   return block('SPjavascriptV2_defineGlobalFunc', {
     inputs: {
@@ -459,7 +461,7 @@ export const sPjavascriptV2DefineGlobalFunc = (nameBlock: Str, code: Str) => {
     },
   })
 }
-/** [SPjavascriptV2] defineScratchCode */
+/** `SPjavascriptV2_defineScratchCode` */
 export const sPjavascriptV2DefineScratchCode = (
   nameBlock: Str,
   code: Str,
@@ -474,19 +476,19 @@ export const sPjavascriptV2DefineScratchCode = (
     },
   })
 }
-/** [SPjavascriptV2] deleteGlobalFunc */
+/** `SPjavascriptV2_deleteGlobalFunc` */
 export const sPjavascriptV2DeleteGlobalFunc = (nameBlock: Str) => {
   return block('SPjavascriptV2_deleteGlobalFunc', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [SPjavascriptV2] packagerInfo */
+/** `SPjavascriptV2_packagerInfo` */
 export const sPjavascriptV2PackagerInfo = () => {
   return block('SPjavascriptV2_packagerInfo', {})
 }
 
 // ---- Extension: TESTEXTENSION (TEST_EXTENSION/index.js) ----
-/** [TESTEXTENSION] logBranch */
+/** `TESTEXTENSION_logBranch` */
 export const tESTEXTENSIONLogBranch = (handler: () => void) => {
   const subSubstack = substack(handler)
   return block('TESTEXTENSION_logBranch', {
@@ -497,13 +499,13 @@ export const tESTEXTENSIONLogBranch = (handler: () => void) => {
 }
 
 // ---- Extension: blockly2math (blockly-2/math.js) ----
-/** [blockly2math] Number */
+/** `blockly2math_Number` */
 export const blockly2mathNumber = (number: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('blockly2math_Number', {
     inputs: { NUMBER: fromPrimitiveSource(InputType.Number, number, 0) },
   })
 }
-/** [blockly2math] Operation — menu values (OP: "+", "-", "×", "÷", "^") */
+/** `blockly2math_Operation` — menu values (OP: "+", "-", "×", "÷", "^") */
 export const blockly2mathOperation = (one: Num, op: Str, two: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('blockly2math_Operation', {
     inputs: {
@@ -515,7 +517,7 @@ export const blockly2mathOperation = (one: Num, op: Str, two: Num) => {
     },
   })
 }
-/** [blockly2math] AdvancedOperation — menu values (OP: "square root", "absolute", "-", "ln", "log10", "e^", "10^") */
+/** `blockly2math_AdvancedOperation` — menu values (OP: "square root", "absolute", "-", "ln", "log10", "e^", "10^") */
 export const blockly2mathAdvancedOperation = (one: Num, op: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'blockly2math_AdvancedOperation',
@@ -534,7 +536,7 @@ export const blockly2mathAdvancedOperation = (one: Num, op: Str) => {
     },
   )
 }
-/** [blockly2math] Function — menu values (OP: "sin", "cos", "tan", "asin", "acos", "atan") */
+/** `blockly2math_Function` — menu values (OP: "sin", "cos", "tan", "asin", "acos", "atan") */
 export const blockly2mathFunctionBlock = (one: Num, op: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('blockly2math_Function', {
     inputs: {
@@ -545,7 +547,7 @@ export const blockly2mathFunctionBlock = (one: Num, op: Str) => {
     },
   })
 }
-/** [blockly2math] Constant — menu values (CONST: "π", "e", "φ", "sqrt(2)", "sqrt(½)", "∞") */
+/** `blockly2math_Constant` — menu values (CONST: "π", "e", "φ", "sqrt(2)", "sqrt(½)", "∞") */
 export const blockly2mathConstant = (constBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('blockly2math_Constant', {
     inputs: {
@@ -555,7 +557,7 @@ export const blockly2mathConstant = (constBlock: Str) => {
     },
   })
 }
-/** [blockly2math] IsOption — menu values (OPTION: "even", "odd", "prime", "whole", "positive", "negative") */
+/** `blockly2math_IsOption` — menu values (OPTION: "even", "odd", "prime", "whole", "positive", "negative") */
 export const blockly2mathIsOption = (one: Num, option: Str) => {
   return valueBlock<HikkakuBool>('blockly2math_IsOption', {
     inputs: {
@@ -566,7 +568,7 @@ export const blockly2mathIsOption = (one: Num, option: Str) => {
     },
   })
 }
-/** [blockly2math] IsOption2 — menu values (OPTION: "divisible by") */
+/** `blockly2math_IsOption2` — menu values (OPTION: "divisible by") */
 export const blockly2mathIsOption2 = (one: Num, two: Num, option: Str) => {
   return valueBlock<HikkakuBool>('blockly2math_IsOption2', {
     inputs: {
@@ -580,11 +582,11 @@ export const blockly2mathIsOption2 = (one: Num, two: Num, option: Str) => {
 }
 
 // ---- Extension: canvas (gsa_canvas_old/index.js) ----
-/** [canvas] createNewCanvas */
+/** `canvas_createNewCanvas` */
 export const canvasCreateNewCanvas = () => {
   return block('canvas_createNewCanvas', {})
 }
-/** [canvas] canvasGetter */
+/** `canvas_canvasGetter` */
 export const canvasCanvasGetter = (canvas: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('canvas_canvasGetter', {
     inputs: {
@@ -594,7 +596,7 @@ export const canvasCanvasGetter = (canvas: Str) => {
     },
   })
 }
-/** [canvas] setGlobalCompositeOperation — menu values (CompositeOperation: "text", "source-over", "value", "source-over", "text", "source-in", "value", "source-in", "text", "source-out", "value", "source-out", "text", "source-atop", "value", "source-atop", "text", "destination-over", "value", "destination-over", "text", "destination-in", "value", "destination-in", "text", "destination-out", "value", "destination-out", "text", "destination-atop", "value", "destination-atop", "text", "lighter", "value", "lighter", "text", "copy", "value", "copy", "text", "xor", "value", "xor", "text", "multiply", "value", "multiply", "text", "screen", "value", "screen", "text", "overlay", "value", "overlay", "text", "darken", "value", "darken", "text", "lighten", "value", "lighten", "text", "color-dodge", "value", "color-dodge", "text", "color-burn", "value", "color-burn", "text", "hard-light", "value", "hard-light", "text", "soft-light", "value", "soft-light", "text", "difference", "value", "difference", "text", "exclusion", "value", "exclusion", "text", "hue", "value", "hue", "text", "saturation", "value", "saturation", "text", "color", "value", "color", "text", "luminosity", "value", "luminosity") */
+/** `canvas_setGlobalCompositeOperation` — menu values (CompositeOperation: "text", "source-over", "value", "source-over", "text", "source-in", "value", "source-in", "text", "source-out", "value", "source-out", "text", "source-atop", "value", "source-atop", "text", "destination-over", "value", "destination-over", "text", "destination-in", "value", "destination-in", "text", "destination-out", "value", "destination-out", "text", "destination-atop", "value", "destination-atop", "text", "lighter", "value", "lighter", "text", "copy", "value", "copy", "text", "xor", "value", "xor", "text", "multiply", "value", "multiply", "text", "screen", "value", "screen", "text", "overlay", "value", "overlay", "text", "darken", "value", "darken", "text", "lighten", "value", "lighten", "text", "color-dodge", "value", "color-dodge", "text", "color-burn", "value", "color-burn", "text", "hard-light", "value", "hard-light", "text", "soft-light", "value", "soft-light", "text", "difference", "value", "difference", "text", "exclusion", "value", "exclusion", "text", "hue", "value", "hue", "text", "saturation", "value", "saturation", "text", "color", "value", "color", "text", "luminosity", "value", "luminosity") */
 export const canvasSetGlobalCompositeOperation = (
   canvas: Str,
   compositeOperation: Str,
@@ -615,7 +617,7 @@ export const canvasSetGlobalCompositeOperation = (
     },
   })
 }
-/** [canvas] setSize */
+/** `canvas_setSize` */
 export const canvasSetSize = (canvas: Str, width: Num, height: Num) => {
   return block('canvas_setSize', {
     inputs: {
@@ -627,7 +629,7 @@ export const canvasSetSize = (canvas: Str, width: Num, height: Num) => {
     },
   })
 }
-/** [canvas] setTransparency */
+/** `canvas_setTransparency` */
 export const canvasSetTransparency = (canvas: Str, transparency: Num) => {
   return block('canvas_setTransparency', {
     inputs: {
@@ -638,7 +640,7 @@ export const canvasSetTransparency = (canvas: Str, transparency: Num) => {
     },
   })
 }
-/** [canvas] setFill */
+/** `canvas_setFill` */
 export const canvasSetFill = (canvas: Str, color: Str) => {
   return block('canvas_setFill', {
     inputs: {
@@ -649,7 +651,7 @@ export const canvasSetFill = (canvas: Str, color: Str) => {
     },
   })
 }
-/** [canvas] setBorderColor */
+/** `canvas_setBorderColor` */
 export const canvasSetBorderColor = (canvas: Str, color: Str) => {
   return block('canvas_setBorderColor', {
     inputs: {
@@ -660,7 +662,7 @@ export const canvasSetBorderColor = (canvas: Str, color: Str) => {
     },
   })
 }
-/** [canvas] clearCanvas */
+/** `canvas_clearCanvas` */
 export const canvasClearCanvas = (canvas: Str) => {
   return block('canvas_clearCanvas', {
     inputs: {
@@ -670,7 +672,7 @@ export const canvasClearCanvas = (canvas: Str) => {
     },
   })
 }
-/** [canvas] clearAria */
+/** `canvas_clearAria` */
 export const canvasClearAria = (
   canvas: Str,
   x: Num,
@@ -690,7 +692,7 @@ export const canvasClearAria = (
     },
   })
 }
-/** [canvas] drawRect */
+/** `canvas_drawRect` */
 export const canvasDrawRect = (
   canvas: Str,
   x: Num,
@@ -710,7 +712,7 @@ export const canvasDrawRect = (
     },
   })
 }
-/** [canvas] drawImage */
+/** `canvas_drawImage` */
 export const canvasDrawImage = (canvas: Str, x: Num, y: Num, src: Str) => {
   return block('canvas_drawImage', {
     inputs: {
@@ -725,7 +727,7 @@ export const canvasDrawImage = (canvas: Str, x: Num, y: Num, src: Str) => {
 }
 
 // ---- Extension: colors (gsa_colorUtilBlocks/index.js) ----
-/** [colors] colorPicker — menu values (OUTPUT: "decimal", "rgb", "hsv", "hex") */
+/** `colors_colorPicker` — menu values (OUTPUT: "decimal", "rgb", "hsv", "hex") */
 export const colorsColorPicker = (output: Str, color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_colorPicker', {
     inputs: {
@@ -741,87 +743,87 @@ export const colorsColorPicker = (output: Str, color: Str) => {
     },
   })
 }
-/** [colors] defaultBlack */
+/** `colors_defaultBlack` */
 export const colorsDefaultBlack = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_defaultBlack', {})
 }
-/** [colors] defaultWhite */
+/** `colors_defaultWhite` */
 export const colorsDefaultWhite = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_defaultWhite', {})
 }
-/** [colors] rgbToDecimal */
+/** `colors_rgbToDecimal` */
 export const colorsRgbToDecimal = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_rgbToDecimal', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] rgbToHex */
+/** `colors_rgbToHex` */
 export const colorsRgbToHex = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_rgbToHex', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] rgbToHsv */
+/** `colors_rgbToHsv` */
 export const colorsRgbToHsv = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_rgbToHsv', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] hexToDecimal */
+/** `colors_hexToDecimal` */
 export const colorsHexToDecimal = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_hexToDecimal', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] hexToRgb */
+/** `colors_hexToRgb` */
 export const colorsHexToRgb = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_hexToRgb', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] hexToHsv */
+/** `colors_hexToHsv` */
 export const colorsHexToHsv = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_hexToHsv', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] decimalToHex */
+/** `colors_decimalToHex` */
 export const colorsDecimalToHex = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_decimalToHex', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] decimalToRgb */
+/** `colors_decimalToRgb` */
 export const colorsDecimalToRgb = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_decimalToRgb', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] decimalToHsv */
+/** `colors_decimalToHsv` */
 export const colorsDecimalToHsv = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_decimalToHsv', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] hsvToHex */
+/** `colors_hsvToHex` */
 export const colorsHsvToHex = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_hsvToHex', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] hsvToRgb */
+/** `colors_hsvToRgb` */
 export const colorsHsvToRgb = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_hsvToRgb', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] hsvToDecimal */
+/** `colors_hsvToDecimal` */
 export const colorsHsvToDecimal = (color: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_hsvToDecimal', {
     inputs: { color: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [colors] csbMaker */
+/** `colors_csbMaker` */
 export const colorsCsbMaker = (h: Num, s: Num, v: Num, a: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_csbMaker', {
     inputs: {
@@ -832,7 +834,7 @@ export const colorsCsbMaker = (h: Num, s: Num, v: Num, a: Num) => {
     },
   })
 }
-/** [colors] hsvMaker */
+/** `colors_hsvMaker` */
 export const colorsHsvMaker = (h: Num, s: Num, v: Num, a: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_hsvMaker', {
     inputs: {
@@ -843,7 +845,7 @@ export const colorsHsvMaker = (h: Num, s: Num, v: Num, a: Num) => {
     },
   })
 }
-/** [colors] rgbMaker */
+/** `colors_rgbMaker` */
 export const colorsRgbMaker = (r: Num, g: Num, b: Num, a: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_rgbMaker', {
     inputs: {
@@ -854,7 +856,7 @@ export const colorsRgbMaker = (r: Num, g: Num, b: Num, a: Num) => {
     },
   })
 }
-/** [colors] mixColors */
+/** `colors_mixColors` */
 export const colorsMixColors = (color1: Str, color2: Str, percent: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('colors_mixColors', {
     inputs: {
@@ -866,17 +868,17 @@ export const colorsMixColors = (color1: Str, color2: Str, percent: Num) => {
 }
 
 // ---- Extension: fr3d (fr_3d/index.js) ----
-/** [fr3d] step */
+/** `fr3d_step` */
 export const fr3dStep = () => {
   return block('fr3d_step', {})
 }
-/** [fr3d] addp */
+/** `fr3d_addp` */
 export const fr3dAddp = (name1: Str) => {
   return block('fr3d_addp', {
     inputs: { NAME1: fromPrimitiveSource(InputType.String, name1, '') },
   })
 }
-/** [fr3d] rmp */
+/** `fr3d_rmp` */
 export const fr3dRmp = (name1: Str) => {
   return block('fr3d_rmp', {
     inputs: { NAME1: fromPrimitiveSource(InputType.String, name1, '') },
@@ -884,7 +886,7 @@ export const fr3dRmp = (name1: Str) => {
 }
 
 // ---- Extension: iygPerlin (iyg_perlin_noise/index.js) ----
-/** [iygPerlin] GetNoise */
+/** `iygPerlin_GetNoise` */
 export const iygPerlinGetNoise = (
   seed: Num,
   octave: Num,
@@ -902,7 +904,7 @@ export const iygPerlinGetNoise = (
     },
   })
 }
-/** [iygPerlin] GetRandomNoise */
+/** `iygPerlin_GetRandomNoise` */
 export const iygPerlinGetRandomNoise = (seed: Num, x: Num, y: Num, z: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('iygPerlin_GetRandomNoise', {
     inputs: {
@@ -913,7 +915,7 @@ export const iygPerlinGetRandomNoise = (seed: Num, x: Num, y: Num, z: Num) => {
     },
   })
 }
-/** [iygPerlin] GeneratePerlinNoise */
+/** `iygPerlin_GeneratePerlinNoise` */
 export const iygPerlinGeneratePerlinNoise = (seed: Num, octave: Num) => {
   return block('iygPerlin_GeneratePerlinNoise', {
     inputs: {
@@ -922,7 +924,7 @@ export const iygPerlinGeneratePerlinNoise = (seed: Num, octave: Num) => {
     },
   })
 }
-/** [iygPerlin] GenerateRandomNoise */
+/** `iygPerlin_GenerateRandomNoise` */
 export const iygPerlinGenerateRandomNoise = (seed: Num, size: Num) => {
   return block('iygPerlin_GenerateRandomNoise', {
     inputs: {
@@ -931,7 +933,7 @@ export const iygPerlinGenerateRandomNoise = (seed: Num, size: Num) => {
     },
   })
 }
-/** [iygPerlin] getSimplexNoise */
+/** `iygPerlin_getSimplexNoise` */
 export const iygPerlinGetSimplexNoise = (seed: Num, x: Num, y: Num, z: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'iygPerlin_getSimplexNoise',
@@ -945,7 +947,7 @@ export const iygPerlinGetSimplexNoise = (seed: Num, x: Num, y: Num, z: Num) => {
     },
   )
 }
-/** [iygPerlin] GetNoiseV2 */
+/** `iygPerlin_GetNoiseV2` */
 export const iygPerlinGetNoiseV2 = (
   seed: Num,
   octave: Num,
@@ -963,7 +965,7 @@ export const iygPerlinGetNoiseV2 = (
     },
   })
 }
-/** [iygPerlin] GetRandomNoiseV2 */
+/** `iygPerlin_GetRandomNoiseV2` */
 export const iygPerlinGetRandomNoiseV2 = (
   seed: Num,
   x: Num,
@@ -982,7 +984,7 @@ export const iygPerlinGetRandomNoiseV2 = (
     },
   )
 }
-/** [iygPerlin] GeneratePerlinNoiseV2 */
+/** `iygPerlin_GeneratePerlinNoiseV2` */
 export const iygPerlinGeneratePerlinNoiseV2 = (seed: Num, octave: Num) => {
   return block('iygPerlin_GeneratePerlinNoiseV2', {
     inputs: {
@@ -993,25 +995,25 @@ export const iygPerlinGeneratePerlinNoiseV2 = (seed: Num, octave: Num) => {
 }
 
 // ---- Extension: jg3d (jg_3d/info.js) ----
-/** [jg3d] initialize */
+/** `jg3d_initialize` */
 export const jg3dInitialize = (fov: Num) => {
   return block('jg3d_initialize', {
     inputs: { FOV: fromPrimitiveSource(InputType.Number, fov, 0) },
   })
 }
-/** [jg3d] dispose */
+/** `jg3d_dispose` */
 export const jg3dDispose = (fov: Num) => {
   return block('jg3d_dispose', {
     inputs: { FOV: fromPrimitiveSource(InputType.Number, fov, 0) },
   })
 }
-/** [jg3d] setCameraPerspective0 */
+/** `jg3d_setCameraPerspective0` */
 export const jg3dSetCameraPerspective0 = (fov: Num) => {
   return block('jg3d_setCameraPerspective0', {
     inputs: { FOV: fromPrimitiveSource(InputType.Number, fov, 0) },
   })
 }
-/** [jg3d] setCameraPerspective1 */
+/** `jg3d_setCameraPerspective1` */
 export const jg3dSetCameraPerspective1 = (fov: Num, ar: Str) => {
   return block('jg3d_setCameraPerspective1', {
     inputs: {
@@ -1020,7 +1022,7 @@ export const jg3dSetCameraPerspective1 = (fov: Num, ar: Str) => {
     },
   })
 }
-/** [jg3d] setCameraPerspective2 */
+/** `jg3d_setCameraPerspective2` */
 export const jg3dSetCameraPerspective2 = (
   fov: Num,
   ar: Str,
@@ -1036,7 +1038,7 @@ export const jg3dSetCameraPerspective2 = (
     },
   })
 }
-/** [jg3d] setCameraOrthographic0 */
+/** `jg3d_setCameraOrthographic0` */
 export const jg3dSetCameraOrthographic0 = (
   left: Str,
   right: Str,
@@ -1052,7 +1054,7 @@ export const jg3dSetCameraOrthographic0 = (
     },
   })
 }
-/** [jg3d] setCameraOrthographic1 */
+/** `jg3d_setCameraOrthographic1` */
 export const jg3dSetCameraOrthographic1 = (
   left: Str,
   right: Str,
@@ -1068,7 +1070,7 @@ export const jg3dSetCameraOrthographic1 = (
     },
   })
 }
-/** [jg3d] setCameraOrthographic2 */
+/** `jg3d_setCameraOrthographic2` */
 export const jg3dSetCameraOrthographic2 = (
   left: Str,
   right: Str,
@@ -1088,49 +1090,49 @@ export const jg3dSetCameraOrthographic2 = (
     },
   })
 }
-/** [jg3d] render */
+/** `jg3d_render` */
 export const jg3dRender = (side: Str) => {
   return block('jg3d_render', {
     inputs: { SIDE: fromPrimitiveSource(InputType.String, side, '') },
   })
 }
-/** [jg3d] setSceneLayer */
+/** `jg3d_setSceneLayer` */
 export const jg3dSetSceneLayer = (side: Str) => {
   return block('jg3d_setSceneLayer', {
     inputs: { SIDE: fromPrimitiveSource(InputType.String, side, '') },
   })
 }
-/** [jg3d] setSceneBackgroundColor */
+/** `jg3d_setSceneBackgroundColor` */
 export const jg3dSetSceneBackgroundColor = (color: Str) => {
   return block('jg3d_setSceneBackgroundColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [jg3d] setSceneBackgroundOpacity */
+/** `jg3d_setSceneBackgroundOpacity` */
 export const jg3dSetSceneBackgroundOpacity = (opacity: Num) => {
   return block('jg3d_setSceneBackgroundOpacity', {
     inputs: { OPACITY: fromPrimitiveSource(InputType.Number, opacity, 0) },
   })
 }
-/** [jg3d] show3d */
+/** `jg3d_show3d` */
 export const jg3dShow3d = () => {
   return block('jg3d_show3d', {})
 }
-/** [jg3d] hide3d */
+/** `jg3d_hide3d` */
 export const jg3dHide3d = () => {
   return block('jg3d_hide3d', {})
 }
-/** [jg3d] is3dVisible */
+/** `jg3d_is3dVisible` */
 export const jg3dIs3dVisible = () => {
   return valueBlock<HikkakuBool>('jg3d_is3dVisible', {})
 }
-/** [jg3d] MoveCameraBy */
+/** `jg3d_MoveCameraBy` */
 export const jg3dMoveCameraBy = (amount: Num) => {
   return block('jg3d_MoveCameraBy', {
     inputs: { AMOUNT: fromPrimitiveSource(InputType.Number, amount, 0) },
   })
 }
-/** [jg3d] setCameraPosition */
+/** `jg3d_setCameraPosition` */
 export const jg3dSetCameraPosition = (x: Num, y: Num, z: Num) => {
   return block('jg3d_setCameraPosition', {
     inputs: {
@@ -1140,7 +1142,7 @@ export const jg3dSetCameraPosition = (x: Num, y: Num, z: Num) => {
     },
   })
 }
-/** [jg3d] changeCameraPosition */
+/** `jg3d_changeCameraPosition` */
 export const jg3dChangeCameraPosition = (x: Num, y: Num, z: Num) => {
   return block('jg3d_changeCameraPosition', {
     inputs: {
@@ -1150,7 +1152,7 @@ export const jg3dChangeCameraPosition = (x: Num, y: Num, z: Num) => {
     },
   })
 }
-/** [jg3d] setCameraRotation */
+/** `jg3d_setCameraRotation` */
 export const jg3dSetCameraRotation = (x: Num, y: Num, z: Num) => {
   return block('jg3d_setCameraRotation', {
     inputs: {
@@ -1160,7 +1162,7 @@ export const jg3dSetCameraRotation = (x: Num, y: Num, z: Num) => {
     },
   })
 }
-/** [jg3d] changeCameraRotation */
+/** `jg3d_changeCameraRotation` */
 export const jg3dChangeCameraRotation = (x: Num, y: Num, z: Num) => {
   return block('jg3d_changeCameraRotation', {
     inputs: {
@@ -1170,68 +1172,68 @@ export const jg3dChangeCameraRotation = (x: Num, y: Num, z: Num) => {
     },
   })
 }
-/** [jg3d] setCameraZoom */
+/** `jg3d_setCameraZoom` */
 export const jg3dSetCameraZoom = (zoom: Num) => {
   return block('jg3d_setCameraZoom', {
     inputs: { ZOOM: fromPrimitiveSource(InputType.Number, zoom, 0) },
   })
 }
-/** [jg3d] getCameraClipPlane */
+/** `jg3d_getCameraClipPlane` */
 export const jg3dGetCameraClipPlane = (clipplane: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getCameraClipPlane', {
     inputs: { CLIPPLANE: fromPrimitiveSource(InputType.String, clipplane, '') },
   })
 }
-/** [jg3d] getCameraPosition */
+/** `jg3d_getCameraPosition` */
 export const jg3dGetCameraPosition = (vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getCameraPosition', {
     inputs: { VECTOR3: fromPrimitiveSource(InputType.String, vector3, '') },
   })
 }
-/** [jg3d] getCameraRotation */
+/** `jg3d_getCameraRotation` */
 export const jg3dGetCameraRotation = (vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getCameraRotation', {
     inputs: { VECTOR3: fromPrimitiveSource(InputType.String, vector3, '') },
   })
 }
-/** [jg3d] getCameraAspectRatio */
+/** `jg3d_getCameraAspectRatio` */
 export const jg3dGetCameraAspectRatio = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jg3d_getCameraAspectRatio',
     { inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') } },
   )
 }
-/** [jg3d] getCameraZoom */
+/** `jg3d_getCameraZoom` */
 export const jg3dGetCameraZoom = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getCameraZoom', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] getCameraFov */
+/** `jg3d_getCameraFov` */
 export const jg3dGetCameraFov = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getCameraFov', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] isCameraPerspective */
+/** `jg3d_isCameraPerspective` */
 export const jg3dIsCameraPerspective = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jg3d_isCameraPerspective', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] isCameraOrthographic */
+/** `jg3d_isCameraOrthographic` */
 export const jg3dIsCameraOrthographic = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jg3d_isCameraOrthographic', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] doesObjectExist */
+/** `jg3d_doesObjectExist` */
 export const jg3dDoesObjectExist = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jg3d_doesObjectExist', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] existingObjectsArray */
+/** `jg3d_existingObjectsArray` */
 export const jg3dExistingObjectsArray = (objectlist: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jg3d_existingObjectsArray',
@@ -1242,7 +1244,7 @@ export const jg3dExistingObjectsArray = (objectlist: Str) => {
     },
   )
 }
-/** [jg3d] createCubeObject */
+/** `jg3d_createCubeObject` */
 export const jg3dCreateCubeObject = (
   nameBlock: Str,
   x: Num,
@@ -1258,7 +1260,7 @@ export const jg3dCreateCubeObject = (
     },
   })
 }
-/** [jg3d] createSphereObject */
+/** `jg3d_createSphereObject` */
 export const jg3dCreateSphereObject = (
   nameBlock: Str,
   x: Num,
@@ -1274,7 +1276,7 @@ export const jg3dCreateSphereObject = (
     },
   })
 }
-/** [jg3d] createPlaneObject */
+/** `jg3d_createPlaneObject` */
 export const jg3dCreatePlaneObject = (
   nameBlock: Str,
   x: Num,
@@ -1290,7 +1292,7 @@ export const jg3dCreatePlaneObject = (
     },
   })
 }
-/** [jg3d] createMeshObject */
+/** `jg3d_createMeshObject` */
 export const jg3dCreateMeshObject = (
   nameBlock: Str,
   url: Str,
@@ -1308,7 +1310,7 @@ export const jg3dCreateMeshObject = (
     },
   })
 }
-/** [jg3d] createMeshObjectFileTyped */
+/** `jg3d_createMeshObjectFileTyped` */
 export const jg3dCreateMeshObjectFileTyped = (
   nameBlock: Str,
   filetype: Str,
@@ -1328,7 +1330,7 @@ export const jg3dCreateMeshObjectFileTyped = (
     },
   })
 }
-/** [jg3d] createLightObject */
+/** `jg3d_createLightObject` */
 export const jg3dCreateLightObject = (
   lighttype: Str,
   nameBlock: Str,
@@ -1346,7 +1348,7 @@ export const jg3dCreateLightObject = (
     },
   })
 }
-/** [jg3d] moveObjectUnits */
+/** `jg3d_moveObjectUnits` */
 export const jg3dMoveObjectUnits = (nameBlock: Str, amount: Num) => {
   return block('jg3d_moveObjectUnits', {
     inputs: {
@@ -1355,7 +1357,7 @@ export const jg3dMoveObjectUnits = (nameBlock: Str, amount: Num) => {
     },
   })
 }
-/** [jg3d] setObjectPosition */
+/** `jg3d_setObjectPosition` */
 export const jg3dSetObjectPosition = (
   nameBlock: Str,
   x: Num,
@@ -1371,7 +1373,7 @@ export const jg3dSetObjectPosition = (
     },
   })
 }
-/** [jg3d] setObjectRotation */
+/** `jg3d_setObjectRotation` */
 export const jg3dSetObjectRotation = (
   nameBlock: Str,
   x: Num,
@@ -1387,7 +1389,7 @@ export const jg3dSetObjectRotation = (
     },
   })
 }
-/** [jg3d] setObjectSize */
+/** `jg3d_setObjectSize` */
 export const jg3dSetObjectSize = (nameBlock: Str, x: Num, y: Num, z: Num) => {
   return block('jg3d_setObjectSize', {
     inputs: {
@@ -1398,7 +1400,7 @@ export const jg3dSetObjectSize = (nameBlock: Str, x: Num, y: Num, z: Num) => {
     },
   })
 }
-/** [jg3d] pointTowardsObject */
+/** `jg3d_pointTowardsObject` */
 export const jg3dPointTowardsObject = (name1: Str, name2: Str) => {
   return block('jg3d_pointTowardsObject', {
     inputs: {
@@ -1407,7 +1409,7 @@ export const jg3dPointTowardsObject = (name1: Str, name2: Str) => {
     },
   })
 }
-/** [jg3d] pointTowardsXYZ */
+/** `jg3d_pointTowardsXYZ` */
 export const jg3dPointTowardsXYZ = (nameBlock: Str, x: Num, y: Num, z: Num) => {
   return block('jg3d_pointTowardsXYZ', {
     inputs: {
@@ -1418,7 +1420,7 @@ export const jg3dPointTowardsXYZ = (nameBlock: Str, x: Num, y: Num, z: Num) => {
     },
   })
 }
-/** [jg3d] getObjectPosition */
+/** `jg3d_getObjectPosition` */
 export const jg3dGetObjectPosition = (vector3: Str, nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getObjectPosition', {
     inputs: {
@@ -1427,7 +1429,7 @@ export const jg3dGetObjectPosition = (vector3: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jg3d] getObjectRotation */
+/** `jg3d_getObjectRotation` */
 export const jg3dGetObjectRotation = (vector3: Str, nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getObjectRotation', {
     inputs: {
@@ -1436,7 +1438,7 @@ export const jg3dGetObjectRotation = (vector3: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jg3d] getObjectSize */
+/** `jg3d_getObjectSize` */
 export const jg3dGetObjectSize = (vector3: Str, nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getObjectSize', {
     inputs: {
@@ -1445,19 +1447,19 @@ export const jg3dGetObjectSize = (vector3: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jg3d] getObjectColor */
+/** `jg3d_getObjectColor` */
 export const jg3dGetObjectColor = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getObjectColor', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] getObjectParent */
+/** `jg3d_getObjectParent` */
 export const jg3dGetObjectParent = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3d_getObjectParent', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] objectTouchingObject */
+/** `jg3d_objectTouchingObject` */
 export const jg3dObjectTouchingObject = (name1: Str, name2: Str) => {
   return valueBlock<HikkakuBool>('jg3d_objectTouchingObject', {
     inputs: {
@@ -1466,13 +1468,13 @@ export const jg3dObjectTouchingObject = (name1: Str, name2: Str) => {
     },
   })
 }
-/** [jg3d] deleteObject */
+/** `jg3d_deleteObject` */
 export const jg3dDeleteObject = (nameBlock: Str) => {
   return block('jg3d_deleteObject', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jg3d] setObjectColor */
+/** `jg3d_setObjectColor` */
 export const jg3dSetObjectColor = (nameBlock: Str, color: Str) => {
   return block('jg3d_setObjectColor', {
     inputs: {
@@ -1481,7 +1483,7 @@ export const jg3dSetObjectColor = (nameBlock: Str, color: Str) => {
     },
   })
 }
-/** [jg3d] setObjectShading */
+/** `jg3d_setObjectShading` */
 export const jg3dSetObjectShading = (onoff: Str, nameBlock: Str) => {
   return block('jg3d_setObjectShading', {
     inputs: {
@@ -1490,7 +1492,7 @@ export const jg3dSetObjectShading = (onoff: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jg3d] setObjectWireframe */
+/** `jg3d_setObjectWireframe` */
 export const jg3dSetObjectWireframe = (onoff: Str, nameBlock: Str) => {
   return block('jg3d_setObjectWireframe', {
     inputs: {
@@ -1499,7 +1501,7 @@ export const jg3dSetObjectWireframe = (onoff: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jg3d] rayCollision */
+/** `jg3d_rayCollision` */
 export const jg3dRayCollision = (
   x: Num,
   y: Num,
@@ -1519,7 +1521,7 @@ export const jg3dRayCollision = (
     },
   })
 }
-/** [jg3d] rayCollisionArray */
+/** `jg3d_rayCollisionArray` */
 export const jg3dRayCollisionArray = (
   x: Num,
   y: Num,
@@ -1539,7 +1541,7 @@ export const jg3dRayCollisionArray = (
     },
   })
 }
-/** [jg3d] rayCollisionDistance */
+/** `jg3d_rayCollisionDistance` */
 export const jg3dRayCollisionDistance = (
   x: Num,
   y: Num,
@@ -1564,7 +1566,7 @@ export const jg3dRayCollisionDistance = (
     },
   )
 }
-/** [jg3d] rayCollisionArrayDistance */
+/** `jg3d_rayCollisionArrayDistance` */
 export const jg3dRayCollisionArrayDistance = (
   x: Num,
   y: Num,
@@ -1589,14 +1591,14 @@ export const jg3dRayCollisionArrayDistance = (
     },
   )
 }
-/** [jg3d] rayCollisionCamera */
+/** `jg3d_rayCollisionCamera` */
 export const jg3dRayCollisionCamera = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jg3d_rayCollisionCamera',
     {},
   )
 }
-/** [jg3d] rayCollisionCameraArray */
+/** `jg3d_rayCollisionCameraArray` */
 export const jg3dRayCollisionCameraArray = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jg3d_rayCollisionCameraArray',
@@ -1605,33 +1607,33 @@ export const jg3dRayCollisionCameraArray = () => {
 }
 
 // ---- Extension: jg3dVr (jg_3dVr/index.js) ----
-/** [jg3dVr] isSupported */
+/** `jg3dVr_isSupported` */
 export const jg3dVrIsSupported = () => {
   return valueBlock<HikkakuBool>('jg3dVr_isSupported', {})
 }
-/** [jg3dVr] createSession */
+/** `jg3dVr_createSession` */
 export const jg3dVrCreateSession = () => {
   return block('jg3dVr_createSession', {})
 }
-/** [jg3dVr] closeSession */
+/** `jg3dVr_closeSession` */
 export const jg3dVrCloseSession = () => {
   return block('jg3dVr_closeSession', {})
 }
-/** [jg3dVr] isOpened */
+/** `jg3dVr_isOpened` */
 export const jg3dVrIsOpened = () => {
   return valueBlock<HikkakuBool>('jg3dVr_isOpened', {})
 }
-/** [jg3dVr] attachObject */
+/** `jg3dVr_attachObject` */
 export const jg3dVrAttachObject = (object: Str) => {
   return block('jg3dVr_attachObject', {
     inputs: { OBJECT: fromPrimitiveSource(InputType.String, object, '') },
   })
 }
-/** [jg3dVr] detachObject */
+/** `jg3dVr_detachObject` */
 export const jg3dVrDetachObject = () => {
   return block('jg3dVr_detachObject', {})
 }
-/** [jg3dVr] getControllerPosition — menu values (INDEX: "1", "2"; VECTOR3: "x", "y", "z") */
+/** `jg3dVr_getControllerPosition` — menu values (INDEX: "1", "2"; VECTOR3: "x", "y", "z") */
 export const jg3dVrGetControllerPosition = (index: Num, vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jg3dVr_getControllerPosition',
@@ -1647,7 +1649,7 @@ export const jg3dVrGetControllerPosition = (index: Num, vector3: Str) => {
     },
   )
 }
-/** [jg3dVr] getControllerRotation — menu values (INDEX: "1", "2"; VECTOR3: "x", "y", "z") */
+/** `jg3dVr_getControllerRotation` — menu values (INDEX: "1", "2"; VECTOR3: "x", "y", "z") */
 export const jg3dVrGetControllerRotation = (index: Num, vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jg3dVr_getControllerRotation',
@@ -1663,7 +1665,7 @@ export const jg3dVrGetControllerRotation = (index: Num, vector3: Str) => {
     },
   )
 }
-/** [jg3dVr] getControllerSide — menu values (INDEX: "1", "2") */
+/** `jg3dVr_getControllerSide` — menu values (INDEX: "1", "2") */
 export const jg3dVrGetControllerSide = (index: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3dVr_getControllerSide', {
     inputs: {
@@ -1673,7 +1675,7 @@ export const jg3dVrGetControllerSide = (index: Num) => {
     },
   })
 }
-/** [jg3dVr] getControllerStick — menu values (XY: "x", "y"; INDEX: "1", "2") */
+/** `jg3dVr_getControllerStick` — menu values (XY: "x", "y"; INDEX: "1", "2") */
 export const jg3dVrGetControllerStick = (xy: Str, index: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jg3dVr_getControllerStick',
@@ -1689,7 +1691,7 @@ export const jg3dVrGetControllerStick = (xy: Str, index: Num) => {
     },
   )
 }
-/** [jg3dVr] getControllerTrig — menu values (TRIGGER: "back", "side"; INDEX: "1", "2") */
+/** `jg3dVr_getControllerTrig` — menu values (TRIGGER: "back", "side"; INDEX: "1", "2") */
 export const jg3dVrGetControllerTrig = (trigger: Str, index: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jg3dVr_getControllerTrig', {
     inputs: {
@@ -1702,7 +1704,7 @@ export const jg3dVrGetControllerTrig = (trigger: Str, index: Num) => {
     },
   })
 }
-/** [jg3dVr] getControllerButton — menu values (BUTTON: "a", "b", "x", "y", "joystick"; INDEX: "1", "2") */
+/** `jg3dVr_getControllerButton` — menu values (BUTTON: "a", "b", "x", "y", "joystick"; INDEX: "1", "2") */
 export const jg3dVrGetControllerButton = (button: Str, index: Num) => {
   return valueBlock<HikkakuBool>('jg3dVr_getControllerButton', {
     inputs: {
@@ -1715,7 +1717,7 @@ export const jg3dVrGetControllerButton = (button: Str, index: Num) => {
     },
   })
 }
-/** [jg3dVr] getControllerTouching — menu values (BUTTON: "a button", "b button", "x button", "y button", "joystick", "back trigger", "side trigger"; INDEX: "1", "2") */
+/** `jg3dVr_getControllerTouching` — menu values (BUTTON: "a button", "b button", "x button", "y button", "joystick", "back trigger", "side trigger"; INDEX: "1", "2") */
 export const jg3dVrGetControllerTouching = (button: Str, index: Num) => {
   return valueBlock<HikkakuBool>('jg3dVr_getControllerTouching', {
     inputs: {
@@ -1730,15 +1732,15 @@ export const jg3dVrGetControllerTouching = (button: Str, index: Num) => {
 }
 
 // ---- Extension: jgAnimation (jg_animation/index.js) ----
-/** [jgAnimation] createAnimation */
+/** `jgAnimation_createAnimation` */
 export const jgAnimationCreateAnimation = () => {
   return block('jgAnimation_createAnimation', {})
 }
-/** [jgAnimation] deleteAnimation */
+/** `jgAnimation_deleteAnimation` */
 export const jgAnimationDeleteAnimation = () => {
   return block('jgAnimation_deleteAnimation', {})
 }
-/** [jgAnimation] getAnimation */
+/** `jgAnimation_getAnimation` */
 export const jgAnimationGetAnimation = (animation: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgAnimation_getAnimation', {
     inputs: {
@@ -1753,7 +1755,7 @@ export const jgAnimationGetAnimation = (animation: Str) => {
     },
   })
 }
-/** [jgAnimation] playAnimation — menu values (OFFSET: "relative", "snapped"; FORWARDS: "stay", "reset") */
+/** `jgAnimation_playAnimation` — menu values (OFFSET: "relative", "snapped"; FORWARDS: "stay", "reset") */
 export const jgAnimationPlayAnimation = (
   anim: Str,
   offset: Str,
@@ -1773,7 +1775,7 @@ export const jgAnimationPlayAnimation = (
     },
   })
 }
-/** [jgAnimation] pauseAnimation */
+/** `jgAnimation_pauseAnimation` */
 export const jgAnimationPauseAnimation = (anim: Str) => {
   return block('jgAnimation_pauseAnimation', {
     inputs: {
@@ -1783,7 +1785,7 @@ export const jgAnimationPauseAnimation = (anim: Str) => {
     },
   })
 }
-/** [jgAnimation] unpauseAnimation */
+/** `jgAnimation_unpauseAnimation` */
 export const jgAnimationUnpauseAnimation = (anim: Str) => {
   return block('jgAnimation_unpauseAnimation', {
     inputs: {
@@ -1793,7 +1795,7 @@ export const jgAnimationUnpauseAnimation = (anim: Str) => {
     },
   })
 }
-/** [jgAnimation] stopAnimation */
+/** `jgAnimation_stopAnimation` */
 export const jgAnimationStopAnimation = (anim: Str) => {
   return block('jgAnimation_stopAnimation', {
     inputs: {
@@ -1803,7 +1805,7 @@ export const jgAnimationStopAnimation = (anim: Str) => {
     },
   })
 }
-/** [jgAnimation] addStateKeyframe — menu values (DIRECTION: "in", "out", "in out") */
+/** `jgAnimation_addStateKeyframe` — menu values (DIRECTION: "in", "out", "in out") */
 export const jgAnimationAddStateKeyframe = (
   easing: Str,
   direction: Str,
@@ -1827,7 +1829,7 @@ export const jgAnimationAddStateKeyframe = (
     },
   })
 }
-/** [jgAnimation] addJSONKeyframe */
+/** `jgAnimation_addJSONKeyframe` */
 export const jgAnimationAddJSONKeyframe = (json: Str, anim: Str) => {
   return block('jgAnimation_addJSONKeyframe', {
     inputs: {
@@ -1840,7 +1842,7 @@ export const jgAnimationAddJSONKeyframe = (json: Str, anim: Str) => {
     },
   })
 }
-/** [jgAnimation] setStateKeyframe — menu values (DIRECTION: "in", "out", "in out") */
+/** `jgAnimation_setStateKeyframe` — menu values (DIRECTION: "in", "out", "in out") */
 export const jgAnimationSetStateKeyframe = (
   idx: Num,
   easing: Str,
@@ -1868,7 +1870,7 @@ export const jgAnimationSetStateKeyframe = (
     },
   })
 }
-/** [jgAnimation] setJSONKeyframe */
+/** `jgAnimation_setJSONKeyframe` */
 export const jgAnimationSetJSONKeyframe = (idx: Num, json: Str, anim: Str) => {
   return block('jgAnimation_setJSONKeyframe', {
     inputs: {
@@ -1882,7 +1884,7 @@ export const jgAnimationSetJSONKeyframe = (idx: Num, json: Str, anim: Str) => {
     },
   })
 }
-/** [jgAnimation] deleteKeyframe */
+/** `jgAnimation_deleteKeyframe` */
 export const jgAnimationDeleteKeyframe = (idx: Num, anim: Str) => {
   return block('jgAnimation_deleteKeyframe', {
     inputs: {
@@ -1895,7 +1897,7 @@ export const jgAnimationDeleteKeyframe = (idx: Num, anim: Str) => {
     },
   })
 }
-/** [jgAnimation] deleteAllKeyframes */
+/** `jgAnimation_deleteAllKeyframes` */
 export const jgAnimationDeleteAllKeyframes = (anim: Str) => {
   return block('jgAnimation_deleteAllKeyframes', {
     inputs: {
@@ -1905,7 +1907,7 @@ export const jgAnimationDeleteAllKeyframes = (anim: Str) => {
     },
   })
 }
-/** [jgAnimation] getKeyframe */
+/** `jgAnimation_getKeyframe` */
 export const jgAnimationGetKeyframe = (idx: Num, anim: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgAnimation_getKeyframe', {
     inputs: {
@@ -1918,7 +1920,7 @@ export const jgAnimationGetKeyframe = (idx: Num, anim: Str) => {
     },
   })
 }
-/** [jgAnimation] getKeyframeCount */
+/** `jgAnimation_getKeyframeCount` */
 export const jgAnimationGetKeyframeCount = (anim: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgAnimation_getKeyframeCount',
@@ -1931,7 +1933,7 @@ export const jgAnimationGetKeyframeCount = (anim: Str) => {
     },
   )
 }
-/** [jgAnimation] isPausedAnimation */
+/** `jgAnimation_isPausedAnimation` */
 export const jgAnimationIsPausedAnimation = (anim: Str) => {
   return valueBlock<HikkakuBool>('jgAnimation_isPausedAnimation', {
     inputs: {
@@ -1941,7 +1943,7 @@ export const jgAnimationIsPausedAnimation = (anim: Str) => {
     },
   })
 }
-/** [jgAnimation] isPropertyAnimation — menu values (ANIMPROP: "playing", "paused") */
+/** `jgAnimation_isPropertyAnimation` — menu values (ANIMPROP: "playing", "paused") */
 export const jgAnimationIsPropertyAnimation = (anim: Str, animprop: Str) => {
   return valueBlock<HikkakuBool>('jgAnimation_isPropertyAnimation', {
     inputs: {
@@ -1959,7 +1961,7 @@ export const jgAnimationIsPropertyAnimation = (anim: Str, animprop: Str) => {
     },
   })
 }
-/** [jgAnimation] goToKeyframe */
+/** `jgAnimation_goToKeyframe` */
 export const jgAnimationGoToKeyframe = (idx: Num, anim: Str) => {
   return block('jgAnimation_goToKeyframe', {
     inputs: {
@@ -1972,7 +1974,7 @@ export const jgAnimationGoToKeyframe = (idx: Num, anim: Str) => {
     },
   })
 }
-/** [jgAnimation] snapToKeyframe */
+/** `jgAnimation_snapToKeyframe` */
 export const jgAnimationSnapToKeyframe = (idx: Num, anim: Str) => {
   return block('jgAnimation_snapToKeyframe', {
     inputs: {
@@ -1987,39 +1989,39 @@ export const jgAnimationSnapToKeyframe = (idx: Num, anim: Str) => {
 }
 
 // ---- Extension: jgBestExtension (jg_bestextensioin/index.js) ----
-/** [jgBestExtension] ohioBlock */
+/** `jgBestExtension_ohioBlock` */
 export const jgBestExtensionOhioBlock = () => {
   return block('jgBestExtension_ohioBlock', {})
 }
 
 // ---- Extension: jgChristmas (jg_christmas/index.js) ----
-/** [jgChristmas] snow */
+/** `jgChristmas_snow` */
 export const jgChristmasSnow = () => {
   return block('jgChristmas_snow', {})
 }
-/** [jgChristmas] clearSnow */
+/** `jgChristmas_clearSnow` */
 export const jgChristmasClearSnow = () => {
   return block('jgChristmas_clearSnow', {})
 }
-/** [jgChristmas] addPresent */
+/** `jgChristmas_addPresent` */
 export const jgChristmasAddPresent = () => {
   return block('jgChristmas_addPresent', {})
 }
-/** [jgChristmas] removePresents */
+/** `jgChristmas_removePresents` */
 export const jgChristmasRemovePresents = () => {
   return block('jgChristmas_removePresents', {})
 }
-/** [jgChristmas] addLight */
+/** `jgChristmas_addLight` */
 export const jgChristmasAddLight = () => {
   return block('jgChristmas_addLight', {})
 }
-/** [jgChristmas] removeLights */
+/** `jgChristmas_removeLights` */
 export const jgChristmasRemoveLights = () => {
   return block('jgChristmas_removeLights', {})
 }
 
 // ---- Extension: jgClones (jg_clones/index.js) ----
-/** [jgClones] getCloneWithVariableSetTo — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
+/** `jgClones_getCloneWithVariableSetTo` — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
 export const jgClonesGetCloneWithVariableSetTo = (
   data: Str,
   varBlock: Str,
@@ -2045,7 +2047,7 @@ export const jgClonesGetCloneWithVariableSetTo = (
     },
   )
 }
-/** [jgClones] getCloneVariableWithVariableSetTo */
+/** `jgClones_getCloneVariableWithVariableSetTo` */
 export const jgClonesGetCloneVariableWithVariableSetTo = (
   var1: Str,
   var2: Str,
@@ -2076,7 +2078,7 @@ export const jgClonesGetCloneVariableWithVariableSetTo = (
     },
   )
 }
-/** [jgClones] setValueOnCloneWithVariableSetTo — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
+/** `jgClones_setValueOnCloneWithVariableSetTo` — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
 export const jgClonesSetValueOnCloneWithVariableSetTo = (
   data: Str,
   value1: Str,
@@ -2098,7 +2100,7 @@ export const jgClonesSetValueOnCloneWithVariableSetTo = (
     },
   })
 }
-/** [jgClones] setVariableOnCloneWithVariableSetTo */
+/** `jgClones_setVariableOnCloneWithVariableSetTo` */
 export const jgClonesSetVariableOnCloneWithVariableSetTo = (
   var1: Str,
   value1: Str,
@@ -2120,7 +2122,7 @@ export const jgClonesSetVariableOnCloneWithVariableSetTo = (
     },
   })
 }
-/** [jgClones] getMainSpriteData — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
+/** `jgClones_getMainSpriteData` — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
 export const jgClonesGetMainSpriteData = (data: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgClones_getMainSpriteData',
@@ -2133,7 +2135,7 @@ export const jgClonesGetMainSpriteData = (data: Str) => {
     },
   )
 }
-/** [jgClones] getVariableOnMainSprite */
+/** `jgClones_getVariableOnMainSprite` */
 export const jgClonesGetVariableOnMainSprite = (varBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgClones_getVariableOnMainSprite',
@@ -2146,7 +2148,7 @@ export const jgClonesGetVariableOnMainSprite = (varBlock: Str) => {
     },
   )
 }
-/** [jgClones] setValueOnMainSprite — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
+/** `jgClones_setValueOnMainSprite` — menu values (DATA: "x position", "y position", "direction", "rotation style", "visible", "costume number", "costume name", "size", "x stretch", "y stretch", "volume", "draggable", "tempo", "color effect", "fisheye effect", "whirl effect", "pixelate effect", "mosaic effect", "brightness effect", "ghost effect", "saturation effect", "red effect", "green effect", "blue effect", "opaque effect") */
 export const jgClonesSetValueOnMainSprite = (data: Str, value: Str) => {
   return block('jgClones_setValueOnMainSprite', {
     inputs: {
@@ -2157,7 +2159,7 @@ export const jgClonesSetValueOnMainSprite = (data: Str, value: Str) => {
     },
   })
 }
-/** [jgClones] setVariableOnMainSprite */
+/** `jgClones_setVariableOnMainSprite` */
 export const jgClonesSetVariableOnMainSprite = (varBlock: Str, value: Str) => {
   return block('jgClones_setVariableOnMainSprite', {
     inputs: {
@@ -2168,11 +2170,11 @@ export const jgClonesSetVariableOnMainSprite = (varBlock: Str, value: Str) => {
     },
   })
 }
-/** [jgClones] getIsClone */
+/** `jgClones_getIsClone` */
 export const jgClonesGetIsClone = () => {
   return valueBlock<HikkakuBool>('jgClones_getIsClone', {})
 }
-/** [jgClones] clonesInSprite */
+/** `jgClones_clonesInSprite` */
 export const jgClonesClonesInSprite = (sprite: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgClones_clonesInSprite', {
     inputs: {
@@ -2184,45 +2186,45 @@ export const jgClonesClonesInSprite = (sprite: Str) => {
 }
 
 // ---- Extension: jgDebugging (jg_debugging/index.js) ----
-/** [jgDebugging] openDebugger */
+/** `jgDebugging_openDebugger` */
 export const jgDebuggingOpenDebugger = () => {
   return block('jgDebugging_openDebugger', {})
 }
-/** [jgDebugging] closeDebugger */
+/** `jgDebugging_closeDebugger` */
 export const jgDebuggingCloseDebugger = () => {
   return block('jgDebugging_closeDebugger', {})
 }
-/** [jgDebugging] log */
+/** `jgDebugging_log` */
 export const jgDebuggingLog = (info: Str) => {
   return block('jgDebugging_log', {
     inputs: { INFO: fromPrimitiveSource(InputType.String, info, '') },
   })
 }
-/** [jgDebugging] warn */
+/** `jgDebugging_warn` */
 export const jgDebuggingWarn = (info: Str) => {
   return block('jgDebugging_warn', {
     inputs: { INFO: fromPrimitiveSource(InputType.String, info, '') },
   })
 }
-/** [jgDebugging] error */
+/** `jgDebugging_error` */
 export const jgDebuggingErrorBlock = (info: Str) => {
   return block('jgDebugging_error', {
     inputs: { INFO: fromPrimitiveSource(InputType.String, info, '') },
   })
 }
-/** [jgDebugging] breakpoint */
+/** `jgDebugging_breakpoint` */
 export const jgDebuggingBreakpoint = () => {
   return block('jgDebugging_breakpoint', {})
 }
 
 // ---- Extension: jgDev (jg_dev/index.js) ----
-/** [jgDev] stopSound */
+/** `jgDev_stopSound` */
 export const jgDevStopSound = (id: Str) => {
   return block('jgDev_stopSound', {
     inputs: { ID: fromPrimitiveSource(InputType.String, id, '') },
   })
 }
-/** [jgDev] starttimeSound */
+/** `jgDev_starttimeSound` */
 export const jgDevStarttimeSound = (id: Str, sex: Num) => {
   return block('jgDev_starttimeSound', {
     inputs: {
@@ -2231,7 +2233,7 @@ export const jgDevStarttimeSound = (id: Str, sex: Num) => {
     },
   })
 }
-/** [jgDev] transitionSound */
+/** `jgDev_transitionSound` */
 export const jgDevTransitionSound = (id: Str, sex: Num) => {
   return block('jgDev_transitionSound', {
     inputs: {
@@ -2240,7 +2242,7 @@ export const jgDevTransitionSound = (id: Str, sex: Num) => {
     },
   })
 }
-/** [jgDev] logArgs1 */
+/** `jgDev_logArgs1` */
 export const jgDevLogArgs1 = (input: Str, input2: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_logArgs1', {
     inputs: {
@@ -2249,7 +2251,7 @@ export const jgDevLogArgs1 = (input: Str, input2: Str) => {
     },
   })
 }
-/** [jgDev] logArgs2 */
+/** `jgDev_logArgs2` */
 export const jgDevLogArgs2 = (input: Str, input2: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_logArgs2', {
     inputs: {
@@ -2258,19 +2260,19 @@ export const jgDevLogArgs2 = (input: Str, input2: Str) => {
     },
   })
 }
-/** [jgDev] logArgs3 */
+/** `jgDev_logArgs3` */
 export const jgDevLogArgs3 = (input: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_logArgs3', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [jgDev] logArgs4 */
+/** `jgDev_logArgs4` */
 export const jgDevLogArgs4 = (input: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_logArgs4', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [jgDev] setEffectName */
+/** `jgDev_setEffectName` */
 export const jgDevSetEffectName = (effect: Str, value: Num) => {
   return block('jgDev_setEffectName', {
     inputs: {
@@ -2279,19 +2281,19 @@ export const jgDevSetEffectName = (effect: Str, value: Num) => {
     },
   })
 }
-/** [jgDev] setBlurEffect */
+/** `jgDev_setBlurEffect` */
 export const jgDevSetBlurEffect = (px: Num) => {
   return block('jgDev_setBlurEffect', {
     inputs: { PX: fromPrimitiveSource(InputType.Number, px, 0) },
   })
 }
-/** [jgDev] restartFromTheTop */
+/** `jgDev_restartFromTheTop` */
 export const jgDevRestartFromTheTop = (icon: Str) => {
   return block('jgDev_restartFromTheTop', {
     inputs: { ICON: fromPrimitiveSource(InputType.String, icon, '') },
   })
 }
-/** [jgDev] doodooBlockLolol */
+/** `jgDev_doodooBlockLolol` */
 export const jgDevDoodooBlockLolol = (input: Bool, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgDev_doodooBlockLolol', {
@@ -2301,7 +2303,7 @@ export const jgDevDoodooBlockLolol = (input: Bool, handler: () => void) => {
     },
   })
 }
-/** [jgDev] ifFalse */
+/** `jgDev_ifFalse` */
 export const jgDevIfFalse = (input: Bool, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgDev_ifFalse', {
@@ -2311,7 +2313,7 @@ export const jgDevIfFalse = (input: Bool, handler: () => void) => {
     },
   })
 }
-/** [jgDev] multiplyTest */
+/** `jgDev_multiplyTest` */
 export const jgDevMultiplyTest = (
   varBlock: Str,
   mult: Num,
@@ -2328,7 +2330,7 @@ export const jgDevMultiplyTest = (
     },
   })
 }
-/** [jgDev] compiledIfNot */
+/** `jgDev_compiledIfNot` */
 export const jgDevCompiledIfNot = (condition: Bool, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgDev_compiledIfNot', {
@@ -2338,17 +2340,17 @@ export const jgDevCompiledIfNot = (condition: Bool, handler: () => void) => {
     },
   })
 }
-/** [jgDev] compiledReturn */
+/** `jgDev_compiledReturn` */
 export const jgDevCompiledReturn = (returnBlock: Str) => {
   return block('jgDev_compiledReturn', {
     inputs: { RETURN: fromPrimitiveSource(InputType.String, returnBlock, '') },
   })
 }
-/** [jgDev] compiledOutput */
+/** `jgDev_compiledOutput` */
 export const jgDevCompiledOutput = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_compiledOutput', {})
 }
-/** [jgDev] branchNewThread */
+/** `jgDev_branchNewThread` */
 export const jgDevBranchNewThread = (handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgDev_branchNewThread', {
@@ -2357,7 +2359,7 @@ export const jgDevBranchNewThread = (handler: () => void) => {
     },
   })
 }
-/** [jgDev] whatthescallop — menu values (numtypeableDropdown: "item1", "item2", "item3"; typeableDropdown: "item1", "item2", "item3"; overridennumtypeableDropdown: "item1", "item2", "item3"; overridentypeableDropdown: "item1", "item2", "item3") */
+/** `jgDev_whatthescallop` — menu values (numtypeableDropdown: "item1", "item2", "item3"; typeableDropdown: "item1", "item2", "item3"; overridennumtypeableDropdown: "item1", "item2", "item3"; overridentypeableDropdown: "item1", "item2", "item3") */
 export const jgDevWhatthescallop = (
   numtypeableDropdown: Str,
   typeableDropdown: Str,
@@ -2393,11 +2395,11 @@ export const jgDevWhatthescallop = (
     },
   })
 }
-/** [jgDev] booleanMonitor */
+/** `jgDev_booleanMonitor` */
 export const jgDevBooleanMonitor = () => {
   return valueBlock<HikkakuBool>('jgDev_booleanMonitor', {})
 }
-/** [jgDev] ifFalseReturned */
+/** `jgDev_ifFalseReturned` */
 export const jgDevIfFalseReturned = (input: Bool, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgDev_ifFalseReturned', {
@@ -2407,7 +2409,7 @@ export const jgDevIfFalseReturned = (input: Bool, handler: () => void) => {
     },
   })
 }
-/** [jgDev] turbrowaorploop */
+/** `jgDev_turbrowaorploop` */
 export const jgDevTurbrowaorploop = (times: Num, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgDev_turbrowaorploop', {
@@ -2417,7 +2419,7 @@ export const jgDevTurbrowaorploop = (times: Num, handler: () => void) => {
     },
   })
 }
-/** [jgDev] alignmentTestate */
+/** `jgDev_alignmentTestate` */
 export const jgDevAlignmentTestate = (
   handler: () => void,
   handler2: () => void,
@@ -2434,11 +2436,11 @@ export const jgDevAlignmentTestate = (
     },
   })
 }
-/** [jgDev] squareReporter */
+/** `jgDev_squareReporter` */
 export const jgDevSquareReporter = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_squareReporter', {})
 }
-/** [jgDev] branchIndicatorTest */
+/** `jgDev_branchIndicatorTest` */
 export const jgDevBranchIndicatorTest = (handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgDev_branchIndicatorTest', {
@@ -2447,15 +2449,15 @@ export const jgDevBranchIndicatorTest = (handler: () => void) => {
     },
   })
 }
-/** [jgDev] givesAnError */
+/** `jgDev_givesAnError` */
 export const jgDevGivesAnError = () => {
   return block('jgDev_givesAnError', {})
 }
-/** [jgDev] hiddenBoolean */
+/** `jgDev_hiddenBoolean` */
 export const jgDevHiddenBoolean = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_hiddenBoolean', {})
 }
-/** [jgDev] varvarvavvarvarvar */
+/** `jgDev_varvarvavvarvarvar` */
 export const jgDevVarvarvavvarvarvar = (variable: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_varvarvavvarvarvar', {
     inputs: {
@@ -2465,7 +2467,7 @@ export const jgDevVarvarvavvarvarvar = (variable: Str) => {
     },
   })
 }
-/** [jgDev] varvarvavvarvar */
+/** `jgDev_varvarvavvarvar` */
 export const jgDevVarvarvavvarvar = (variable: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_varvarvavvarvar', {
     inputs: {
@@ -2480,15 +2482,15 @@ export const jgDevVarvarvavvarvar = (variable: Str) => {
     },
   })
 }
-/** [jgDev] green */
+/** `jgDev_green` */
 export const jgDevGreen = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_green', {})
 }
-/** [jgDev] duplicato */
+/** `jgDev_duplicato` */
 export const jgDevDuplicato = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_duplicato', {})
 }
-/** [jgDev] theheheuoihew9h9 */
+/** `jgDev_theheheuoihew9h9` */
 export const jgDevTheheheuoihew9h9 = (sep: Str, duplic: Str) => {
   return block('jgDev_theheheuoihew9h9', {
     inputs: {
@@ -2497,7 +2499,7 @@ export const jgDevTheheheuoihew9h9 = (sep: Str, duplic: Str) => {
     },
   })
 }
-/** [jgDev] variable */
+/** `jgDev_variable` */
 export const jgDevVariable = (varBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_variable', {
     inputs: {
@@ -2507,7 +2509,7 @@ export const jgDevVariable = (varBlock: Str) => {
     },
   })
 }
-/** [jgDev] theheheuoihew9h9666 */
+/** `jgDev_theheheuoihew9h9666` */
 export const jgDevTheheheuoihew9h9666 = (sep: Str, duplic: Str) => {
   return block('jgDev_theheheuoihew9h9666', {
     inputs: {
@@ -2516,54 +2518,54 @@ export const jgDevTheheheuoihew9h9666 = (sep: Str, duplic: Str) => {
     },
   })
 }
-/** [jgDev] docsScreenshotBlock */
+/** `jgDev_docsScreenshotBlock` */
 export const jgDevDocsScreenshotBlock = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_docsScreenshotBlock',
     {},
   )
 }
-/** [jgDev] costumeTypeTest */
+/** `jgDev_costumeTypeTest` */
 export const jgDevCostumeTypeTest = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_costumeTypeTest', {})
 }
-/** [jgDev] costumeTypeTestSame */
+/** `jgDev_costumeTypeTestSame` */
 export const jgDevCostumeTypeTestSame = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_costumeTypeTestSame',
     {},
   )
 }
-/** [jgDev] spriteDefaultType */
+/** `jgDev_spriteDefaultType` */
 export const jgDevSpriteDefaultType = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_spriteDefaultType',
     {},
   )
 }
-/** [jgDev] spriteDefaultTypeOther */
+/** `jgDev_spriteDefaultTypeOther` */
 export const jgDevSpriteDefaultTypeOther = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_spriteDefaultTypeOther',
     {},
   )
 }
-/** [jgDev] costumeDefaultType */
+/** `jgDev_costumeDefaultType` */
 export const jgDevCostumeDefaultType = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_costumeDefaultType',
     {},
   )
 }
-/** [jgDev] soundDefaultType */
+/** `jgDev_soundDefaultType` */
 export const jgDevSoundDefaultType = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_soundDefaultType', {})
 }
-/** [jgDev] epicLabelTest */
+/** `jgDev_epicLabelTest` */
 export const jgDevEpicLabelTest = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_epicLabelTest', {})
 }
-/** [jgDev] epicLabelTest2 — menu values (TYPE: "block", "function") */
+/** `jgDev_epicLabelTest2` — menu values (TYPE: "block", "function") */
 export const jgDevEpicLabelTest2 = (type: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_epicLabelTest2', {
     inputs: {
@@ -2578,96 +2580,96 @@ export const jgDevEpicLabelTest2 = (type: Str) => {
     },
   })
 }
-/** [jgDev] customShapeOCTAGONAL */
+/** `jgDev_customShapeOCTAGONAL` */
 export const jgDevCustomShapeOCTAGONAL = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeOCTAGONAL',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeBUMPED */
+/** `jgDev_customShapeBUMPED` */
 export const jgDevCustomShapeBUMPED = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_customShapeBUMPED', {
     inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') },
   })
 }
-/** [jgDev] customShapeINDENTED */
+/** `jgDev_customShapeINDENTED` */
 export const jgDevCustomShapeINDENTED = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeINDENTED',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeSCRAPPED */
+/** `jgDev_customShapeSCRAPPED` */
 export const jgDevCustomShapeSCRAPPED = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeSCRAPPED',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeARROW */
+/** `jgDev_customShapeARROW` */
 export const jgDevCustomShapeARROW = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_customShapeARROW', {
     inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') },
   })
 }
-/** [jgDev] customShapeTICKET */
+/** `jgDev_customShapeTICKET` */
 export const jgDevCustomShapeTICKET = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDev_customShapeTICKET', {
     inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') },
   })
 }
-/** [jgDev] customShapeInputOCTAGONAL */
+/** `jgDev_customShapeInputOCTAGONAL` */
 export const jgDevCustomShapeInputOCTAGONAL = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeInputOCTAGONAL',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeInputBUMPED */
+/** `jgDev_customShapeInputBUMPED` */
 export const jgDevCustomShapeInputBUMPED = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeInputBUMPED',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeInputINDENTED */
+/** `jgDev_customShapeInputINDENTED` */
 export const jgDevCustomShapeInputINDENTED = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeInputINDENTED',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeInputSCRAPPED */
+/** `jgDev_customShapeInputSCRAPPED` */
 export const jgDevCustomShapeInputSCRAPPED = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeInputSCRAPPED',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeInputARROW */
+/** `jgDev_customShapeInputARROW` */
 export const jgDevCustomShapeInputARROW = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeInputARROW',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] customShapeInputTICKET */
+/** `jgDev_customShapeInputTICKET` */
 export const jgDevCustomShapeInputTICKET = (test: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDev_customShapeInputTICKET',
     { inputs: { TEST: fromPrimitiveSource(InputType.String, test, '') } },
   )
 }
-/** [jgDev] switches_noparams */
+/** `jgDev_switches_noparams` */
 export const jgDevSwitchesNoparams = () => {
   return block('jgDev_switches_noparams', {})
 }
-/** [jgDev] switches_noparams2 */
+/** `jgDev_switches_noparams2` */
 export const jgDevSwitchesNoparams2 = () => {
   return block('jgDev_switches_noparams2', {})
 }
-/** [jgDev] switches_params */
+/** `jgDev_switches_params` */
 export const jgDevSwitchesParams = (p1: Str, p2: Str) => {
   return block('jgDev_switches_params', {
     inputs: {
@@ -2676,7 +2678,7 @@ export const jgDevSwitchesParams = (p1: Str, p2: Str) => {
     },
   })
 }
-/** [jgDev] switches_params2 */
+/** `jgDev_switches_params2` */
 export const jgDevSwitchesParams2 = (p1: Str, p2: Str) => {
   return block('jgDev_switches_params2', {
     inputs: {
@@ -2685,11 +2687,11 @@ export const jgDevSwitchesParams2 = (p1: Str, p2: Str) => {
     },
   })
 }
-/** [jgDev] switches_createparams */
+/** `jgDev_switches_createparams` */
 export const jgDevSwitchesCreateparams = () => {
   return block('jgDev_switches_createparams', {})
 }
-/** [jgDev] switches_deleteparams */
+/** `jgDev_switches_deleteparams` */
 export const jgDevSwitchesDeleteparams = (p1: Str, p2: Num) => {
   return block('jgDev_switches_deleteparams', {
     inputs: {
@@ -2698,7 +2700,7 @@ export const jgDevSwitchesDeleteparams = (p1: Str, p2: Num) => {
     },
   })
 }
-/** [jgDev] switches_renameparams */
+/** `jgDev_switches_renameparams` */
 export const jgDevSwitchesRenameparams = (p1: Str, p2: Num) => {
   return block('jgDev_switches_renameparams', {
     inputs: {
@@ -2707,7 +2709,7 @@ export const jgDevSwitchesRenameparams = (p1: Str, p2: Num) => {
     },
   })
 }
-/** [jgDev] switches_renameparams2 */
+/** `jgDev_switches_renameparams2` */
 export const jgDevSwitchesRenameparams2 = (p3: Str, p1: Num) => {
   return block('jgDev_switches_renameparams2', {
     inputs: {
@@ -2716,19 +2718,19 @@ export const jgDevSwitchesRenameparams2 = (p3: Str, p1: Num) => {
     },
   })
 }
-/** [jgDev] switches_shadow1 */
+/** `jgDev_switches_shadow1` */
 export const jgDevSwitchesShadow1 = (p1: Str) => {
   return block('jgDev_switches_shadow1', {
     inputs: { p1: fromPrimitiveSource(InputType.String, p1, '') },
   })
 }
-/** [jgDev] switches_shadow2 */
+/** `jgDev_switches_shadow2` */
 export const jgDevSwitchesShadow2 = (p1: Num) => {
   return block('jgDev_switches_shadow2', {
     inputs: { p1: fromPrimitiveSource(InputType.Number, p1, 0) },
   })
 }
-/** [jgDev] switches_menu1 — menu values (p1: "aaaa!", "oh no", "why do i need this many", "an extra one IG.") */
+/** `jgDev_switches_menu1` — menu values (p1: "aaaa!", "oh no", "why do i need this many", "an extra one IG.") */
 export const jgDevSwitchesMenu1 = (p1: Str) => {
   return block('jgDev_switches_menu1', {
     inputs: {
@@ -2738,7 +2740,7 @@ export const jgDevSwitchesMenu1 = (p1: Str) => {
     },
   })
 }
-/** [jgDev] switches_menu2 — menu values (p1: "ok", "I only need a couple here.") */
+/** `jgDev_switches_menu2` — menu values (p1: "ok", "I only need a couple here.") */
 export const jgDevSwitchesMenu2 = (p1: Str) => {
   return block('jgDev_switches_menu2', {
     inputs: {
@@ -2748,7 +2750,7 @@ export const jgDevSwitchesMenu2 = (p1: Str) => {
     },
   })
 }
-/** [jgDev] switches_broken — menu values (p1: "ok", "I only need a couple here.") */
+/** `jgDev_switches_broken` — menu values (p1: "ok", "I only need a couple here.") */
 export const jgDevSwitchesBroken = (p1: Str) => {
   return block('jgDev_switches_broken', {
     inputs: {
@@ -2760,7 +2762,7 @@ export const jgDevSwitchesBroken = (p1: Str) => {
 }
 
 // ---- Extension: jgDooDoo (jg_doodoo/index.js) ----
-/** [jgDooDoo] returnSelectedCharacter */
+/** `jgDooDoo_returnSelectedCharacter` */
 export const jgDooDooReturnSelectedCharacter = (char: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDooDoo_returnSelectedCharacter',
@@ -2773,36 +2775,36 @@ export const jgDooDooReturnSelectedCharacter = (char: Str) => {
     },
   )
 }
-/** [jgDooDoo] fullNameIp */
+/** `jgDooDoo_fullNameIp` */
 export const jgDooDooFullNameIp = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDooDoo_fullNameIp', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgDooDoo] randomStartupIp */
+/** `jgDooDoo_randomStartupIp` */
 export const jgDooDooRandomStartupIp = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgDooDoo_randomStartupIp',
     {},
   )
 }
-/** [jgDooDoo] chicago */
+/** `jgDooDoo_chicago` */
 export const jgDooDooChicago = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgDooDoo_chicago', {})
 }
-/** [jgDooDoo] doodoo */
+/** `jgDooDoo_doodoo` */
 export const jgDooDooDoodoo = () => {
   return block('jgDooDoo_doodoo', {})
 }
-/** [jgDooDoo] visualReportbad */
+/** `jgDooDoo_visualReportbad` */
 export const jgDooDooVisualReportbad = () => {
   return block('jgDooDoo_visualReportbad', {})
 }
-/** [jgDooDoo] launchroblox */
+/** `jgDooDoo_launchroblox` */
 export const jgDooDooLaunchroblox = () => {
   return block('jgDooDoo_launchroblox', {})
 }
-/** [jgDooDoo] launchrobloxgame */
+/** `jgDooDoo_launchrobloxgame` */
 export const jgDooDooLaunchrobloxgame = (id: Num) => {
   return block('jgDooDoo_launchrobloxgame', {
     inputs: { ID: fromPrimitiveSource(InputType.Number, id, 0) },
@@ -2810,7 +2812,7 @@ export const jgDooDooLaunchrobloxgame = (id: Num) => {
 }
 
 // ---- Extension: jgEasySave (jg_easySave/index.js) ----
-/** [jgEasySave] addVarToSave */
+/** `jgEasySave_addVarToSave` */
 export const jgEasySaveAddVarToSave = (varBlock: Str) => {
   return block('jgEasySave_addVarToSave', {
     inputs: {
@@ -2820,7 +2822,7 @@ export const jgEasySaveAddVarToSave = (varBlock: Str) => {
     },
   })
 }
-/** [jgEasySave] addListToSave */
+/** `jgEasySave_addListToSave` */
 export const jgEasySaveAddListToSave = (list: Str) => {
   return block('jgEasySave_addListToSave', {
     inputs: {
@@ -2832,15 +2834,15 @@ export const jgEasySaveAddListToSave = (list: Str) => {
 }
 
 // ---- Extension: jgExtendedAudio (jg_audio/index.js) ----
-/** [jgExtendedAudio] createAudioGroup */
+/** `jgExtendedAudio_createAudioGroup` */
 export const jgExtendedAudioCreateAudioGroup = () => {
   return block('jgExtendedAudio_createAudioGroup', {})
 }
-/** [jgExtendedAudio] deleteAudioGroup */
+/** `jgExtendedAudio_deleteAudioGroup` */
 export const jgExtendedAudioDeleteAudioGroup = () => {
   return block('jgExtendedAudio_deleteAudioGroup', {})
 }
-/** [jgExtendedAudio] audioGroupGet */
+/** `jgExtendedAudio_audioGroupGet` */
 export const jgExtendedAudioAudioGroupGet = (audiogroup: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgExtendedAudio_audioGroupGet',
@@ -2858,7 +2860,7 @@ export const jgExtendedAudioAudioGroupGet = (audiogroup: Str) => {
     },
   )
 }
-/** [jgExtendedAudio] audioGroupSetVolumeSpeedPitchPan — menu values (VSPP: "volume", "speed", "pitch", "pan") */
+/** `jgExtendedAudio_audioGroupSetVolumeSpeedPitchPan` — menu values (VSPP: "volume", "speed", "pitch", "pan") */
 export const jgExtendedAudioAudioGroupSetVolumeSpeedPitchPan = (
   audiogroup: Str,
   vspp: Str,
@@ -2876,7 +2878,7 @@ export const jgExtendedAudioAudioGroupSetVolumeSpeedPitchPan = (
     },
   })
 }
-/** [jgExtendedAudio] audioGroupGetModifications — menu values (OPTION: "volume", "speed", "pitch", "pan") */
+/** `jgExtendedAudio_audioGroupGetModifications` — menu values (OPTION: "volume", "speed", "pitch", "pan") */
 export const jgExtendedAudioAudioGroupGetModifications = (
   audiogroup: Str,
   option: Str,
@@ -2900,7 +2902,7 @@ export const jgExtendedAudioAudioGroupGetModifications = (
     },
   )
 }
-/** [jgExtendedAudio] audioSourceCreate — menu values (CREATEOPTION: "create", "delete") */
+/** `jgExtendedAudio_audioSourceCreate` — menu values (CREATEOPTION: "create", "delete") */
 export const jgExtendedAudioAudioSourceCreate = (
   createoption: Str,
   nameBlock: Str,
@@ -2930,7 +2932,7 @@ export const jgExtendedAudioAudioSourceCreate = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceDuplicate */
+/** `jgExtendedAudio_audioSourceDuplicate` */
 export const jgExtendedAudioAudioSourceDuplicate = (
   nameBlock: Str,
   copy: Str,
@@ -2960,7 +2962,7 @@ export const jgExtendedAudioAudioSourceDuplicate = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceReverse */
+/** `jgExtendedAudio_audioSourceReverse` */
 export const jgExtendedAudioAudioSourceReverse = (
   nameBlock: Str,
   copy: Str,
@@ -2990,7 +2992,7 @@ export const jgExtendedAudioAudioSourceReverse = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceDeleteAll — menu values (DELETEOPTION: "delete", "play", "pause", "stop") */
+/** `jgExtendedAudio_audioSourceDeleteAll` — menu values (DELETEOPTION: "delete", "play", "pause", "stop") */
 export const jgExtendedAudioAudioSourceDeleteAll = (
   deleteoption: Str,
   audiogroup: Str,
@@ -3011,7 +3013,7 @@ export const jgExtendedAudioAudioSourceDeleteAll = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceSetScratch */
+/** `jgExtendedAudio_audioSourceSetScratch` */
 export const jgExtendedAudioAudioSourceSetScratch = (
   nameBlock: Str,
   audiogroup: Str,
@@ -3036,7 +3038,7 @@ export const jgExtendedAudioAudioSourceSetScratch = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceSetUrl */
+/** `jgExtendedAudio_audioSourceSetUrl` */
 export const jgExtendedAudioAudioSourceSetUrl = (
   nameBlock: Str,
   audiogroup: Str,
@@ -3059,7 +3061,7 @@ export const jgExtendedAudioAudioSourceSetUrl = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourcePlayerOption — menu values (PLAYEROPTION: "play", "pause", "stop") */
+/** `jgExtendedAudio_audioSourcePlayerOption` — menu values (PLAYEROPTION: "play", "pause", "stop") */
 export const jgExtendedAudioAudioSourcePlayerOption = (
   playeroption: Str,
   nameBlock: Str,
@@ -3089,7 +3091,7 @@ export const jgExtendedAudioAudioSourcePlayerOption = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceSetLoop — menu values (LOOP: "loop", "not loop") */
+/** `jgExtendedAudio_audioSourceSetLoop` — menu values (LOOP: "loop", "not loop") */
 export const jgExtendedAudioAudioSourceSetLoop = (
   nameBlock: Str,
   audiogroup: Str,
@@ -3114,7 +3116,7 @@ export const jgExtendedAudioAudioSourceSetLoop = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceSetTime2 — menu values (NAME: "time", "start", "end", "start loop", "end loop"; TIMEPOS: "time", "start", "end", "start loop", "end loop") */
+/** `jgExtendedAudio_audioSourceSetTime2` — menu values (NAME: "time", "start", "end", "start loop", "end loop"; TIMEPOS: "time", "start", "end", "start loop", "end loop") */
 export const jgExtendedAudioAudioSourceSetTime2 = (
   nameBlock: Str,
   timepos: Str,
@@ -3141,7 +3143,7 @@ export const jgExtendedAudioAudioSourceSetTime2 = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceSetVolumeSpeedPitchPan — menu values (NAME: "volume", "speed", "pitch", "pan"; VSPP: "volume", "speed", "pitch", "pan") */
+/** `jgExtendedAudio_audioSourceSetVolumeSpeedPitchPan` — menu values (NAME: "volume", "speed", "pitch", "pan"; VSPP: "volume", "speed", "pitch", "pan") */
 export const jgExtendedAudioAudioSourceSetVolumeSpeedPitchPan = (
   nameBlock: Str,
   vspp: Str,
@@ -3163,7 +3165,7 @@ export const jgExtendedAudioAudioSourceSetVolumeSpeedPitchPan = (
     },
   })
 }
-/** [jgExtendedAudio] audioSourceGetModificationsBoolean — menu values (NAME: "playing", "paused", "looping"; OPTION: "playing", "paused", "looping") */
+/** `jgExtendedAudio_audioSourceGetModificationsBoolean` — menu values (NAME: "playing", "paused", "looping"; OPTION: "playing", "paused", "looping") */
 export const jgExtendedAudioAudioSourceGetModificationsBoolean = (
   nameBlock: Str,
   option: Str,
@@ -3196,7 +3198,7 @@ export const jgExtendedAudioAudioSourceGetModificationsBoolean = (
     },
   )
 }
-/** [jgExtendedAudio] audioSourceGetModificationsNormal — menu values (NAME: "volume", "speed", "pitch", "pan", "time position", "output volume", "start position", "end position", "start loop position", "end loop position", "sound length", "origin sound", "dominant frequency"; OPTION: "volume", "speed", "pitch", "pan", "time position", "output volume", "start position", "end position", "start loop position", "end loop position", "sound length", "origin sound", "dominant frequency") */
+/** `jgExtendedAudio_audioSourceGetModificationsNormal` — menu values (NAME: "volume", "speed", "pitch", "pan", "time position", "output volume", "start position", "end position", "start loop position", "end loop position", "sound length", "origin sound", "dominant frequency"; OPTION: "volume", "speed", "pitch", "pan", "time position", "output volume", "start position", "end position", "start loop position", "end loop position", "sound length", "origin sound", "dominant frequency") */
 export const jgExtendedAudioAudioSourceGetModificationsNormal = (
   nameBlock: Str,
   option: Str,
@@ -3229,7 +3231,7 @@ export const jgExtendedAudioAudioSourceGetModificationsNormal = (
     },
   )
 }
-/** [jgExtendedAudio] audioSourceSetTime */
+/** `jgExtendedAudio_audioSourceSetTime` */
 export const jgExtendedAudioAudioSourceSetTime = (
   nameBlock: Str,
   audiogroup: Str,
@@ -3254,11 +3256,11 @@ export const jgExtendedAudioAudioSourceSetTime = (
 }
 
 // ---- Extension: jgFiles (jg_files/index.js) ----
-/** [jgFiles] isFileReaderSupported */
+/** `jgFiles_isFileReaderSupported` */
 export const jgFilesIsFileReaderSupported = () => {
   return valueBlock<HikkakuBool>('jgFiles_isFileReaderSupported', {})
 }
-/** [jgFiles] askUserForFileOfType */
+/** `jgFiles_askUserForFileOfType` */
 export const jgFilesAskUserForFileOfType = (fileType: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgFiles_askUserForFileOfType',
@@ -3269,7 +3271,7 @@ export const jgFilesAskUserForFileOfType = (fileType: Str) => {
     },
   )
 }
-/** [jgFiles] askUserForFileOfTypeAsArrayBuffer */
+/** `jgFiles_askUserForFileOfTypeAsArrayBuffer` */
 export const jgFilesAskUserForFileOfTypeAsArrayBuffer = (fileType: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgFiles_askUserForFileOfTypeAsArrayBuffer',
@@ -3280,7 +3282,7 @@ export const jgFilesAskUserForFileOfTypeAsArrayBuffer = (fileType: Str) => {
     },
   )
 }
-/** [jgFiles] askUserForFileOfTypeAsDataUri */
+/** `jgFiles_askUserForFileOfTypeAsDataUri` */
 export const jgFilesAskUserForFileOfTypeAsDataUri = (fileType: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgFiles_askUserForFileOfTypeAsDataUri',
@@ -3291,7 +3293,7 @@ export const jgFilesAskUserForFileOfTypeAsDataUri = (fileType: Str) => {
     },
   )
 }
-/** [jgFiles] downloadFile */
+/** `jgFiles_downloadFile` */
 export const jgFilesDownloadFile = (fileContent: Str, fileName: Str) => {
   return block('jgFiles_downloadFile', {
     inputs: {
@@ -3300,7 +3302,7 @@ export const jgFilesDownloadFile = (fileContent: Str, fileName: Str) => {
     },
   })
 }
-/** [jgFiles] downloadFileDataUri */
+/** `jgFiles_downloadFileDataUri` */
 export const jgFilesDownloadFileDataUri = (fileContent: Str, fileName: Str) => {
   return block('jgFiles_downloadFileDataUri', {
     inputs: {
@@ -3309,7 +3311,7 @@ export const jgFilesDownloadFileDataUri = (fileContent: Str, fileName: Str) => {
     },
   })
 }
-/** [jgFiles] downloadFileBuffer */
+/** `jgFiles_downloadFileBuffer` */
 export const jgFilesDownloadFileBuffer = (fileContent: Str, fileName: Str) => {
   return block('jgFiles_downloadFileBuffer', {
     inputs: {
@@ -3320,73 +3322,73 @@ export const jgFilesDownloadFileBuffer = (fileContent: Str, fileName: Str) => {
 }
 
 // ---- Extension: jgIframe (jg_iframe/index.js) ----
-/** [jgIframe] createIframeElement */
+/** `jgIframe_createIframeElement` */
 export const jgIframeCreateIframeElement = () => {
   return block('jgIframe_createIframeElement', {})
 }
-/** [jgIframe] deleteIframeElement */
+/** `jgIframe_deleteIframeElement` */
 export const jgIframeDeleteIframeElement = () => {
   return block('jgIframe_deleteIframeElement', {})
 }
-/** [jgIframe] iframeElementExists */
+/** `jgIframe_iframeElementExists` */
 export const jgIframeIframeElementExists = () => {
   return valueBlock<HikkakuBool>('jgIframe_iframeElementExists', {})
 }
-/** [jgIframe] whenIframeIsLoaded */
+/** `jgIframe_whenIframeIsLoaded` */
 export const jgIframeWhenIframeIsLoaded = (stack?: () => void) => {
   const res = block('jgIframe_whenIframeIsLoaded', { topLevel: true })
   attachStack(res.id, stack)
   return res
 }
-/** [jgIframe] setIframeUrl */
+/** `jgIframe_setIframeUrl` */
 export const jgIframeSetIframeUrl = (url: Str) => {
   return block('jgIframe_setIframeUrl', {
     inputs: { URL: fromPrimitiveSource(InputType.String, url, '') },
   })
 }
-/** [jgIframe] setIframePosLeft */
+/** `jgIframe_setIframePosLeft` */
 export const jgIframeSetIframePosLeft = (x: Num) => {
   return block('jgIframe_setIframePosLeft', {
     inputs: { X: fromPrimitiveSource(InputType.Number, x, 0) },
   })
 }
-/** [jgIframe] setIframePosTop */
+/** `jgIframe_setIframePosTop` */
 export const jgIframeSetIframePosTop = (y: Num) => {
   return block('jgIframe_setIframePosTop', {
     inputs: { Y: fromPrimitiveSource(InputType.Number, y, 0) },
   })
 }
-/** [jgIframe] setIframeSizeWidth */
+/** `jgIframe_setIframeSizeWidth` */
 export const jgIframeSetIframeSizeWidth = (width: Num) => {
   return block('jgIframe_setIframeSizeWidth', {
     inputs: { WIDTH: fromPrimitiveSource(InputType.Number, width, 0) },
   })
 }
-/** [jgIframe] setIframeSizeHeight */
+/** `jgIframe_setIframeSizeHeight` */
 export const jgIframeSetIframeSizeHeight = (height: Num) => {
   return block('jgIframe_setIframeSizeHeight', {
     inputs: { HEIGHT: fromPrimitiveSource(InputType.Number, height, 0) },
   })
 }
-/** [jgIframe] setIframeRotation */
+/** `jgIframe_setIframeRotation` */
 export const jgIframeSetIframeRotation = (rotate: Num) => {
   return block('jgIframe_setIframeRotation', {
     inputs: { ROTATE: fromPrimitiveSource(InputType.Number, rotate, 0) },
   })
 }
-/** [jgIframe] setIframeBackgroundColor */
+/** `jgIframe_setIframeBackgroundColor` */
 export const jgIframeSetIframeBackgroundColor = (color: Str) => {
   return block('jgIframe_setIframeBackgroundColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [jgIframe] setIframeBackgroundOpacity */
+/** `jgIframe_setIframeBackgroundOpacity` */
 export const jgIframeSetIframeBackgroundOpacity = (ghost: Num) => {
   return block('jgIframe_setIframeBackgroundOpacity', {
     inputs: { GHOST: fromPrimitiveSource(InputType.Number, ghost, 0) },
   })
 }
-/** [jgIframe] setIframeClickable — menu values (USABLE: "interactable", "non-interactable") */
+/** `jgIframe_setIframeClickable` — menu values (USABLE: "interactable", "non-interactable") */
 export const jgIframeSetIframeClickable = (usable: Str) => {
   return block('jgIframe_setIframeClickable', {
     inputs: {
@@ -3401,73 +3403,73 @@ export const jgIframeSetIframeClickable = (usable: Str) => {
     },
   })
 }
-/** [jgIframe] showIframeElement */
+/** `jgIframe_showIframeElement` */
 export const jgIframeShowIframeElement = () => {
   return block('jgIframe_showIframeElement', {})
 }
-/** [jgIframe] hideIframeElement */
+/** `jgIframe_hideIframeElement` */
 export const jgIframeHideIframeElement = () => {
   return block('jgIframe_hideIframeElement', {})
 }
-/** [jgIframe] getIframeLeft */
+/** `jgIframe_getIframeLeft` */
 export const jgIframeGetIframeLeft = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgIframe_getIframeLeft', {})
 }
-/** [jgIframe] getIframeTop */
+/** `jgIframe_getIframeTop` */
 export const jgIframeGetIframeTop = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgIframe_getIframeTop', {})
 }
-/** [jgIframe] getIframeWidth */
+/** `jgIframe_getIframeWidth` */
 export const jgIframeGetIframeWidth = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgIframe_getIframeWidth',
     {},
   )
 }
-/** [jgIframe] getIframeHeight */
+/** `jgIframe_getIframeHeight` */
 export const jgIframeGetIframeHeight = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgIframe_getIframeHeight',
     {},
   )
 }
-/** [jgIframe] getIframeRotation */
+/** `jgIframe_getIframeRotation` */
 export const jgIframeGetIframeRotation = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgIframe_getIframeRotation',
     {},
   )
 }
-/** [jgIframe] getIframeBackgroundColor */
+/** `jgIframe_getIframeBackgroundColor` */
 export const jgIframeGetIframeBackgroundColor = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgIframe_getIframeBackgroundColor',
     {},
   )
 }
-/** [jgIframe] getIframeBackgroundOpacity */
+/** `jgIframe_getIframeBackgroundOpacity` */
 export const jgIframeGetIframeBackgroundOpacity = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgIframe_getIframeBackgroundOpacity',
     {},
   )
 }
-/** [jgIframe] getIframeTargetUrl */
+/** `jgIframe_getIframeTargetUrl` */
 export const jgIframeGetIframeTargetUrl = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgIframe_getIframeTargetUrl',
     {},
   )
 }
-/** [jgIframe] iframeElementIsHidden */
+/** `jgIframe_iframeElementIsHidden` */
 export const jgIframeIframeElementIsHidden = () => {
   return valueBlock<HikkakuBool>('jgIframe_iframeElementIsHidden', {})
 }
-/** [jgIframe] getIframeClickable */
+/** `jgIframe_getIframeClickable` */
 export const jgIframeGetIframeClickable = () => {
   return valueBlock<HikkakuBool>('jgIframe_getIframeClickable', {})
 }
-/** [jgIframe] iframeElementSetEffect */
+/** `jgIframe_iframeElementSetEffect` */
 export const jgIframeIframeElementSetEffect = (effect: Str, amount: Num) => {
   return block('jgIframe_iframeElementSetEffect', {
     inputs: {
@@ -3478,7 +3480,7 @@ export const jgIframeIframeElementSetEffect = (effect: Str, amount: Num) => {
     },
   })
 }
-/** [jgIframe] iframeElementChangeEffect */
+/** `jgIframe_iframeElementChangeEffect` */
 export const jgIframeIframeElementChangeEffect = (effect: Str, amount: Num) => {
   return block('jgIframe_iframeElementChangeEffect', {
     inputs: {
@@ -3489,11 +3491,11 @@ export const jgIframeIframeElementChangeEffect = (effect: Str, amount: Num) => {
     },
   })
 }
-/** [jgIframe] iframeElementClearEffects */
+/** `jgIframe_iframeElementClearEffects` */
 export const jgIframeIframeElementClearEffects = () => {
   return block('jgIframe_iframeElementClearEffects', {})
 }
-/** [jgIframe] getIframeEffectAmount */
+/** `jgIframe_getIframeEffectAmount` */
 export const jgIframeGetIframeEffectAmount = (effect: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgIframe_getIframeEffectAmount',
@@ -3508,7 +3510,7 @@ export const jgIframeGetIframeEffectAmount = (effect: Str) => {
 }
 
 // ---- Extension: jgInterfaces (jg_interfaces/index.js) ----
-/** [jgInterfaces] createButton */
+/** `jgInterfaces_createButton` */
 export const jgInterfacesCreateButton = (nameBlock: Str, text: Str) => {
   return block('jgInterfaces_createButton', {
     inputs: {
@@ -3517,7 +3519,7 @@ export const jgInterfacesCreateButton = (nameBlock: Str, text: Str) => {
     },
   })
 }
-/** [jgInterfaces] createTextInput */
+/** `jgInterfaces_createTextInput` */
 export const jgInterfacesCreateTextInput = (
   nameBlock: Str,
   placeholder: Str,
@@ -3531,7 +3533,7 @@ export const jgInterfacesCreateTextInput = (
     },
   })
 }
-/** [jgInterfaces] createTextBox */
+/** `jgInterfaces_createTextBox` */
 export const jgInterfacesCreateTextBox = (
   nameBlock: Str,
   placeholder: Str,
@@ -3547,7 +3549,7 @@ export const jgInterfacesCreateTextBox = (
     },
   })
 }
-/** [jgInterfaces] createDropdown */
+/** `jgInterfaces_createDropdown` */
 export const jgInterfacesCreateDropdown = (nameBlock: Str, label: Str) => {
   return block('jgInterfaces_createDropdown', {
     inputs: {
@@ -3556,7 +3558,7 @@ export const jgInterfacesCreateDropdown = (nameBlock: Str, label: Str) => {
     },
   })
 }
-/** [jgInterfaces] createCheckbox */
+/** `jgInterfaces_createCheckbox` */
 export const jgInterfacesCreateCheckbox = (nameBlock: Str, label: Str) => {
   return block('jgInterfaces_createCheckbox', {
     inputs: {
@@ -3565,7 +3567,7 @@ export const jgInterfacesCreateCheckbox = (nameBlock: Str, label: Str) => {
     },
   })
 }
-/** [jgInterfaces] createSlider */
+/** `jgInterfaces_createSlider` */
 export const jgInterfacesCreateSlider = (
   nameBlock: Str,
   min: Num,
@@ -3579,19 +3581,19 @@ export const jgInterfacesCreateSlider = (
     },
   })
 }
-/** [jgInterfaces] createScrollingArea */
+/** `jgInterfaces_createScrollingArea` */
 export const jgInterfacesCreateScrollingArea = (nameBlock: Str) => {
   return block('jgInterfaces_createScrollingArea', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgInterfaces] createMultiselect */
+/** `jgInterfaces_createMultiselect` */
 export const jgInterfacesCreateMultiselect = (nameBlock: Str) => {
   return block('jgInterfaces_createMultiselect', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgInterfaces] createGroup */
+/** `jgInterfaces_createGroup` */
 export const jgInterfacesCreateGroup = (nameBlock: Str) => {
   return block('jgInterfaces_createGroup', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
@@ -3599,13 +3601,13 @@ export const jgInterfacesCreateGroup = (nameBlock: Str) => {
 }
 
 // ---- Extension: jgJSON (jg_json/index.js) ----
-/** [jgJSON] json_validate */
+/** `jgJSON_json_validate` */
 export const jgJSONJsonValidate = (json: Str) => {
   return valueBlock<HikkakuBool>('jgJSON_json_validate', {
     inputs: { json: fromPrimitiveSource(InputType.String, json, '') },
   })
 }
-/** [jgJSON] getValueFromJSON */
+/** `jgJSON_getValueFromJSON` */
 export const jgJSONGetValueFromJSON = (value: Str, json: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_getValueFromJSON', {
     inputs: {
@@ -3614,7 +3616,7 @@ export const jgJSONGetValueFromJSON = (value: Str, json: Str) => {
     },
   })
 }
-/** [jgJSON] getTreeValueFromJSON */
+/** `jgJSON_getTreeValueFromJSON` */
 export const jgJSONGetTreeValueFromJSON = (value: Str, json: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJSON_getTreeValueFromJSON',
@@ -3626,7 +3628,7 @@ export const jgJSONGetTreeValueFromJSON = (value: Str, json: Str) => {
     },
   )
 }
-/** [jgJSON] setValueToKeyInJSON */
+/** `jgJSON_setValueToKeyInJSON` */
 export const jgJSONSetValueToKeyInJSON = (value: Str, key: Str, json: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJSON_setValueToKeyInJSON',
@@ -3639,7 +3641,7 @@ export const jgJSONSetValueToKeyInJSON = (value: Str, key: Str, json: Str) => {
     },
   )
 }
-/** [jgJSON] json_delete */
+/** `jgJSON_json_delete` */
 export const jgJSONJsonDelete = (json: Str, key: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_delete', {
     inputs: {
@@ -3648,19 +3650,19 @@ export const jgJSONJsonDelete = (json: Str, key: Str) => {
     },
   })
 }
-/** [jgJSON] json_values */
+/** `jgJSON_json_values` */
 export const jgJSONJsonValues = (json: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_values', {
     inputs: { json: fromPrimitiveSource(InputType.String, json, '') },
   })
 }
-/** [jgJSON] json_keys */
+/** `jgJSON_json_keys` */
 export const jgJSONJsonKeys = (json: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_keys', {
     inputs: { json: fromPrimitiveSource(InputType.String, json, '') },
   })
 }
-/** [jgJSON] json_has */
+/** `jgJSON_json_has` */
 export const jgJSONJsonHas = (json: Str, key: Str) => {
   return valueBlock<HikkakuBool>('jgJSON_json_has', {
     inputs: {
@@ -3669,7 +3671,7 @@ export const jgJSONJsonHas = (json: Str, key: Str) => {
     },
   })
 }
-/** [jgJSON] json_combine */
+/** `jgJSON_json_combine` */
 export const jgJSONJsonCombine = (one: Str, two: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_combine', {
     inputs: {
@@ -3678,13 +3680,13 @@ export const jgJSONJsonCombine = (one: Str, two: Str) => {
     },
   })
 }
-/** [jgJSON] json_array_validate */
+/** `jgJSON_json_array_validate` */
 export const jgJSONJsonArrayValidate = (array: Str) => {
   return valueBlock<HikkakuBool>('jgJSON_json_array_validate', {
     inputs: { array: fromPrimitiveSource(InputType.String, array, '') },
   })
 }
-/** [jgJSON] json_array_split */
+/** `jgJSON_json_array_split` */
 export const jgJSONJsonArraySplit = (text: Str, delimeter: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_split', {
     inputs: {
@@ -3693,7 +3695,7 @@ export const jgJSONJsonArraySplit = (text: Str, delimeter: Str) => {
     },
   })
 }
-/** [jgJSON] json_array_join */
+/** `jgJSON_json_array_join` */
 export const jgJSONJsonArrayJoin = (array: Str, delimeter: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_join', {
     inputs: {
@@ -3702,7 +3704,7 @@ export const jgJSONJsonArrayJoin = (array: Str, delimeter: Str) => {
     },
   })
 }
-/** [jgJSON] json_array_push */
+/** `jgJSON_json_array_push` */
 export const jgJSONJsonArrayPush = (array: Str, item: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_push', {
     inputs: {
@@ -3711,7 +3713,7 @@ export const jgJSONJsonArrayPush = (array: Str, item: Str) => {
     },
   })
 }
-/** [jgJSON] json_array_concatLayer1 */
+/** `jgJSON_json_array_concatLayer1` */
 export const jgJSONJsonArrayConcatLayer1 = (array1: Str, array2: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJSON_json_array_concatLayer1',
@@ -3723,7 +3725,7 @@ export const jgJSONJsonArrayConcatLayer1 = (array1: Str, array2: Str) => {
     },
   )
 }
-/** [jgJSON] json_array_concatLayer2 */
+/** `jgJSON_json_array_concatLayer2` */
 export const jgJSONJsonArrayConcatLayer2 = (
   array1: Str,
   array2: Str,
@@ -3740,7 +3742,7 @@ export const jgJSONJsonArrayConcatLayer2 = (
     },
   )
 }
-/** [jgJSON] json_array_delete */
+/** `jgJSON_json_array_delete` */
 export const jgJSONJsonArrayDelete = (array: Str, index: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_delete', {
     inputs: {
@@ -3749,14 +3751,14 @@ export const jgJSONJsonArrayDelete = (array: Str, index: Num) => {
     },
   })
 }
-/** [jgJSON] json_array_reverse */
+/** `jgJSON_json_array_reverse` */
 export const jgJSONJsonArrayReverse = (array: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJSON_json_array_reverse',
     { inputs: { array: fromPrimitiveSource(InputType.String, array, '') } },
   )
 }
-/** [jgJSON] json_array_insert */
+/** `jgJSON_json_array_insert` */
 export const jgJSONJsonArrayInsert = (array: Str, index: Num, value: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_insert', {
     inputs: {
@@ -3766,7 +3768,7 @@ export const jgJSONJsonArrayInsert = (array: Str, index: Num, value: Str) => {
     },
   })
 }
-/** [jgJSON] json_array_set */
+/** `jgJSON_json_array_set` */
 export const jgJSONJsonArraySet = (array: Str, index: Num, value: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_set', {
     inputs: {
@@ -3776,7 +3778,7 @@ export const jgJSONJsonArraySet = (array: Str, index: Num, value: Str) => {
     },
   })
 }
-/** [jgJSON] json_array_get */
+/** `jgJSON_json_array_get` */
 export const jgJSONJsonArrayGet = (array: Str, index: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_get', {
     inputs: {
@@ -3785,7 +3787,7 @@ export const jgJSONJsonArrayGet = (array: Str, index: Num) => {
     },
   })
 }
-/** [jgJSON] json_array_indexofNostart */
+/** `jgJSON_json_array_indexofNostart` */
 export const jgJSONJsonArrayIndexofNostart = (array: Str, value: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJSON_json_array_indexofNostart',
@@ -3797,7 +3799,7 @@ export const jgJSONJsonArrayIndexofNostart = (array: Str, value: Str) => {
     },
   )
 }
-/** [jgJSON] json_array_indexof */
+/** `jgJSON_json_array_indexof` */
 export const jgJSONJsonArrayIndexof = (array: Str, number: Num, value: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJSON_json_array_indexof',
@@ -3810,13 +3812,13 @@ export const jgJSONJsonArrayIndexof = (array: Str, number: Num, value: Str) => {
     },
   )
 }
-/** [jgJSON] json_array_length */
+/** `jgJSON_json_array_length` */
 export const jgJSONJsonArrayLength = (array: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_length', {
     inputs: { array: fromPrimitiveSource(InputType.String, array, '') },
   })
 }
-/** [jgJSON] json_array_contains */
+/** `jgJSON_json_array_contains` */
 export const jgJSONJsonArrayContains = (array: Str, value: Str) => {
   return valueBlock<HikkakuBool>('jgJSON_json_array_contains', {
     inputs: {
@@ -3825,7 +3827,7 @@ export const jgJSONJsonArrayContains = (array: Str, value: Str) => {
     },
   })
 }
-/** [jgJSON] json_array_flat */
+/** `jgJSON_json_array_flat` */
 export const jgJSONJsonArrayFlat = (array: Str, layer: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgJSON_json_array_flat', {
     inputs: {
@@ -3834,7 +3836,7 @@ export const jgJSONJsonArrayFlat = (array: Str, layer: Num) => {
     },
   })
 }
-/** [jgJSON] json_array_getrange */
+/** `jgJSON_json_array_getrange` */
 export const jgJSONJsonArrayGetrange = (
   array: Str,
   index1: Num,
@@ -3851,13 +3853,13 @@ export const jgJSONJsonArrayGetrange = (
     },
   )
 }
-/** [jgJSON] json_array_isempty */
+/** `jgJSON_json_array_isempty` */
 export const jgJSONJsonArrayIsempty = (array: Str) => {
   return valueBlock<HikkakuBool>('jgJSON_json_array_isempty', {
     inputs: { array: fromPrimitiveSource(InputType.String, array, '') },
   })
 }
-/** [jgJSON] json_array_listtoarray */
+/** `jgJSON_json_array_listtoarray` */
 export const jgJSONJsonArrayListtoarray = (list: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJSON_json_array_listtoarray',
@@ -3870,7 +3872,7 @@ export const jgJSONJsonArrayListtoarray = (list: Str) => {
     },
   )
 }
-/** [jgJSON] json_array_tolist */
+/** `jgJSON_json_array_tolist` */
 export const jgJSONJsonArrayTolist = (list: Str, array: Str) => {
   return block('jgJSON_json_array_tolist', {
     inputs: {
@@ -3883,15 +3885,15 @@ export const jgJSONJsonArrayTolist = (list: Str, array: Str) => {
 }
 
 // ---- Extension: jgJavascript (jg_javascript/index.js) ----
-/** [jgJavascript] unsandbox */
+/** `jgJavascript_unsandbox` */
 export const jgJavascriptUnsandbox = () => {
   return block('jgJavascript_unsandbox', {})
 }
-/** [jgJavascript] sandbox */
+/** `jgJavascript_sandbox` */
 export const jgJavascriptSandbox = () => {
   return block('jgJavascript_sandbox', {})
 }
-/** [jgJavascript] javascriptHat */
+/** `jgJavascript_javascriptHat` */
 export const jgJavascriptJavascriptHat = (code: Str, stack?: () => void) => {
   const res = block('jgJavascript_javascriptHat', {
     inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') },
@@ -3900,20 +3902,20 @@ export const jgJavascriptJavascriptHat = (code: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [jgJavascript] javascriptStack */
+/** `jgJavascript_javascriptStack` */
 export const jgJavascriptJavascriptStack = (code: Str) => {
   return block('jgJavascript_javascriptStack', {
     inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') },
   })
 }
-/** [jgJavascript] javascriptString */
+/** `jgJavascript_javascriptString` */
 export const jgJavascriptJavascriptString = (code: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgJavascript_javascriptString',
     { inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') } },
   )
 }
-/** [jgJavascript] javascriptBool */
+/** `jgJavascript_javascriptBool` */
 export const jgJavascriptJavascriptBool = (code: Str) => {
   return valueBlock<HikkakuBool>('jgJavascript_javascriptBool', {
     inputs: { CODE: fromPrimitiveSource(InputType.String, code, '') },
@@ -3921,11 +3923,11 @@ export const jgJavascriptJavascriptBool = (code: Str) => {
 }
 
 // ---- Extension: jgPackagerApplications (jg_packagerApplications/index.js) ----
-/** [jgPackagerApplications] isPackaged */
+/** `jgPackagerApplications_isPackaged` */
 export const jgPackagerApplicationsIsPackaged = () => {
   return valueBlock<HikkakuBool>('jgPackagerApplications_isPackaged', {})
 }
-/** [jgPackagerApplications] moveWindow */
+/** `jgPackagerApplications_moveWindow` */
 export const jgPackagerApplicationsMoveWindow = (x: Num, y: Num) => {
   return block('jgPackagerApplications_moveWindow', {
     inputs: {
@@ -3934,45 +3936,45 @@ export const jgPackagerApplicationsMoveWindow = (x: Num, y: Num) => {
     },
   })
 }
-/** [jgPackagerApplications] setX */
+/** `jgPackagerApplications_setX` */
 export const jgPackagerApplicationsSetX = (x: Num) => {
   return block('jgPackagerApplications_setX', {
     inputs: { X: fromPrimitiveSource(InputType.Number, x, 0) },
   })
 }
-/** [jgPackagerApplications] changeX */
+/** `jgPackagerApplications_changeX` */
 export const jgPackagerApplicationsChangeX = (x: Num) => {
   return block('jgPackagerApplications_changeX', {
     inputs: { X: fromPrimitiveSource(InputType.Number, x, 0) },
   })
 }
-/** [jgPackagerApplications] setY */
+/** `jgPackagerApplications_setY` */
 export const jgPackagerApplicationsSetY = (y: Num) => {
   return block('jgPackagerApplications_setY', {
     inputs: { Y: fromPrimitiveSource(InputType.Number, y, 0) },
   })
 }
-/** [jgPackagerApplications] changeY */
+/** `jgPackagerApplications_changeY` */
 export const jgPackagerApplicationsChangeY = (y: Num) => {
   return block('jgPackagerApplications_changeY', {
     inputs: { Y: fromPrimitiveSource(InputType.Number, y, 0) },
   })
 }
-/** [jgPackagerApplications] windowX */
+/** `jgPackagerApplications_windowX` */
 export const jgPackagerApplicationsWindowX = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPackagerApplications_windowX',
     {},
   )
 }
-/** [jgPackagerApplications] windowY */
+/** `jgPackagerApplications_windowY` */
 export const jgPackagerApplicationsWindowY = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPackagerApplications_windowY',
     {},
   )
 }
-/** [jgPackagerApplications] resizeWindow */
+/** `jgPackagerApplications_resizeWindow` */
 export const jgPackagerApplicationsResizeWindow = (width: Num, height: Num) => {
   return block('jgPackagerApplications_resizeWindow', {
     inputs: {
@@ -3981,70 +3983,70 @@ export const jgPackagerApplicationsResizeWindow = (width: Num, height: Num) => {
     },
   })
 }
-/** [jgPackagerApplications] windowWidth */
+/** `jgPackagerApplications_windowWidth` */
 export const jgPackagerApplicationsWindowWidth = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPackagerApplications_windowWidth',
     {},
   )
 }
-/** [jgPackagerApplications] windowHeight */
+/** `jgPackagerApplications_windowHeight` */
 export const jgPackagerApplicationsWindowHeight = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPackagerApplications_windowHeight',
     {},
   )
 }
-/** [jgPackagerApplications] enableFullscreen */
+/** `jgPackagerApplications_enableFullscreen` */
 export const jgPackagerApplicationsEnableFullscreen = () => {
   return block('jgPackagerApplications_enableFullscreen', {})
 }
-/** [jgPackagerApplications] exitFullscreen */
+/** `jgPackagerApplications_exitFullscreen` */
 export const jgPackagerApplicationsExitFullscreen = () => {
   return block('jgPackagerApplications_exitFullscreen', {})
 }
-/** [jgPackagerApplications] isFullscreen */
+/** `jgPackagerApplications_isFullscreen` */
 export const jgPackagerApplicationsIsFullscreen = () => {
   return valueBlock<HikkakuBool>('jgPackagerApplications_isFullscreen', {})
 }
-/** [jgPackagerApplications] screenWidth */
+/** `jgPackagerApplications_screenWidth` */
 export const jgPackagerApplicationsScreenWidth = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPackagerApplications_screenWidth',
     {},
   )
 }
-/** [jgPackagerApplications] screenHeight */
+/** `jgPackagerApplications_screenHeight` */
 export const jgPackagerApplicationsScreenHeight = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPackagerApplications_screenHeight',
     {},
   )
 }
-/** [jgPackagerApplications] setWindowName */
+/** `jgPackagerApplications_setWindowName` */
 export const jgPackagerApplicationsSetWindowName = (nameBlock: Str) => {
   return block('jgPackagerApplications_setWindowName', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgPackagerApplications] getWindowName */
+/** `jgPackagerApplications_getWindowName` */
 export const jgPackagerApplicationsGetWindowName = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPackagerApplications_getWindowName',
     {},
   )
 }
-/** [jgPackagerApplications] isFocused */
+/** `jgPackagerApplications_isFocused` */
 export const jgPackagerApplicationsIsFocused = () => {
   return valueBlock<HikkakuBool>('jgPackagerApplications_isFocused', {})
 }
-/** [jgPackagerApplications] closeWindow */
+/** `jgPackagerApplications_closeWindow` */
 export const jgPackagerApplicationsCloseWindow = () => {
   return block('jgPackagerApplications_closeWindow', {})
 }
 
 // ---- Extension: jgPathfinding (jg_pathfinding/index.js) ----
-/** [jgPathfinding] createBlockadeAt */
+/** `jgPathfinding_createBlockadeAt` */
 export const jgPathfindingCreateBlockadeAt = (
   x1: Num,
   y1: Num,
@@ -4060,11 +4062,11 @@ export const jgPathfindingCreateBlockadeAt = (
     },
   })
 }
-/** [jgPathfinding] clearBlockades */
+/** `jgPathfinding_clearBlockades` */
 export const jgPathfindingClearBlockades = () => {
   return block('jgPathfinding_clearBlockades', {})
 }
-/** [jgPathfinding] setPatherXY */
+/** `jgPathfinding_setPatherXY` */
 export const jgPathfindingSetPatherXY = (x: Num, y: Num) => {
   return block('jgPathfinding_setPatherXY', {
     inputs: {
@@ -4073,7 +4075,7 @@ export const jgPathfindingSetPatherXY = (x: Num, y: Num) => {
     },
   })
 }
-/** [jgPathfinding] setWidthHeight */
+/** `jgPathfinding_setWidthHeight` */
 export const jgPathfindingSetWidthHeight = (width: Num, height: Num) => {
   return block('jgPathfinding_setWidthHeight', {
     inputs: {
@@ -4082,7 +4084,7 @@ export const jgPathfindingSetWidthHeight = (width: Num, height: Num) => {
     },
   })
 }
-/** [jgPathfinding] pathToSpot */
+/** `jgPathfinding_pathToSpot` */
 export const jgPathfindingPathToSpot = (x: Num, y: Num) => {
   return block('jgPathfinding_pathToSpot', {
     inputs: {
@@ -4091,13 +4093,13 @@ export const jgPathfindingPathToSpot = (x: Num, y: Num) => {
     },
   })
 }
-/** [jgPathfinding] setListToPath */
+/** `jgPathfinding_setListToPath` */
 export const jgPathfindingSetListToPath = (list: Str) => {
   return block('jgPathfinding_setListToPath', {
     inputs: { LIST: fromPrimitiveSource(InputType.String, list, '') },
   })
 }
-/** [jgPathfinding] getPathAs — menu values (TYPE: "json arrays", "json array with objects", "json object", "comma seperated list") */
+/** `jgPathfinding_getPathAs` — menu values (TYPE: "json arrays", "json array with objects", "json object", "comma seperated list") */
 export const jgPathfindingGetPathAs = (type: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPathfinding_getPathAs', {
     inputs: {
@@ -4114,172 +4116,172 @@ export const jgPathfindingGetPathAs = (type: Str) => {
 }
 
 // ---- Extension: jgPrism (jg_prism/index.js) ----
-/** [jgPrism] playAudioFromUrl */
+/** `jgPrism_playAudioFromUrl` */
 export const jgPrismPlayAudioFromUrl = (url: Str) => {
   return block('jgPrism_playAudioFromUrl', {
     inputs: { URL: fromPrimitiveSource(InputType.String, url, '') },
   })
 }
-/** [jgPrism] setAudioToLooping */
+/** `jgPrism_setAudioToLooping` */
 export const jgPrismSetAudioToLooping = () => {
   return block('jgPrism_setAudioToLooping', {})
 }
-/** [jgPrism] setAudioToNotLooping */
+/** `jgPrism_setAudioToNotLooping` */
 export const jgPrismSetAudioToNotLooping = () => {
   return block('jgPrism_setAudioToNotLooping', {})
 }
-/** [jgPrism] pauseAudio */
+/** `jgPrism_pauseAudio` */
 export const jgPrismPauseAudio = () => {
   return block('jgPrism_pauseAudio', {})
 }
-/** [jgPrism] playAudio */
+/** `jgPrism_playAudio` */
 export const jgPrismPlayAudio = () => {
   return block('jgPrism_playAudio', {})
 }
-/** [jgPrism] setAudioPlaybackSpeed */
+/** `jgPrism_setAudioPlaybackSpeed` */
 export const jgPrismSetAudioPlaybackSpeed = (speed: Num) => {
   return block('jgPrism_setAudioPlaybackSpeed', {
     inputs: { SPEED: fromPrimitiveSource(InputType.Number, speed, 0) },
   })
 }
-/** [jgPrism] getAudioPlaybackSpeed */
+/** `jgPrism_getAudioPlaybackSpeed` */
 export const jgPrismGetAudioPlaybackSpeed = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_getAudioPlaybackSpeed',
     {},
   )
 }
-/** [jgPrism] setAudioPosition */
+/** `jgPrism_setAudioPosition` */
 export const jgPrismSetAudioPosition = (position: Num) => {
   return block('jgPrism_setAudioPosition', {
     inputs: { POSITION: fromPrimitiveSource(InputType.Number, position, 0) },
   })
 }
-/** [jgPrism] getAudioPosition */
+/** `jgPrism_getAudioPosition` */
 export const jgPrismGetAudioPosition = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_getAudioPosition',
     {},
   )
 }
-/** [jgPrism] setAudioVolume */
+/** `jgPrism_setAudioVolume` */
 export const jgPrismSetAudioVolume = (volume: Num) => {
   return block('jgPrism_setAudioVolume', {
     inputs: { VOLUME: fromPrimitiveSource(InputType.Number, volume, 0) },
   })
 }
-/** [jgPrism] getAudioVolume */
+/** `jgPrism_getAudioVolume` */
 export const jgPrismGetAudioVolume = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPrism_getAudioVolume', {})
 }
-/** [jgPrism] screenshotStage */
+/** `jgPrism_screenshotStage` */
 export const jgPrismScreenshotStage = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_screenshotStage',
     {},
   )
 }
-/** [jgPrism] dataUriOfCostume */
+/** `jgPrism_dataUriOfCostume` */
 export const jgPrismDataUriOfCostume = (index: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPrism_dataUriOfCostume', {
     inputs: { INDEX: fromPrimitiveSource(InputType.Number, index, 0) },
   })
 }
-/** [jgPrism] dataUriFromImageUrl */
+/** `jgPrism_dataUriFromImageUrl` */
 export const jgPrismDataUriFromImageUrl = (url: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_dataUriFromImageUrl',
     { inputs: { URL: fromPrimitiveSource(InputType.String, url, '') } },
   )
 }
-/** [jgPrism] dataUriFromArrayBuffer */
+/** `jgPrism_dataUriFromArrayBuffer` */
 export const jgPrismDataUriFromArrayBuffer = (buffer: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_dataUriFromArrayBuffer',
     { inputs: { BUFFER: fromPrimitiveSource(InputType.String, buffer, '') } },
   )
 }
-/** [jgPrism] arrayBufferFromDataUri */
+/** `jgPrism_arrayBufferFromDataUri` */
 export const jgPrismArrayBufferFromDataUri = (url: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_arrayBufferFromDataUri',
     { inputs: { URL: fromPrimitiveSource(InputType.String, url, '') } },
   )
 }
-/** [jgPrism] currentMouseScrollX */
+/** `jgPrism_currentMouseScrollX` */
 export const jgPrismCurrentMouseScrollX = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_currentMouseScrollX',
     {},
   )
 }
-/** [jgPrism] currentMouseScroll */
+/** `jgPrism_currentMouseScroll` */
 export const jgPrismCurrentMouseScroll = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_currentMouseScroll',
     {},
   )
 }
-/** [jgPrism] currentMouseScrollZ */
+/** `jgPrism_currentMouseScrollZ` */
 export const jgPrismCurrentMouseScrollZ = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_currentMouseScrollZ',
     {},
   )
 }
-/** [jgPrism] base64Encode */
+/** `jgPrism_base64Encode` */
 export const jgPrismBase64Encode = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPrism_base64Encode', {
     inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') },
   })
 }
-/** [jgPrism] base64Decode */
+/** `jgPrism_base64Decode` */
 export const jgPrismBase64Decode = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPrism_base64Decode', {
     inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') },
   })
 }
-/** [jgPrism] fromCharacterCodeString */
+/** `jgPrism_fromCharacterCodeString` */
 export const jgPrismFromCharacterCodeString = (text: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_fromCharacterCodeString',
     { inputs: { TEXT: fromPrimitiveSource(InputType.Number, text, 0) } },
   )
 }
-/** [jgPrism] toCharacterCodeString */
+/** `jgPrism_toCharacterCodeString` */
 export const jgPrismToCharacterCodeString = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_toCharacterCodeString',
     { inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') } },
   )
 }
-/** [jgPrism] lib_deflate_deflateArray */
+/** `jgPrism_lib_deflate_deflateArray` */
 export const jgPrismLibDeflateDeflateArray = (array: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_lib_deflate_deflateArray',
     { inputs: { ARRAY: fromPrimitiveSource(InputType.String, array, '') } },
   )
 }
-/** [jgPrism] lib_deflate_inflateArray */
+/** `jgPrism_lib_deflate_inflateArray` */
 export const jgPrismLibDeflateInflateArray = (array: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgPrism_lib_deflate_inflateArray',
     { inputs: { ARRAY: fromPrimitiveSource(InputType.String, array, '') } },
   )
 }
-/** [jgPrism] NumericalEncode */
+/** `jgPrism_NumericalEncode` */
 export const jgPrismNumericalEncode = (data: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPrism_NumericalEncode', {
     inputs: { DATA: fromPrimitiveSource(InputType.String, data, '') },
   })
 }
-/** [jgPrism] NumericalDecode */
+/** `jgPrism_NumericalDecode` */
 export const jgPrismNumericalDecode = (encoded: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPrism_NumericalDecode', {
     inputs: { ENCODED: fromPrimitiveSource(InputType.String, encoded, '') },
   })
 }
-/** [jgPrism] evaluate */
+/** `jgPrism_evaluate` */
 export const jgPrismEvaluate = (javascript: Str) => {
   return block('jgPrism_evaluate', {
     inputs: {
@@ -4287,7 +4289,7 @@ export const jgPrismEvaluate = (javascript: Str) => {
     },
   })
 }
-/** [jgPrism] evaluate2 */
+/** `jgPrism_evaluate2` */
 export const jgPrismEvaluate2 = (javascript: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgPrism_evaluate2', {
     inputs: {
@@ -4295,7 +4297,7 @@ export const jgPrismEvaluate2 = (javascript: Str) => {
     },
   })
 }
-/** [jgPrism] evaluate3 */
+/** `jgPrism_evaluate3` */
 export const jgPrismEvaluate3 = (javascript: Str, stack?: () => void) => {
   const res = block('jgPrism_evaluate3', {
     inputs: {
@@ -4308,13 +4310,13 @@ export const jgPrismEvaluate3 = (javascript: Str, stack?: () => void) => {
 }
 
 // ---- Extension: jgRuntime (jg_runtime/index.js) ----
-/** [jgRuntime] addSpriteUrl */
+/** `jgRuntime_addSpriteUrl` */
 export const jgRuntimeAddSpriteUrl = (url: Str) => {
   return block('jgRuntime_addSpriteUrl', {
     inputs: { URL: fromPrimitiveSource(InputType.String, url, '') },
   })
 }
-/** [jgRuntime] addCostumeUrl */
+/** `jgRuntime_addCostumeUrl` */
 export const jgRuntimeAddCostumeUrl = (url: Str, nameBlock: Str) => {
   return block('jgRuntime_addCostumeUrl', {
     inputs: {
@@ -4323,7 +4325,7 @@ export const jgRuntimeAddCostumeUrl = (url: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jgRuntime] addCostumeUrlForceMime — menu values (costtype: "png", "bmp", "jpg", "jpeg", "jfif", "webp", "gif", "vector") */
+/** `jgRuntime_addCostumeUrlForceMime` — menu values (costtype: "png", "bmp", "jpg", "jpeg", "jfif", "webp", "gif", "vector") */
 export const jgRuntimeAddCostumeUrlForceMime = (
   costtype: Str,
   url: Str,
@@ -4344,7 +4346,7 @@ export const jgRuntimeAddCostumeUrlForceMime = (
     },
   })
 }
-/** [jgRuntime] addSoundUrl */
+/** `jgRuntime_addSoundUrl` */
 export const jgRuntimeAddSoundUrl = (url: Str, nameBlock: Str) => {
   return block('jgRuntime_addSoundUrl', {
     inputs: {
@@ -4353,34 +4355,34 @@ export const jgRuntimeAddSoundUrl = (url: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jgRuntime] loadProjectDataUrl */
+/** `jgRuntime_loadProjectDataUrl` */
 export const jgRuntimeLoadProjectDataUrl = (url: Str) => {
   return block('jgRuntime_loadProjectDataUrl', {
     inputs: { URL: fromPrimitiveSource(InputType.String, url, '') },
   })
 }
-/** [jgRuntime] getIndexOfCostume */
+/** `jgRuntime_getIndexOfCostume` */
 export const jgRuntimeGetIndexOfCostume = (costume: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getIndexOfCostume',
     { inputs: { costume: fromPrimitiveSource(InputType.String, costume, '') } },
   )
 }
-/** [jgRuntime] getIndexOfSound */
+/** `jgRuntime_getIndexOfSound` */
 export const jgRuntimeGetIndexOfSound = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getIndexOfSound',
     { inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') } },
   )
 }
-/** [jgRuntime] getProjectDataUrl */
+/** `jgRuntime_getProjectDataUrl` */
 export const jgRuntimeGetProjectDataUrl = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getProjectDataUrl',
     {},
   )
 }
-/** [jgRuntime] setStageSize */
+/** `jgRuntime_setStageSize` */
 export const jgRuntimeSetStageSize = (width: Num, height: Num) => {
   return block('jgRuntime_setStageSize', {
     inputs: {
@@ -4389,21 +4391,21 @@ export const jgRuntimeSetStageSize = (width: Num, height: Num) => {
     },
   })
 }
-/** [jgRuntime] getStageWidth */
+/** `jgRuntime_getStageWidth` */
 export const jgRuntimeGetStageWidth = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getStageWidth',
     {},
   )
 }
-/** [jgRuntime] getStageHeight */
+/** `jgRuntime_getStageHeight` */
 export const jgRuntimeGetStageHeight = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getStageHeight',
     {},
   )
 }
-/** [jgRuntime] updateRuntimeConfig — menu values (OPTION: "turbo mode", "high quality pen", "offscreen sprites", "remove miscellaneous limits", "disable offscreen rendering", "disable direction clamping", "interpolation", "warp timer"; ENABLED: "on", "off") */
+/** `jgRuntime_updateRuntimeConfig` — menu values (OPTION: "turbo mode", "high quality pen", "offscreen sprites", "remove miscellaneous limits", "disable offscreen rendering", "disable direction clamping", "interpolation", "warp timer"; ENABLED: "on", "off") */
 export const jgRuntimeUpdateRuntimeConfig = (option: Str, enabled: Str) => {
   return block('jgRuntime_updateRuntimeConfig', {
     inputs: {
@@ -4421,7 +4423,7 @@ export const jgRuntimeUpdateRuntimeConfig = (option: Str, enabled: Str) => {
     },
   })
 }
-/** [jgRuntime] changeRenderingCapping — menu values (OPTION: "animated text resolution"; CAPPED: "uncapped", "capped", "fixed") */
+/** `jgRuntime_changeRenderingCapping` — menu values (OPTION: "animated text resolution"; CAPPED: "uncapped", "capped", "fixed") */
 export const jgRuntimeChangeRenderingCapping = (option: Str, capped: Str) => {
   return block('jgRuntime_changeRenderingCapping', {
     inputs: {
@@ -4444,7 +4446,7 @@ export const jgRuntimeChangeRenderingCapping = (option: Str, capped: Str) => {
     },
   })
 }
-/** [jgRuntime] setRenderingNumber — menu values (OPTION: "animated text resolution") */
+/** `jgRuntime_setRenderingNumber` — menu values (OPTION: "animated text resolution") */
 export const jgRuntimeSetRenderingNumber = (option: Num, num: Num) => {
   return block('jgRuntime_setRenderingNumber', {
     inputs: {
@@ -4460,7 +4462,7 @@ export const jgRuntimeSetRenderingNumber = (option: Num, num: Num) => {
     },
   })
 }
-/** [jgRuntime] runtimeConfigEnabled — menu values (OPTION: "turbo mode", "high quality pen", "offscreen sprites", "remove miscellaneous limits", "disable offscreen rendering", "disable direction clamping", "interpolation", "warp timer") */
+/** `jgRuntime_runtimeConfigEnabled` — menu values (OPTION: "turbo mode", "high quality pen", "offscreen sprites", "remove miscellaneous limits", "disable offscreen rendering", "disable direction clamping", "interpolation", "warp timer") */
 export const jgRuntimeRuntimeConfigEnabled = (option: Str) => {
   return valueBlock<HikkakuBool>('jgRuntime_runtimeConfigEnabled', {
     inputs: {
@@ -4475,11 +4477,11 @@ export const jgRuntimeRuntimeConfigEnabled = (option: Str) => {
     },
   })
 }
-/** [jgRuntime] turboModeEnabled */
+/** `jgRuntime_turboModeEnabled` */
 export const jgRuntimeTurboModeEnabled = () => {
   return valueBlock<HikkakuBool>('jgRuntime_turboModeEnabled', {})
 }
-/** [jgRuntime] setMaxClones — menu values (MAX: "100", "128", "300", "500", "1000", "1024", "5000", "10000", "16384", "Infinity") */
+/** `jgRuntime_setMaxClones` — menu values (MAX: "100", "128", "300", "500", "1000", "1024", "5000", "10000", "16384", "Infinity") */
 export const jgRuntimeSetMaxClones = (max: Str) => {
   return block('jgRuntime_setMaxClones', {
     inputs: {
@@ -4489,73 +4491,73 @@ export const jgRuntimeSetMaxClones = (max: Str) => {
     },
   })
 }
-/** [jgRuntime] maxAmountOfClones */
+/** `jgRuntime_maxAmountOfClones` */
 export const jgRuntimeMaxAmountOfClones = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_maxAmountOfClones',
     {},
   )
 }
-/** [jgRuntime] amountOfClones */
+/** `jgRuntime_amountOfClones` */
 export const jgRuntimeAmountOfClones = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_amountOfClones',
     {},
   )
 }
-/** [jgRuntime] getIsClone */
+/** `jgRuntime_getIsClone` */
 export const jgRuntimeGetIsClone = () => {
   return valueBlock<HikkakuBool>('jgRuntime_getIsClone', {})
 }
-/** [jgRuntime] setMaxFrameRate */
+/** `jgRuntime_setMaxFrameRate` */
 export const jgRuntimeSetMaxFrameRate = (framerate: Num) => {
   return block('jgRuntime_setMaxFrameRate', {
     inputs: { FRAMERATE: fromPrimitiveSource(InputType.Number, framerate, 0) },
   })
 }
-/** [jgRuntime] getMaxFrameRate */
+/** `jgRuntime_getMaxFrameRate` */
 export const jgRuntimeGetMaxFrameRate = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getMaxFrameRate',
     {},
   )
 }
-/** [jgRuntime] getFrameRate */
+/** `jgRuntime_getFrameRate` */
 export const jgRuntimeGetFrameRate = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgRuntime_getFrameRate', {})
 }
-/** [jgRuntime] setBackgroundColor */
+/** `jgRuntime_setBackgroundColor` */
 export const jgRuntimeSetBackgroundColor = (color: Str) => {
   return block('jgRuntime_setBackgroundColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [jgRuntime] getBackgroundColor */
+/** `jgRuntime_getBackgroundColor` */
 export const jgRuntimeGetBackgroundColor = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getBackgroundColor',
     {},
   )
 }
-/** [jgRuntime] pauseScript */
+/** `jgRuntime_pauseScript` */
 export const jgRuntimePauseScript = (nameBlock: Str) => {
   return block('jgRuntime_pauseScript', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgRuntime] unpauseScript */
+/** `jgRuntime_unpauseScript` */
 export const jgRuntimeUnpauseScript = (nameBlock: Str) => {
   return block('jgRuntime_unpauseScript', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgRuntime] isScriptPaused */
+/** `jgRuntime_isScriptPaused` */
 export const jgRuntimeIsScriptPaused = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jgRuntime_isScriptPaused', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgRuntime] variables_createVariable — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
+/** `jgRuntime_variables_createVariable` — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
 export const jgRuntimeVariablesCreateVariable = (
   nameBlock: Str,
   scope: Str,
@@ -4581,13 +4583,13 @@ export const jgRuntimeVariablesCreateVariable = (
     },
   })
 }
-/** [jgRuntime] variables_createCloudVariable */
+/** `jgRuntime_variables_createCloudVariable` */
 export const jgRuntimeVariablesCreateCloudVariable = (nameBlock: Str) => {
   return block('jgRuntime_variables_createCloudVariable', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgRuntime] variables_createList — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
+/** `jgRuntime_variables_createList` — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
 export const jgRuntimeVariablesCreateList = (nameBlock: Str, scope: Str) => {
   return block('jgRuntime_variables_createList', {
     inputs: {
@@ -4605,7 +4607,7 @@ export const jgRuntimeVariablesCreateList = (nameBlock: Str, scope: Str) => {
     },
   })
 }
-/** [jgRuntime] variables_getVariable — menu values (NAME: "all sprites", "this sprite", "cloud"; SCOPE: "all sprites", "this sprite", "cloud") */
+/** `jgRuntime_variables_getVariable` — menu values (NAME: "all sprites", "this sprite", "cloud"; SCOPE: "all sprites", "this sprite", "cloud") */
 export const jgRuntimeVariablesGetVariable = (nameBlock: Str, scope: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_variables_getVariable',
@@ -4631,7 +4633,7 @@ export const jgRuntimeVariablesGetVariable = (nameBlock: Str, scope: Str) => {
     },
   )
 }
-/** [jgRuntime] variables_getList — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
+/** `jgRuntime_variables_getList` — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
 export const jgRuntimeVariablesGetList = (nameBlock: Str, scope: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_variables_getList',
@@ -4657,7 +4659,7 @@ export const jgRuntimeVariablesGetList = (nameBlock: Str, scope: Str) => {
     },
   )
 }
-/** [jgRuntime] variables_existsVariable — menu values (NAME: "all sprites", "this sprite", "cloud"; SCOPE: "all sprites", "this sprite", "cloud") */
+/** `jgRuntime_variables_existsVariable` — menu values (NAME: "all sprites", "this sprite", "cloud"; SCOPE: "all sprites", "this sprite", "cloud") */
 export const jgRuntimeVariablesExistsVariable = (
   nameBlock: Str,
   scope: Str,
@@ -4683,7 +4685,7 @@ export const jgRuntimeVariablesExistsVariable = (
     },
   })
 }
-/** [jgRuntime] variables_existsList — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
+/** `jgRuntime_variables_existsList` — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
 export const jgRuntimeVariablesExistsList = (nameBlock: Str, scope: Str) => {
   return valueBlock<HikkakuBool>('jgRuntime_variables_existsList', {
     inputs: {
@@ -4701,7 +4703,7 @@ export const jgRuntimeVariablesExistsList = (nameBlock: Str, scope: Str) => {
     },
   })
 }
-/** [jgRuntime] getDataOption — menu values (OPTION: "sprite", "costume", "sound") */
+/** `jgRuntime_getDataOption` — menu values (OPTION: "sprite", "costume", "sound") */
 export const jgRuntimeGetDataOption = (option: Str, nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgRuntime_getDataOption', {
     inputs: {
@@ -4712,7 +4714,7 @@ export const jgRuntimeGetDataOption = (option: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jgRuntime] getDataUriOption — menu values (OPTION: "sprite", "costume", "sound") */
+/** `jgRuntime_getDataUriOption` — menu values (OPTION: "sprite", "costume", "sound") */
 export const jgRuntimeGetDataUriOption = (option: Str, nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getDataUriOption',
@@ -4726,29 +4728,29 @@ export const jgRuntimeGetDataUriOption = (option: Str, nameBlock: Str) => {
     },
   )
 }
-/** [jgRuntime] getAllSprites */
+/** `jgRuntime_getAllSprites` */
 export const jgRuntimeGetAllSprites = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getAllSprites',
     {},
   )
 }
-/** [jgRuntime] getAllCostumes */
+/** `jgRuntime_getAllCostumes` */
 export const jgRuntimeGetAllCostumes = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getAllCostumes',
     {},
   )
 }
-/** [jgRuntime] getAllSounds */
+/** `jgRuntime_getAllSounds` */
 export const jgRuntimeGetAllSounds = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgRuntime_getAllSounds', {})
 }
-/** [jgRuntime] getAllFonts */
+/** `jgRuntime_getAllFonts` */
 export const jgRuntimeGetAllFonts = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgRuntime_getAllFonts', {})
 }
-/** [jgRuntime] getAllVariables — menu values (ALLSCOPE: "for all sprites", "in every sprite", "in this sprite", "in the cloud") */
+/** `jgRuntime_getAllVariables` — menu values (ALLSCOPE: "for all sprites", "in every sprite", "in this sprite", "in the cloud") */
 export const jgRuntimeGetAllVariables = (allscope: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgRuntime_getAllVariables',
@@ -4766,7 +4768,7 @@ export const jgRuntimeGetAllVariables = (allscope: Str) => {
     },
   )
 }
-/** [jgRuntime] getAllLists — menu values (ALLSCOPE: "for all sprites", "in every sprite", "in this sprite") */
+/** `jgRuntime_getAllLists` — menu values (ALLSCOPE: "for all sprites", "in every sprite", "in this sprite") */
 export const jgRuntimeGetAllLists = (allscope: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgRuntime_getAllLists', {
     inputs: {
@@ -4781,19 +4783,19 @@ export const jgRuntimeGetAllLists = (allscope: Str) => {
     },
   })
 }
-/** [jgRuntime] deleteCostume */
+/** `jgRuntime_deleteCostume` */
 export const jgRuntimeDeleteCostume = (costume: Num) => {
   return block('jgRuntime_deleteCostume', {
     inputs: { COSTUME: fromPrimitiveSource(InputType.Number, costume, 0) },
   })
 }
-/** [jgRuntime] deleteSound */
+/** `jgRuntime_deleteSound` */
 export const jgRuntimeDeleteSound = (sound: Num) => {
   return block('jgRuntime_deleteSound', {
     inputs: { SOUND: fromPrimitiveSource(InputType.Number, sound, 0) },
   })
 }
-/** [jgRuntime] variables_deleteVariable — menu values (NAME: "all sprites", "this sprite", "cloud"; SCOPE: "all sprites", "this sprite", "cloud") */
+/** `jgRuntime_variables_deleteVariable` — menu values (NAME: "all sprites", "this sprite", "cloud"; SCOPE: "all sprites", "this sprite", "cloud") */
 export const jgRuntimeVariablesDeleteVariable = (
   nameBlock: Str,
   scope: Str,
@@ -4819,7 +4821,7 @@ export const jgRuntimeVariablesDeleteVariable = (
     },
   })
 }
-/** [jgRuntime] variables_deleteList — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
+/** `jgRuntime_variables_deleteList` — menu values (NAME: "all sprites", "this sprite"; SCOPE: "all sprites", "this sprite") */
 export const jgRuntimeVariablesDeleteList = (nameBlock: Str, scope: Str) => {
   return block('jgRuntime_variables_deleteList', {
     inputs: {
@@ -4837,7 +4839,7 @@ export const jgRuntimeVariablesDeleteList = (nameBlock: Str, scope: Str) => {
     },
   })
 }
-/** [jgRuntime] deleteSprite */
+/** `jgRuntime_deleteSprite` */
 export const jgRuntimeDeleteSprite = (nameBlock: Str) => {
   return block('jgRuntime_deleteSprite', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
@@ -4845,14 +4847,14 @@ export const jgRuntimeDeleteSprite = (nameBlock: Str) => {
 }
 
 // ---- Extension: jgScratchAuthenticate (jg_scratchAuth/index.js) ----
-/** [jgScratchAuthenticate] authenticate */
+/** `jgScratchAuthenticate_authenticate` */
 export const jgScratchAuthenticateAuthenticate = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgScratchAuthenticate_authenticate',
     { inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') } },
   )
 }
-/** [jgScratchAuthenticate] showPrompt */
+/** `jgScratchAuthenticate_showPrompt` */
 export const jgScratchAuthenticateShowPrompt = (nameBlock: Str) => {
   return block('jgScratchAuthenticate_showPrompt', {
     inputs: {
@@ -4867,7 +4869,7 @@ export const jgScratchAuthenticateShowPrompt = (nameBlock: Str) => {
     },
   })
 }
-/** [jgScratchAuthenticate] getPromptStatus — menu values (STATUS: "inProgress", "blocked", "completed", "userClosed") */
+/** `jgScratchAuthenticate_getPromptStatus` — menu values (STATUS: "inProgress", "blocked", "completed", "userClosed") */
 export const jgScratchAuthenticateGetPromptStatus = (status: Str) => {
   return valueBlock<HikkakuBool>('jgScratchAuthenticate_getPromptStatus', {
     inputs: {
@@ -4882,25 +4884,25 @@ export const jgScratchAuthenticateGetPromptStatus = (status: Str) => {
     },
   })
 }
-/** [jgScratchAuthenticate] privateCode */
+/** `jgScratchAuthenticate_privateCode` */
 export const jgScratchAuthenticatePrivateCode = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgScratchAuthenticate_privateCode',
     {},
   )
 }
-/** [jgScratchAuthenticate] serverRedirectLocation */
+/** `jgScratchAuthenticate_serverRedirectLocation` */
 export const jgScratchAuthenticateServerRedirectLocation = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgScratchAuthenticate_serverRedirectLocation',
     {},
   )
 }
-/** [jgScratchAuthenticate] validLogin */
+/** `jgScratchAuthenticate_validLogin` */
 export const jgScratchAuthenticateValidLogin = () => {
   return valueBlock<HikkakuBool>('jgScratchAuthenticate_validLogin', {})
 }
-/** [jgScratchAuthenticate] scratchUsername */
+/** `jgScratchAuthenticate_scratchUsername` */
 export const jgScratchAuthenticateScratchUsername = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgScratchAuthenticate_scratchUsername',
@@ -4909,33 +4911,33 @@ export const jgScratchAuthenticateScratchUsername = () => {
 }
 
 // ---- Extension: jgScripts (jg_scripts/index.js) ----
-/** [jgScripts] createScript */
+/** `jgScripts_createScript` */
 export const jgScriptsCreateScript = (nameBlock: Str) => {
   return block('jgScripts_createScript', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgScripts] deleteScript */
+/** `jgScripts_deleteScript` */
 export const jgScriptsDeleteScript = (nameBlock: Str) => {
   return block('jgScripts_deleteScript', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgScripts] deleteAll */
+/** `jgScripts_deleteAll` */
 export const jgScriptsDeleteAll = () => {
   return block('jgScripts_deleteAll', {})
 }
-/** [jgScripts] allScripts */
+/** `jgScripts_allScripts` */
 export const jgScriptsAllScripts = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgScripts_allScripts', {})
 }
-/** [jgScripts] scriptExists */
+/** `jgScripts_scriptExists` */
 export const jgScriptsScriptExists = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jgScripts_scriptExists', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgScripts] addBlocksTo */
+/** `jgScripts_addBlocksTo` */
 export const jgScriptsAddBlocksTo = (nameBlock: Str, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jgScripts_addBlocksTo', {
@@ -4945,17 +4947,17 @@ export const jgScriptsAddBlocksTo = (nameBlock: Str, handler: () => void) => {
     },
   })
 }
-/** [jgScripts] JGreturn */
+/** `jgScripts_JGreturn` */
 export const jgScriptsJGreturn = (thing: Str) => {
   return block('jgScripts_JGreturn', {
     inputs: { THING: fromPrimitiveSource(InputType.String, thing, '') },
   })
 }
-/** [jgScripts] scriptData */
+/** `jgScripts_scriptData` */
 export const jgScriptsScriptData = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgScripts_scriptData', {})
 }
-/** [jgScripts] runBlocks */
+/** `jgScripts_runBlocks` */
 export const jgScriptsRunBlocks = (
   nameBlock: Str,
   sprite: Str,
@@ -4974,7 +4976,7 @@ export const jgScriptsRunBlocks = (
     },
   })
 }
-/** [jgScripts] runBlocksData */
+/** `jgScripts_runBlocksData` */
 export const jgScriptsRunBlocksData = (
   nameBlock: Str,
   sprite: Str,
@@ -4995,7 +4997,7 @@ export const jgScriptsRunBlocksData = (
     },
   })
 }
-/** [jgScripts] reportBlocks */
+/** `jgScripts_reportBlocks` */
 export const jgScriptsReportBlocks = (nameBlock: Str, sprite: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgScripts_reportBlocks', {
     inputs: {
@@ -5008,7 +5010,7 @@ export const jgScriptsReportBlocks = (nameBlock: Str, sprite: Str) => {
     },
   })
 }
-/** [jgScripts] reportBlocksData */
+/** `jgScripts_reportBlocksData` */
 export const jgScriptsReportBlocksData = (
   nameBlock: Str,
   sprite: Str,
@@ -5031,7 +5033,7 @@ export const jgScriptsReportBlocksData = (
 }
 
 // ---- Extension: jgShaders (jg_shaders/index.js) ----
-/** [jgShaders] enableShader — menu values (SHADER: "bloom") */
+/** `jgShaders_enableShader` — menu values (SHADER: "bloom") */
 export const jgShadersEnableShader = (shader: Str) => {
   return block('jgShaders_enableShader', {
     inputs: {
@@ -5041,7 +5043,7 @@ export const jgShadersEnableShader = (shader: Str) => {
     },
   })
 }
-/** [jgShaders] disableShader — menu values (SHADER: "bloom") */
+/** `jgShaders_disableShader` — menu values (SHADER: "bloom") */
 export const jgShadersDisableShader = (shader: Str) => {
   return block('jgShaders_disableShader', {
     inputs: {
@@ -5053,13 +5055,13 @@ export const jgShadersDisableShader = (shader: Str) => {
 }
 
 // ---- Extension: jgStorage (jg_storage/index.js) ----
-/** [jgStorage] getValue */
+/** `jgStorage_getValue` */
 export const jgStorageGetValue = (key: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgStorage_getValue', {
     inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') },
   })
 }
-/** [jgStorage] setValue */
+/** `jgStorage_setValue` */
 export const jgStorageSetValue = (key: Str, value: Str) => {
   return block('jgStorage_setValue', {
     inputs: {
@@ -5068,24 +5070,24 @@ export const jgStorageSetValue = (key: Str, value: Str) => {
     },
   })
 }
-/** [jgStorage] deleteValue */
+/** `jgStorage_deleteValue` */
 export const jgStorageDeleteValue = (key: Str) => {
   return block('jgStorage_deleteValue', {
     inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') },
   })
 }
-/** [jgStorage] getKeys */
+/** `jgStorage_getKeys` */
 export const jgStorageGetKeys = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgStorage_getKeys', {})
 }
-/** [jgStorage] getProjectValue */
+/** `jgStorage_getProjectValue` */
 export const jgStorageGetProjectValue = (key: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgStorage_getProjectValue',
     { inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') } },
   )
 }
-/** [jgStorage] setProjectValue */
+/** `jgStorage_setProjectValue` */
 export const jgStorageSetProjectValue = (key: Str, value: Str) => {
   return block('jgStorage_setProjectValue', {
     inputs: {
@@ -5094,26 +5096,26 @@ export const jgStorageSetProjectValue = (key: Str, value: Str) => {
     },
   })
 }
-/** [jgStorage] deleteProjectValue */
+/** `jgStorage_deleteProjectValue` */
 export const jgStorageDeleteProjectValue = (key: Str) => {
   return block('jgStorage_deleteProjectValue', {
     inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') },
   })
 }
-/** [jgStorage] getProjectKeys */
+/** `jgStorage_getProjectKeys` */
 export const jgStorageGetProjectKeys = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgStorage_getProjectKeys',
     {},
   )
 }
-/** [jgStorage] getUniqueValue */
+/** `jgStorage_getUniqueValue` */
 export const jgStorageGetUniqueValue = (key: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgStorage_getUniqueValue', {
     inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') },
   })
 }
-/** [jgStorage] setUniqueValue */
+/** `jgStorage_setUniqueValue` */
 export const jgStorageSetUniqueValue = (key: Str, value: Str) => {
   return block('jgStorage_setUniqueValue', {
     inputs: {
@@ -5122,24 +5124,24 @@ export const jgStorageSetUniqueValue = (key: Str, value: Str) => {
     },
   })
 }
-/** [jgStorage] deleteUniqueValue */
+/** `jgStorage_deleteUniqueValue` */
 export const jgStorageDeleteUniqueValue = (key: Str) => {
   return block('jgStorage_deleteUniqueValue', {
     inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') },
   })
 }
-/** [jgStorage] getUniqueKeys */
+/** `jgStorage_getUniqueKeys` */
 export const jgStorageGetUniqueKeys = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgStorage_getUniqueKeys',
     {},
   )
 }
-/** [jgStorage] isGlobalServer */
+/** `jgStorage_isGlobalServer` */
 export const jgStorageIsGlobalServer = () => {
   return valueBlock<HikkakuBool>('jgStorage_isGlobalServer', {})
 }
-/** [jgStorage] useCertainServer — menu values (SERVER: "project", "global") */
+/** `jgStorage_useCertainServer` — menu values (SERVER: "project", "global") */
 export const jgStorageUseCertainServer = (server: Str) => {
   return block('jgStorage_useCertainServer', {
     inputs: {
@@ -5149,28 +5151,28 @@ export const jgStorageUseCertainServer = (server: Str) => {
     },
   })
 }
-/** [jgStorage] waitingForConnection */
+/** `jgStorage_waitingForConnection` */
 export const jgStorageWaitingForConnection = () => {
   return valueBlock<HikkakuBool>('jgStorage_waitingForConnection', {})
 }
-/** [jgStorage] connectionFailed */
+/** `jgStorage_connectionFailed` */
 export const jgStorageConnectionFailed = () => {
   return valueBlock<HikkakuBool>('jgStorage_connectionFailed', {})
 }
-/** [jgStorage] serverErrorOutput */
+/** `jgStorage_serverErrorOutput` */
 export const jgStorageServerErrorOutput = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgStorage_serverErrorOutput',
     {},
   )
 }
-/** [jgStorage] getServerValue */
+/** `jgStorage_getServerValue` */
 export const jgStorageGetServerValue = (key: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgStorage_getServerValue', {
     inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') },
   })
 }
-/** [jgStorage] setServerValue */
+/** `jgStorage_setServerValue` */
 export const jgStorageSetServerValue = (key: Str, value: Str) => {
   return block('jgStorage_setServerValue', {
     inputs: {
@@ -5179,7 +5181,7 @@ export const jgStorageSetServerValue = (key: Str, value: Str) => {
     },
   })
 }
-/** [jgStorage] deleteServerValue */
+/** `jgStorage_deleteServerValue` */
 export const jgStorageDeleteServerValue = (key: Str) => {
   return block('jgStorage_deleteServerValue', {
     inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') },
@@ -5187,7 +5189,7 @@ export const jgStorageDeleteServerValue = (key: Str) => {
 }
 
 // ---- Extension: jgTailgating (jg_tailgating/index.js) ----
-/** [jgTailgating] startTrackingSprite */
+/** `jgTailgating_startTrackingSprite` */
 export const jgTailgatingStartTrackingSprite = (
   sprite: Str,
   nameBlock: Str,
@@ -5201,13 +5203,13 @@ export const jgTailgatingStartTrackingSprite = (
     },
   })
 }
-/** [jgTailgating] stopTrackingSprite */
+/** `jgTailgating_stopTrackingSprite` */
 export const jgTailgatingStopTrackingSprite = (nameBlock: Str) => {
   return block('jgTailgating_stopTrackingSprite', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTailgating] followSprite */
+/** `jgTailgating_followSprite` */
 export const jgTailgatingFollowSprite = (index: Num, nameBlock: Str) => {
   return block('jgTailgating_followSprite', {
     inputs: {
@@ -5216,7 +5218,7 @@ export const jgTailgatingFollowSprite = (index: Num, nameBlock: Str) => {
     },
   })
 }
-/** [jgTailgating] savePositionsBehindSprite */
+/** `jgTailgating_savePositionsBehindSprite` */
 export const jgTailgatingSavePositionsBehindSprite = (
   max: Num,
   nameBlock: Str,
@@ -5228,7 +5230,7 @@ export const jgTailgatingSavePositionsBehindSprite = (
     },
   })
 }
-/** [jgTailgating] getSpriteFollowPos */
+/** `jgTailgating_getSpriteFollowPos` */
 export const jgTailgatingGetSpriteFollowPos = (index: Num, nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgTailgating_getSpriteFollowPos',
@@ -5242,29 +5244,29 @@ export const jgTailgatingGetSpriteFollowPos = (index: Num, nameBlock: Str) => {
 }
 
 // ---- Extension: jgTimers (jg_timers/index.js) ----
-/** [jgTimers] createTimer */
+/** `jgTimers_createTimer` */
 export const jgTimersCreateTimer = (nameBlock: Str) => {
   return block('jgTimers_createTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] deleteTimer */
+/** `jgTimers_deleteTimer` */
 export const jgTimersDeleteTimer = (nameBlock: Str) => {
   return block('jgTimers_deleteTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] deleteAllTimer */
+/** `jgTimers_deleteAllTimer` */
 export const jgTimersDeleteAllTimer = () => {
   return block('jgTimers_deleteAllTimer', {})
 }
-/** [jgTimers] getTimer */
+/** `jgTimers_getTimer` */
 export const jgTimersGetTimer = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgTimers_getTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] getTimerData — menu values (DATA: "milliseconds", "minutes", "hours", "days", "weeks", "years") */
+/** `jgTimers_getTimerData` — menu values (DATA: "milliseconds", "minutes", "hours", "days", "weeks", "years") */
 export const jgTimersGetTimerData = (data: Str, nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgTimers_getTimerData', {
     inputs: {
@@ -5275,41 +5277,41 @@ export const jgTimersGetTimerData = (data: Str, nameBlock: Str) => {
     },
   })
 }
-/** [jgTimers] existsTimer */
+/** `jgTimers_existsTimer` */
 export const jgTimersExistsTimer = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jgTimers_existsTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] getAllTimer */
+/** `jgTimers_getAllTimer` */
 export const jgTimersGetAllTimer = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgTimers_getAllTimer', {})
 }
-/** [jgTimers] startTimer */
+/** `jgTimers_startTimer` */
 export const jgTimersStartTimer = (nameBlock: Str) => {
   return block('jgTimers_startTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] pauseTimer */
+/** `jgTimers_pauseTimer` */
 export const jgTimersPauseTimer = (nameBlock: Str) => {
   return block('jgTimers_pauseTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] stopTimer */
+/** `jgTimers_stopTimer` */
 export const jgTimersStopTimer = (nameBlock: Str) => {
   return block('jgTimers_stopTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] resetTimer */
+/** `jgTimers_resetTimer` */
 export const jgTimersResetTimer = (nameBlock: Str) => {
   return block('jgTimers_resetTimer', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jgTimers] addTimer */
+/** `jgTimers_addTimer` */
 export const jgTimersAddTimer = (seconds: Num, nameBlock: Str) => {
   return block('jgTimers_addTimer', {
     inputs: {
@@ -5320,7 +5322,7 @@ export const jgTimersAddTimer = (seconds: Num, nameBlock: Str) => {
 }
 
 // ---- Extension: jgTween (jg_tween/index.js) ----
-/** [jgTween] tweenValue — menu values (DIRECTION: "in", "out", "in out") */
+/** `jgTween_tweenValue` — menu values (DIRECTION: "in", "out", "in out") */
 export const jgTweenTweenValue = (
   mode: Str,
   direction: Str,
@@ -5342,7 +5344,7 @@ export const jgTweenTweenValue = (
     },
   })
 }
-/** [jgTween] tweenVariable — menu values (DIRECTION: "in", "out", "in out") */
+/** `jgTween_tweenVariable` — menu values (DIRECTION: "in", "out", "in out") */
 export const jgTweenTweenVariable = (
   varBlock: Str,
   value: Num,
@@ -5368,7 +5370,7 @@ export const jgTweenTweenVariable = (
     },
   })
 }
-/** [jgTween] tweenXY — menu values (PROPERTY: "x position", "y position", "direction", "size"; DIRECTION: "in", "out", "in out") */
+/** `jgTween_tweenXY` — menu values (PROPERTY: "x position", "y position", "direction", "size"; DIRECTION: "in", "out", "in out") */
 export const jgTweenTweenXY = (
   property: Str,
   x: Num,
@@ -5396,7 +5398,7 @@ export const jgTweenTweenXY = (
     },
   })
 }
-/** [jgTween] tweenProperty — menu values (PROPERTY: "x position", "y position", "direction", "size"; DIRECTION: "in", "out", "in out") */
+/** `jgTween_tweenProperty` — menu values (PROPERTY: "x position", "y position", "direction", "size"; DIRECTION: "in", "out", "in out") */
 export const jgTweenTweenProperty = (
   property: Str,
   value: Num,
@@ -5422,7 +5424,7 @@ export const jgTweenTweenProperty = (
     },
   })
 }
-/** [jgTween] tweenVariableCancel */
+/** `jgTween_tweenVariableCancel` */
 export const jgTweenTweenVariableCancel = (varBlock: Str) => {
   return block('jgTween_tweenVariableCancel', {
     inputs: {
@@ -5432,7 +5434,7 @@ export const jgTweenTweenVariableCancel = (varBlock: Str) => {
     },
   })
 }
-/** [jgTween] tweenPropertyCancel — menu values (PROPERTY: "x position", "y position", "direction", "size") */
+/** `jgTween_tweenPropertyCancel` — menu values (PROPERTY: "x position", "y position", "direction", "size") */
 export const jgTweenTweenPropertyCancel = (property: Str) => {
   return block('jgTween_tweenPropertyCancel', {
     inputs: {
@@ -5442,7 +5444,7 @@ export const jgTweenTweenPropertyCancel = (property: Str) => {
     },
   })
 }
-/** [jgTween] tweenC — menu values (DIRECTION: "in", "out", "in out") */
+/** `jgTween_tweenC` — menu values (DIRECTION: "in", "out", "in out") */
 export const jgTweenTweenC = (
   mode: Str,
   direction: Str,
@@ -5469,29 +5471,29 @@ export const jgTweenTweenC = (
     },
   })
 }
-/** [jgTween] tweenVal */
+/** `jgTween_tweenVal` */
 export const jgTweenTweenVal = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgTween_tweenVal', {})
 }
 
 // ---- Extension: jgVr (jg_vr/index.js) ----
-/** [jgVr] isSupported */
+/** `jgVr_isSupported` */
 export const jgVrIsSupported = () => {
   return valueBlock<HikkakuBool>('jgVr_isSupported', {})
 }
-/** [jgVr] createSession */
+/** `jgVr_createSession` */
 export const jgVrCreateSession = () => {
   return block('jgVr_createSession', {})
 }
-/** [jgVr] closeSession */
+/** `jgVr_closeSession` */
 export const jgVrCloseSession = () => {
   return block('jgVr_closeSession', {})
 }
-/** [jgVr] isOpened */
+/** `jgVr_isOpened` */
 export const jgVrIsOpened = () => {
   return valueBlock<HikkakuBool>('jgVr_isOpened', {})
 }
-/** [jgVr] enableDisableSplitting — menu values (ONOFF: "on", "off") */
+/** `jgVr_enableDisableSplitting` — menu values (ONOFF: "on", "off") */
 export const jgVrEnableDisableSplitting = (onoff: Str) => {
   return block('jgVr_enableDisableSplitting', {
     inputs: {
@@ -5501,13 +5503,13 @@ export const jgVrEnableDisableSplitting = (onoff: Str) => {
     },
   })
 }
-/** [jgVr] splittingOffset */
+/** `jgVr_splittingOffset` */
 export const jgVrSplittingOffset = (px: Num) => {
   return block('jgVr_splittingOffset', {
     inputs: { PX: fromPrimitiveSource(InputType.Number, px, 0) },
   })
 }
-/** [jgVr] placement169 — menu values (SIDE: "left", "right") */
+/** `jgVr_placement169` — menu values (SIDE: "left", "right") */
 export const jgVrPlacement169 = (side: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgVr_placement169', {
     inputs: {
@@ -5517,7 +5519,7 @@ export const jgVrPlacement169 = (side: Str) => {
     },
   })
 }
-/** [jgVr] headsetPosition — menu values (VECTOR3: "x", "y", "z") */
+/** `jgVr_headsetPosition` — menu values (VECTOR3: "x", "y", "z") */
 export const jgVrHeadsetPosition = (vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgVr_headsetPosition', {
     inputs: {
@@ -5527,7 +5529,7 @@ export const jgVrHeadsetPosition = (vector3: Str) => {
     },
   })
 }
-/** [jgVr] headsetRotation — menu values (VECTOR3: "x", "y", "z") */
+/** `jgVr_headsetRotation` — menu values (VECTOR3: "x", "y", "z") */
 export const jgVrHeadsetRotation = (vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgVr_headsetRotation', {
     inputs: {
@@ -5537,7 +5539,7 @@ export const jgVrHeadsetRotation = (vector3: Str) => {
     },
   })
 }
-/** [jgVr] controllerPosition — menu values (COUNT: "1", "2"; VECTOR3: "x", "y", "z") */
+/** `jgVr_controllerPosition` — menu values (COUNT: "1", "2"; VECTOR3: "x", "y", "z") */
 export const jgVrControllerPosition = (count: Num, vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgVr_controllerPosition', {
     inputs: {
@@ -5550,7 +5552,7 @@ export const jgVrControllerPosition = (count: Num, vector3: Str) => {
     },
   })
 }
-/** [jgVr] controllerRotation — menu values (COUNT: "1", "2"; VECTOR3: "x", "y", "z") */
+/** `jgVr_controllerRotation` — menu values (COUNT: "1", "2"; VECTOR3: "x", "y", "z") */
 export const jgVrControllerRotation = (count: Num, vector3: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jgVr_controllerRotation', {
     inputs: {
@@ -5565,35 +5567,35 @@ export const jgVrControllerRotation = (count: Num, vector3: Str) => {
 }
 
 // ---- Extension: jgWebsiteRequests (jg_websiteRequests/index.js) ----
-/** [jgWebsiteRequests] encodeTextForURL */
+/** `jgWebsiteRequests_encodeTextForURL` */
 export const jgWebsiteRequestsEncodeTextForURL = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgWebsiteRequests_encodeTextForURL',
     { inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') } },
   )
 }
-/** [jgWebsiteRequests] decodeUrlForText */
+/** `jgWebsiteRequests_decodeUrlForText` */
 export const jgWebsiteRequestsDecodeUrlForText = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgWebsiteRequests_decodeUrlForText',
     { inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') } },
   )
 }
-/** [jgWebsiteRequests] getWebsiteContent */
+/** `jgWebsiteRequests_getWebsiteContent` */
 export const jgWebsiteRequestsGetWebsiteContent = (website: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgWebsiteRequests_getWebsiteContent',
     { inputs: { WEBSITE: fromPrimitiveSource(InputType.String, website, '') } },
   )
 }
-/** [jgWebsiteRequests] getWebsiteBinaryData */
+/** `jgWebsiteRequests_getWebsiteBinaryData` */
 export const jgWebsiteRequestsGetWebsiteBinaryData = (website: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jgWebsiteRequests_getWebsiteBinaryData',
     { inputs: { WEBSITE: fromPrimitiveSource(InputType.String, website, '') } },
   )
 }
-/** [jgWebsiteRequests] postWithContentToWebsite */
+/** `jgWebsiteRequests_postWithContentToWebsite` */
 export const jgWebsiteRequestsPostWithContentToWebsite = (
   content: Str,
   key: Str,
@@ -5612,17 +5614,17 @@ export const jgWebsiteRequestsPostWithContentToWebsite = (
 }
 
 // ---- Extension: jwArray (jwArray/index.js) ----
-/** [jwArray] blank */
+/** `jwArray_blank` */
 export const jwArrayBlank = () => {
   return block('jwArray_blank', {})
 }
-/** [jwArray] blankLength */
+/** `jwArray_blankLength` */
 export const jwArrayBlankLength = (lengthBlock: Num) => {
   return block('jwArray_blankLength', {
     inputs: { LENGTH: fromPrimitiveSource(InputType.Number, lengthBlock, 0) },
   })
 }
-/** [jwArray] fromList */
+/** `jwArray_fromList` */
 export const jwArrayFromList = (list: Str) => {
   return block('jwArray_fromList', {
     inputs: {
@@ -5634,11 +5636,11 @@ export const jwArrayFromList = (list: Str) => {
 }
 
 // ---- Extension: jwColor (jwColor/index.js) ----
-/** [jwColor] newColor */
+/** `jwColor_newColor` */
 export const jwColorNewColor = () => {
   return block('jwColor_newColor', {})
 }
-/** [jwColor] fromRGB */
+/** `jwColor_fromRGB` */
 export const jwColorFromRGB = (r: Num, g: Num, b: Num) => {
   return block('jwColor_fromRGB', {
     inputs: {
@@ -5648,7 +5650,7 @@ export const jwColorFromRGB = (r: Num, g: Num, b: Num) => {
     },
   })
 }
-/** [jwColor] fromHSV */
+/** `jwColor_fromHSV` */
 export const jwColorFromHSV = (h: Num, s: Num, v: Num) => {
   return block('jwColor_fromHSV', {
     inputs: {
@@ -5658,25 +5660,25 @@ export const jwColorFromHSV = (h: Num, s: Num, v: Num) => {
     },
   })
 }
-/** [jwColor] fromHex */
+/** `jwColor_fromHex` */
 export const jwColorFromHex = (hex: Str) => {
   return block('jwColor_fromHex', {
     inputs: { HEX: fromPrimitiveSource(InputType.String, hex, '') },
   })
 }
-/** [jwColor] add */
+/** `jwColor_add` */
 export const jwColorAdd = () => {
   return block('jwColor_add', {})
 }
-/** [jwColor] sub */
+/** `jwColor_sub` */
 export const jwColorSub = () => {
   return block('jwColor_sub', {})
 }
-/** [jwColor] mul */
+/** `jwColor_mul` */
 export const jwColorMul = () => {
   return block('jwColor_mul', {})
 }
-/** [jwColor] interpolate — menu values (I: "RGB", "HSV"; OPTION: "RGB", "HSV") */
+/** `jwColor_interpolate` — menu values (I: "RGB", "HSV"; OPTION: "RGB", "HSV") */
 export const jwColorInterpolate = (i: Num, option: Str) => {
   return block('jwColor_interpolate', {
     inputs: {
@@ -5699,7 +5701,7 @@ export const jwColorInterpolate = (i: Num, option: Str) => {
     },
   })
 }
-/** [jwColor] get — menu values (OPTION: "red", "green", "blue", "hue", "saturation", "value") */
+/** `jwColor_get` — menu values (OPTION: "red", "green", "blue", "hue", "saturation", "value") */
 export const jwColorGet = (option: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwColor_get', {
     inputs: {
@@ -5709,7 +5711,7 @@ export const jwColorGet = (option: Str) => {
     },
   })
 }
-/** [jwColor] set — menu values (VALUE: "red", "green", "blue", "hue", "saturation", "value"; OPTION: "red", "green", "blue", "hue", "saturation", "value") */
+/** `jwColor_set` — menu values (VALUE: "red", "green", "blue", "hue", "saturation", "value"; OPTION: "red", "green", "blue", "hue", "saturation", "value") */
 export const jwColorSet = (value: Num, option: Str) => {
   return block('jwColor_set', {
     inputs: {
@@ -5722,11 +5724,11 @@ export const jwColorSet = (value: Num, option: Str) => {
     },
   })
 }
-/** [jwColor] toDecimal */
+/** `jwColor_toDecimal` */
 export const jwColorToDecimal = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwColor_toDecimal', {})
 }
-/** [jwColor] toHex — menu values (OPTION: "RRGGBB", "#RRGGBB", "0xRRGGBB") */
+/** `jwColor_toHex` — menu values (OPTION: "RRGGBB", "#RRGGBB", "0xRRGGBB") */
 export const jwColorToHex = (option: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwColor_toHex', {
     inputs: {
@@ -5738,15 +5740,15 @@ export const jwColorToHex = (option: Str) => {
 }
 
 // ---- Extension: jwDate (jwDate/index.js) ----
-/** [jwDate] now */
+/** `jwDate_now` */
 export const jwDateNow = () => {
   return block('jwDate_now', {})
 }
-/** [jwDate] epoch */
+/** `jwDate_epoch` */
 export const jwDateEpoch = () => {
   return block('jwDate_epoch', {})
 }
-/** [jwDate] parse */
+/** `jwDate_parse` */
 export const jwDateParse = (input: Str) => {
   return block('jwDate_parse', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
@@ -5754,7 +5756,7 @@ export const jwDateParse = (input: Str) => {
 }
 
 // ---- Extension: jwEncrypt (jw_encrypt/index.js) ----
-/** [jwEncrypt] encrypt — menu values (MENU: "base64") */
+/** `jwEncrypt_encrypt` — menu values (MENU: "base64") */
 export const jwEncryptEncrypt = (value: Str, menu: Str) => {
   return block('jwEncrypt_encrypt', {
     inputs: {
@@ -5767,79 +5769,79 @@ export const jwEncryptEncrypt = (value: Str, menu: Str) => {
 }
 
 // ---- Extension: jwInt (jwInt/index.js) ----
-/** [jwInt] parse */
+/** `jwInt_parse` */
 export const jwIntParse = () => {
   return block('jwInt_parse', {})
 }
-/** [jwInt] add */
+/** `jwInt_add` */
 export const jwIntAdd = () => {
   return block('jwInt_add', {})
 }
-/** [jwInt] sub */
+/** `jwInt_sub` */
 export const jwIntSub = () => {
   return block('jwInt_sub', {})
 }
-/** [jwInt] mul */
+/** `jwInt_mul` */
 export const jwIntMul = () => {
   return block('jwInt_mul', {})
 }
-/** [jwInt] div */
+/** `jwInt_div` */
 export const jwIntDiv = () => {
   return block('jwInt_div', {})
 }
-/** [jwInt] pow */
+/** `jwInt_pow` */
 export const jwIntPow = () => {
   return block('jwInt_pow', {})
 }
-/** [jwInt] mod */
+/** `jwInt_mod` */
 export const jwIntMod = () => {
   return block('jwInt_mod', {})
 }
-/** [jwInt] eq */
+/** `jwInt_eq` */
 export const jwIntEq = () => {
   return valueBlock<HikkakuBool>('jwInt_eq', {})
 }
-/** [jwInt] gt */
+/** `jwInt_gt` */
 export const jwIntGt = () => {
   return valueBlock<HikkakuBool>('jwInt_gt', {})
 }
-/** [jwInt] gte */
+/** `jwInt_gte` */
 export const jwIntGte = () => {
   return valueBlock<HikkakuBool>('jwInt_gte', {})
 }
-/** [jwInt] lt */
+/** `jwInt_lt` */
 export const jwIntLt = () => {
   return valueBlock<HikkakuBool>('jwInt_lt', {})
 }
-/** [jwInt] lte */
+/** `jwInt_lte` */
 export const jwIntLte = () => {
   return valueBlock<HikkakuBool>('jwInt_lte', {})
 }
-/** [jwInt] and */
+/** `jwInt_and` */
 export const jwIntAnd = () => {
   return block('jwInt_and', {})
 }
-/** [jwInt] or */
+/** `jwInt_or` */
 export const jwIntOr = () => {
   return block('jwInt_or', {})
 }
-/** [jwInt] xor */
+/** `jwInt_xor` */
 export const jwIntXor = () => {
   return block('jwInt_xor', {})
 }
-/** [jwInt] shiftLeft */
+/** `jwInt_shiftLeft` */
 export const jwIntShiftLeft = () => {
   return block('jwInt_shiftLeft', {})
 }
-/** [jwInt] shiftRight */
+/** `jwInt_shiftRight` */
 export const jwIntShiftRight = () => {
   return block('jwInt_shiftRight', {})
 }
-/** [jwInt] not */
+/** `jwInt_not` */
 export const jwIntNot = () => {
   return block('jwInt_not', {})
 }
-/** [jwInt] mathop — menu values (MATHOP: "abs", "log", "sign") */
+/** `jwInt_mathop` — menu values (MATHOP: "abs", "log", "sign") */
 export const jwIntMathop = (mathop: Str) => {
   return block('jwInt_mathop', {
     inputs: {
@@ -5849,7 +5851,7 @@ export const jwIntMathop = (mathop: Str) => {
     },
   })
 }
-/** [jwInt] truncate — menu values (BITS: "signed", "unsigned"; SIGN: "signed", "unsigned") */
+/** `jwInt_truncate` — menu values (BITS: "signed", "unsigned"; SIGN: "signed", "unsigned") */
 export const jwIntTruncate = (bits: Num, sign: Str) => {
   return block('jwInt_truncate', {
     inputs: {
@@ -5862,7 +5864,7 @@ export const jwIntTruncate = (bits: Num, sign: Str) => {
     },
   })
 }
-/** [jwInt] stringify — menu values (FORMAT: "default", "scientific", "binary", "hexadecimal", "octal") */
+/** `jwInt_stringify` — menu values (FORMAT: "default", "scientific", "binary", "hexadecimal", "octal") */
 export const jwIntStringify = (format: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwInt_stringify', {
     inputs: {
@@ -5879,17 +5881,17 @@ export const jwIntStringify = (format: Str) => {
 }
 
 // ---- Extension: jwLambda (jwLambda/index.js) ----
-/** [jwLambda] arg */
+/** `jwLambda_arg` */
 export const jwLambdaArg = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwLambda_arg', {})
 }
-/** [jwLambda] newLambda */
+/** `jwLambda_newLambda` */
 export const jwLambdaNewLambda = (arg: Str) => {
   return block('jwLambda_newLambda', {
     inputs: { ARG: fromPrimitiveSource(InputType.String, arg, '') },
   })
 }
-/** [jwLambda] newLambdaR */
+/** `jwLambda_newLambdaR` */
 export const jwLambdaNewLambdaR = (arg: Str, value: Str) => {
   return block('jwLambda_newLambdaR', {
     inputs: {
@@ -5898,105 +5900,105 @@ export const jwLambdaNewLambdaR = (arg: Str, value: Str) => {
     },
   })
 }
-/** [jwLambda] rawLambdaInput */
+/** `jwLambda_rawLambdaInput` */
 export const jwLambdaRawLambdaInput = (field: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwLambda_rawLambdaInput', {
     inputs: { FIELD: fromPrimitiveSource(InputType.String, field, '') },
   })
 }
-/** [jwLambda] rawLambda */
+/** `jwLambda_rawLambda` */
 export const jwLambdaRawLambda = (raw: Str) => {
   return block('jwLambda_rawLambda', {
     inputs: { RAW: fromPrimitiveSource(InputType.String, raw, '') },
   })
 }
-/** [jwLambda] execute */
+/** `jwLambda_execute` */
 export const jwLambdaExecute = (arg: Str) => {
   return block('jwLambda_execute', {
     inputs: { ARG: fromPrimitiveSource(InputType.String, arg, '') },
   })
 }
-/** [jwLambda] executeR */
+/** `jwLambda_executeR` */
 export const jwLambdaExecuteR = (arg: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwLambda_executeR', {
     inputs: { ARG: fromPrimitiveSource(InputType.String, arg, '') },
   })
 }
-/** [jwLambda] this */
+/** `jwLambda_this` */
 export const jwLambdaThisBlock = () => {
   return block('jwLambda_this', {})
 }
-/** [jwLambda] timesExecuted */
+/** `jwLambda_timesExecuted` */
 export const jwLambdaTimesExecuted = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwLambda_timesExecuted', {})
 }
 
 // ---- Extension: jwNum (jwNum/index.js) ----
-/** [jwNum] add */
+/** `jwNum_add` */
 export const jwNumAdd = () => {
   return block('jwNum_add', {})
 }
-/** [jwNum] sub */
+/** `jwNum_sub` */
 export const jwNumSub = () => {
   return block('jwNum_sub', {})
 }
-/** [jwNum] mul */
+/** `jwNum_mul` */
 export const jwNumMul = () => {
   return block('jwNum_mul', {})
 }
-/** [jwNum] div */
+/** `jwNum_div` */
 export const jwNumDiv = () => {
   return block('jwNum_div', {})
 }
-/** [jwNum] pow */
+/** `jwNum_pow` */
 export const jwNumPow = () => {
   return block('jwNum_pow', {})
 }
-/** [jwNum] fact */
+/** `jwNum_fact` */
 export const jwNumFact = () => {
   return block('jwNum_fact', {})
 }
-/** [jwNum] eq */
+/** `jwNum_eq` */
 export const jwNumEq = () => {
   return valueBlock<HikkakuBool>('jwNum_eq', {})
 }
-/** [jwNum] gt */
+/** `jwNum_gt` */
 export const jwNumGt = () => {
   return valueBlock<HikkakuBool>('jwNum_gt', {})
 }
-/** [jwNum] gte */
+/** `jwNum_gte` */
 export const jwNumGte = () => {
   return valueBlock<HikkakuBool>('jwNum_gte', {})
 }
-/** [jwNum] lt */
+/** `jwNum_lt` */
 export const jwNumLt = () => {
   return valueBlock<HikkakuBool>('jwNum_lt', {})
 }
-/** [jwNum] lte */
+/** `jwNum_lte` */
 export const jwNumLte = () => {
   return valueBlock<HikkakuBool>('jwNum_lte', {})
 }
-/** [jwNum] root */
+/** `jwNum_root` */
 export const jwNumRoot = () => {
   return block('jwNum_root', {})
 }
-/** [jwNum] ssqrt */
+/** `jwNum_ssqrt` */
 export const jwNumSsqrt = () => {
   return block('jwNum_ssqrt', {})
 }
-/** [jwNum] log */
+/** `jwNum_log` */
 export const jwNumLog = () => {
   return block('jwNum_log', {})
 }
-/** [jwNum] slog */
+/** `jwNum_slog` */
 export const jwNumSlog = () => {
   return block('jwNum_slog', {})
 }
-/** [jwNum] mod */
+/** `jwNum_mod` */
 export const jwNumMod = () => {
   return block('jwNum_mod', {})
 }
-/** [jwNum] round — menu values (A: "ceil", "round", "floor") */
+/** `jwNum_round` — menu values (A: "ceil", "round", "floor") */
 export const jwNumRound = (a: Str) => {
   return block('jwNum_round', {
     inputs: {
@@ -6006,119 +6008,119 @@ export const jwNumRound = (a: Str) => {
     },
   })
 }
-/** [jwNum] isInteger */
+/** `jwNum_isInteger` */
 export const jwNumIsInteger = () => {
   return valueBlock<HikkakuBool>('jwNum_isInteger', {})
 }
-/** [jwNum] hyper */
+/** `jwNum_hyper` */
 export const jwNumHyper = () => {
   return block('jwNum_hyper', {})
 }
-/** [jwNum] arrow */
+/** `jwNum_arrow` */
 export const jwNumArrow = () => {
   return block('jwNum_arrow', {})
 }
-/** [jwNum] reverseArrow */
+/** `jwNum_reverseArrow` */
 export const jwNumReverseArrow = () => {
   return block('jwNum_reverseArrow', {})
 }
-/** [jwNum] expansion */
+/** `jwNum_expansion` */
 export const jwNumExpansion = () => {
   return block('jwNum_expansion', {})
 }
-/** [jwNum] toString */
+/** `jwNum_toString` */
 export const jwNumToString = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwNum_toString', {})
 }
-/** [jwNum] toStringD */
+/** `jwNum_toStringD` */
 export const jwNumToStringD = (b: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwNum_toStringD', {
     inputs: { B: fromPrimitiveSource(InputType.Number, b, 0) },
   })
 }
-/** [jwNum] toHyperE */
+/** `jwNum_toHyperE` */
 export const jwNumToHyperE = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwNum_toHyperE', {})
 }
 
 // ---- Extension: jwPointer (jwPointer/index.js) ----
-/** [jwPointer] create */
+/** `jwPointer_create` */
 export const jwPointerCreate = () => {
   return block('jwPointer_create', {})
 }
-/** [jwPointer] createC */
+/** `jwPointer_createC` */
 export const jwPointerCreateC = () => {
   return block('jwPointer_createC', {})
 }
-/** [jwPointer] createData */
+/** `jwPointer_createData` */
 export const jwPointerCreateData = (data: Str) => {
   return block('jwPointer_createData', {
     inputs: { DATA: fromPrimitiveSource(InputType.String, data, '') },
   })
 }
-/** [jwPointer] createDataC */
+/** `jwPointer_createDataC` */
 export const jwPointerCreateDataC = (data: Str) => {
   return block('jwPointer_createDataC', {
     inputs: { DATA: fromPrimitiveSource(InputType.String, data, '') },
   })
 }
-/** [jwPointer] findID */
+/** `jwPointer_findID` */
 export const jwPointerFindID = (id: Num) => {
   return block('jwPointer_findID', {
     inputs: { ID: fromPrimitiveSource(InputType.Number, id, 0) },
   })
 }
-/** [jwPointer] getData */
+/** `jwPointer_getData` */
 export const jwPointerGetData = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPointer_getData', {})
 }
-/** [jwPointer] getID */
+/** `jwPointer_getID` */
 export const jwPointerGetID = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPointer_getID', {})
 }
-/** [jwPointer] isDestroyed */
+/** `jwPointer_isDestroyed` */
 export const jwPointerIsDestroyed = () => {
   return valueBlock<HikkakuBool>('jwPointer_isDestroyed', {})
 }
-/** [jwPointer] setData */
+/** `jwPointer_setData` */
 export const jwPointerSetData = (data: Str) => {
   return block('jwPointer_setData', {
     inputs: { DATA: fromPrimitiveSource(InputType.String, data, '') },
   })
 }
-/** [jwPointer] changeData */
+/** `jwPointer_changeData` */
 export const jwPointerChangeData = (amount: Num) => {
   return block('jwPointer_changeData', {
     inputs: { AMOUNT: fromPrimitiveSource(InputType.Number, amount, 0) },
   })
 }
-/** [jwPointer] destroy */
+/** `jwPointer_destroy` */
 export const jwPointerDestroy = () => {
   return block('jwPointer_destroy', {})
 }
-/** [jwPointer] destroyAll */
+/** `jwPointer_destroyAll` */
 export const jwPointerDestroyAll = () => {
   return block('jwPointer_destroyAll', {})
 }
-/** [jwPointer] lastID */
+/** `jwPointer_lastID` */
 export const jwPointerLastID = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPointer_lastID', {})
 }
-/** [jwPointer] isPointer */
+/** `jwPointer_isPointer` */
 export const jwPointerIsPointer = () => {
   return valueBlock<HikkakuBool>('jwPointer_isPointer', {})
 }
-/** [jwPointer] allPointers */
+/** `jwPointer_allPointers` */
 export const jwPointerAllPointers = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPointer_allPointers', {})
 }
 
 // ---- Extension: jwPostLit (jw_postlit/index.js) ----
-/** [jwPostLit] categorySignIn */
+/** `jwPostLit_categorySignIn` */
 export const jwPostLitCategorySignIn = () => {
   return block('jwPostLit_categorySignIn', {})
 }
-/** [jwPostLit] signIn */
+/** `jwPostLit_signIn` */
 export const jwPostLitSignIn = (user: Str, pass: Str) => {
   return block('jwPostLit_signIn', {
     inputs: {
@@ -6127,39 +6129,39 @@ export const jwPostLitSignIn = (user: Str, pass: Str) => {
     },
   })
 }
-/** [jwPostLit] currentUsername */
+/** `jwPostLit_currentUsername` */
 export const jwPostLitCurrentUsername = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwPostLit_currentUsername',
     {},
   )
 }
-/** [jwPostLit] currentToken */
+/** `jwPostLit_currentToken` */
 export const jwPostLitCurrentToken = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPostLit_currentToken', {})
 }
-/** [jwPostLit] isSignedIn */
+/** `jwPostLit_isSignedIn` */
 export const jwPostLitIsSignedIn = () => {
   return valueBlock<HikkakuBool>('jwPostLit_isSignedIn', {})
 }
-/** [jwPostLit] categoryPosts */
+/** `jwPostLit_categoryPosts` */
 export const jwPostLitCategoryPosts = () => {
   return block('jwPostLit_categoryPosts', {})
 }
-/** [jwPostLit] createPost */
+/** `jwPostLit_createPost` */
 export const jwPostLitCreatePost = (string: Str) => {
   return block('jwPostLit_createPost', {
     inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') },
   })
 }
-/** [jwPostLit] getLatestPost */
+/** `jwPostLit_getLatestPost` */
 export const jwPostLitGetLatestPost = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwPostLit_getLatestPost',
     {},
   )
 }
-/** [jwPostLit] getPost — menu values (WANTS: "json", "author", "content", "time", "comments", "likes", "likers", "reposts") */
+/** `jwPostLit_getPost` — menu values (WANTS: "json", "author", "content", "time", "comments", "likes", "likers", "reposts") */
 export const jwPostLitGetPost = (id: Str, wants: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPostLit_getPost', {
     inputs: {
@@ -6170,13 +6172,13 @@ export const jwPostLitGetPost = (id: Str, wants: Str) => {
     },
   })
 }
-/** [jwPostLit] likePost */
+/** `jwPostLit_likePost` */
 export const jwPostLitLikePost = (id: Str) => {
   return block('jwPostLit_likePost', {
     inputs: { ID: fromPrimitiveSource(InputType.String, id, '') },
   })
 }
-/** [jwPostLit] unlikePost */
+/** `jwPostLit_unlikePost` */
 export const jwPostLitUnlikePost = (id: Str) => {
   return block('jwPostLit_unlikePost', {
     inputs: { ID: fromPrimitiveSource(InputType.String, id, '') },
@@ -6184,7 +6186,7 @@ export const jwPostLitUnlikePost = (id: Str) => {
 }
 
 // ---- Extension: jwProto (jw_proto/index.js) ----
-/** [jwProto] labelHat */
+/** `jwProto_labelHat` */
 export const jwProtoLabelHat = (label: Str, stack?: () => void) => {
   const res = block('jwProto_labelHat', {
     inputs: { LABEL: fromPrimitiveSource(InputType.String, label, '') },
@@ -6193,7 +6195,7 @@ export const jwProtoLabelHat = (label: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [jwProto] labelFunction */
+/** `jwProto_labelFunction` */
 export const jwProtoLabelFunction = (label: Str, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jwProto_labelFunction', {
@@ -6203,13 +6205,13 @@ export const jwProtoLabelFunction = (label: Str, handler: () => void) => {
     },
   })
 }
-/** [jwProto] labelCommand */
+/** `jwProto_labelCommand` */
 export const jwProtoLabelCommand = (label: Str) => {
   return block('jwProto_labelCommand', {
     inputs: { LABEL: fromPrimitiveSource(InputType.String, label, '') },
   })
 }
-/** [jwProto] labelReporter */
+/** `jwProto_labelReporter` */
 export const jwProtoLabelReporter = (label: Str, value: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwProto_labelReporter', {
     inputs: {
@@ -6218,7 +6220,7 @@ export const jwProtoLabelReporter = (label: Str, value: Str) => {
     },
   })
 }
-/** [jwProto] labelBoolean */
+/** `jwProto_labelBoolean` */
 export const jwProtoLabelBoolean = (label: Str, value: Bool) => {
   return valueBlock<HikkakuBool>('jwProto_labelBoolean', {
     inputs: {
@@ -6227,28 +6229,28 @@ export const jwProtoLabelBoolean = (label: Str, value: Bool) => {
     },
   })
 }
-/** [jwProto] placeholderCommand */
+/** `jwProto_placeholderCommand` */
 export const jwProtoPlaceholderCommand = () => {
   return block('jwProto_placeholderCommand', {})
 }
-/** [jwProto] placeholderReporter */
+/** `jwProto_placeholderReporter` */
 export const jwProtoPlaceholderReporter = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwProto_placeholderReporter',
     {},
   )
 }
-/** [jwProto] placeholderBoolean */
+/** `jwProto_placeholderBoolean` */
 export const jwProtoPlaceholderBoolean = () => {
   return valueBlock<HikkakuBool>('jwProto_placeholderBoolean', {})
 }
 
 // ---- Extension: jwPsychic (jwPsychic/index.js) ----
-/** [jwPsychic] tick */
+/** `jwPsychic_tick` */
 export const jwPsychicTick = () => {
   return block('jwPsychic_tick', {})
 }
-/** [jwPsychic] boundaries — menu values (OPTION: "all", "floor", "none") */
+/** `jwPsychic_boundaries` — menu values (OPTION: "all", "floor", "none") */
 export const jwPsychicBoundaries = (option: Str) => {
   return block('jwPsychic_boundaries', {
     inputs: {
@@ -6263,15 +6265,15 @@ export const jwPsychicBoundaries = (option: Str) => {
     },
   })
 }
-/** [jwPsychic] setGravity */
+/** `jwPsychic_setGravity` */
 export const jwPsychicSetGravity = () => {
   return block('jwPsychic_setGravity', {})
 }
-/** [jwPsychic] getGravity */
+/** `jwPsychic_getGravity` */
 export const jwPsychicGetGravity = () => {
   return block('jwPsychic_getGravity', {})
 }
-/** [jwPsychic] enablePhysics — menu values (OPTION: "precise", "box", "circle") */
+/** `jwPsychic_enablePhysics` — menu values (OPTION: "precise", "box", "circle") */
 export const jwPsychicEnablePhysics = (option: Str) => {
   return block('jwPsychic_enablePhysics', {
     inputs: {
@@ -6286,111 +6288,111 @@ export const jwPsychicEnablePhysics = (option: Str) => {
     },
   })
 }
-/** [jwPsychic] disablePhysics */
+/** `jwPsychic_disablePhysics` */
 export const jwPsychicDisablePhysics = () => {
   return block('jwPsychic_disablePhysics', {})
 }
-/** [jwPsychic] setPos */
+/** `jwPsychic_setPos` */
 export const jwPsychicSetPos = () => {
   return block('jwPsychic_setPos', {})
 }
-/** [jwPsychic] getPos */
+/** `jwPsychic_getPos` */
 export const jwPsychicGetPos = () => {
   return block('jwPsychic_getPos', {})
 }
-/** [jwPsychic] setVel */
+/** `jwPsychic_setVel` */
 export const jwPsychicSetVel = () => {
   return block('jwPsychic_setVel', {})
 }
-/** [jwPsychic] getVel */
+/** `jwPsychic_getVel` */
 export const jwPsychicGetVel = () => {
   return block('jwPsychic_getVel', {})
 }
-/** [jwPsychic] setRot */
+/** `jwPsychic_setRot` */
 export const jwPsychicSetRot = (angle: Num) => {
   return block('jwPsychic_setRot', {
     inputs: { ANGLE: fromPrimitiveSource(InputType.Number, angle, 0) },
   })
 }
-/** [jwPsychic] getRot */
+/** `jwPsychic_getRot` */
 export const jwPsychicGetRot = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPsychic_getRot', {})
 }
-/** [jwPsychic] setAngVel */
+/** `jwPsychic_setAngVel` */
 export const jwPsychicSetAngVel = (angle: Num) => {
   return block('jwPsychic_setAngVel', {
     inputs: { ANGLE: fromPrimitiveSource(InputType.Number, angle, 0) },
   })
 }
-/** [jwPsychic] getAngVel */
+/** `jwPsychic_getAngVel` */
 export const jwPsychicGetAngVel = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPsychic_getAngVel', {})
 }
-/** [jwPsychic] getMass */
+/** `jwPsychic_getMass` */
 export const jwPsychicGetMass = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPsychic_getMass', {})
 }
-/** [jwPsychic] setDensity */
+/** `jwPsychic_setDensity` */
 export const jwPsychicSetDensity = (number: Num) => {
   return block('jwPsychic_setDensity', {
     inputs: { NUMBER: fromPrimitiveSource(InputType.Number, number, 0) },
   })
 }
-/** [jwPsychic] getDensity */
+/** `jwPsychic_getDensity` */
 export const jwPsychicGetDensity = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPsychic_getDensity', {})
 }
-/** [jwPsychic] setStatic */
+/** `jwPsychic_setStatic` */
 export const jwPsychicSetStatic = (boolean: Bool) => {
   return block('jwPsychic_setStatic', {
     inputs: { BOOLEAN: fromBooleanSource(boolean) },
   })
 }
-/** [jwPsychic] getStatic */
+/** `jwPsychic_getStatic` */
 export const jwPsychicGetStatic = () => {
   return valueBlock<HikkakuBool>('jwPsychic_getStatic', {})
 }
-/** [jwPsychic] setRotatable */
+/** `jwPsychic_setRotatable` */
 export const jwPsychicSetRotatable = (boolean: Bool) => {
   return block('jwPsychic_setRotatable', {
     inputs: { BOOLEAN: fromBooleanSource(boolean) },
   })
 }
-/** [jwPsychic] getRotatable */
+/** `jwPsychic_getRotatable` */
 export const jwPsychicGetRotatable = () => {
   return valueBlock<HikkakuBool>('jwPsychic_getRotatable', {})
 }
-/** [jwPsychic] setFric */
+/** `jwPsychic_setFric` */
 export const jwPsychicSetFric = (number: Num) => {
   return block('jwPsychic_setFric', {
     inputs: { NUMBER: fromPrimitiveSource(InputType.Number, number, 0) },
   })
 }
-/** [jwPsychic] getFric */
+/** `jwPsychic_getFric` */
 export const jwPsychicGetFric = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPsychic_getFric', {})
 }
-/** [jwPsychic] setAirFric */
+/** `jwPsychic_setAirFric` */
 export const jwPsychicSetAirFric = (number: Num) => {
   return block('jwPsychic_setAirFric', {
     inputs: { NUMBER: fromPrimitiveSource(InputType.Number, number, 0) },
   })
 }
-/** [jwPsychic] getAirFric */
+/** `jwPsychic_getAirFric` */
 export const jwPsychicGetAirFric = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPsychic_getAirFric', {})
 }
-/** [jwPsychic] setRest */
+/** `jwPsychic_setRest` */
 export const jwPsychicSetRest = (number: Num) => {
   return block('jwPsychic_setRest', {
     inputs: { NUMBER: fromPrimitiveSource(InputType.Number, number, 0) },
   })
 }
-/** [jwPsychic] getRest */
+/** `jwPsychic_getRest` */
 export const jwPsychicGetRest = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwPsychic_getRest', {})
 }
-/** [jwPsychic] getCollides — menu values (OPTION: "body", "feet", "head") */
+/** `jwPsychic_getCollides` — menu values (OPTION: "body", "feet", "head") */
 export const jwPsychicGetCollides = (option: Str) => {
   return block('jwPsychic_getCollides', {
     inputs: {
@@ -6407,15 +6409,15 @@ export const jwPsychicGetCollides = (option: Str) => {
 }
 
 // ---- Extension: jwReflex (jw_reflex/index.js) ----
-/** [jwReflex] createFlex */
+/** `jwReflex_createFlex` */
 export const jwReflexCreateFlex = () => {
   return block('jwReflex_createFlex', {})
 }
-/** [jwReflex] updateFlex */
+/** `jwReflex_updateFlex` */
 export const jwReflexUpdateFlex = () => {
   return block('jwReflex_updateFlex', {})
 }
-/** [jwReflex] setFlexXY */
+/** `jwReflex_setFlexXY` */
 export const jwReflexSetFlexXY = (fx: Num, fy: Num) => {
   return block('jwReflex_setFlexXY', {
     inputs: {
@@ -6424,15 +6426,15 @@ export const jwReflexSetFlexXY = (fx: Num, fy: Num) => {
     },
   })
 }
-/** [jwReflex] getFlexX */
+/** `jwReflex_getFlexX` */
 export const jwReflexGetFlexX = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwReflex_getFlexX', {})
 }
-/** [jwReflex] getFlexY */
+/** `jwReflex_getFlexY` */
 export const jwReflexGetFlexY = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwReflex_getFlexY', {})
 }
-/** [jwReflex] setOffsetXY */
+/** `jwReflex_setOffsetXY` */
 export const jwReflexSetOffsetXY = (ox: Num, oy: Num) => {
   return block('jwReflex_setOffsetXY', {
     inputs: {
@@ -6441,17 +6443,17 @@ export const jwReflexSetOffsetXY = (ox: Num, oy: Num) => {
     },
   })
 }
-/** [jwReflex] getOffsetX */
+/** `jwReflex_getOffsetX` */
 export const jwReflexGetOffsetX = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwReflex_getOffsetX', {})
 }
-/** [jwReflex] getOffsetY */
+/** `jwReflex_getOffsetY` */
 export const jwReflexGetOffsetY = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwReflex_getOffsetY', {})
 }
 
 // ---- Extension: jwScope (jwScope/index.js) ----
-/** [jwScope] set */
+/** `jwScope_set` */
 export const jwScopeSet = (nameBlock: Str, value: Str) => {
   return block('jwScope_set', {
     inputs: {
@@ -6460,7 +6462,7 @@ export const jwScopeSet = (nameBlock: Str, value: Str) => {
     },
   })
 }
-/** [jwScope] change */
+/** `jwScope_change` */
 export const jwScopeChange = (nameBlock: Str, value: Num) => {
   return block('jwScope_change', {
     inputs: {
@@ -6469,49 +6471,49 @@ export const jwScopeChange = (nameBlock: Str, value: Num) => {
     },
   })
 }
-/** [jwScope] get */
+/** `jwScope_get` */
 export const jwScopeGet = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwScope_get', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwScope] has */
+/** `jwScope_has` */
 export const jwScopeHas = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jwScope_has', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwScope] create */
+/** `jwScope_create` */
 export const jwScopeCreate = (nameBlock: Str) => {
   return block('jwScope_create', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwScope] delete */
+/** `jwScope_delete` */
 export const jwScopeDeleteBlock = (nameBlock: Str) => {
   return block('jwScope_delete', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwScope] reset */
+/** `jwScope_reset` */
 export const jwScopeReset = () => {
   return block('jwScope_reset', {})
 }
-/** [jwScope] depth */
+/** `jwScope_depth` */
 export const jwScopeDepth = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwScope_depth', {})
 }
-/** [jwScope] current */
+/** `jwScope_current` */
 export const jwScopeCurrent = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwScope_current', {})
 }
-/** [jwScope] all */
+/** `jwScope_all` */
 export const jwScopeAll = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwScope_all', {})
 }
 
 // ---- Extension: jwStorage (jwStorage/index.js) ----
-/** [jwStorage] getFile — menu values (NAME: "text", "base64"; TYPE: "text", "base64") */
+/** `jwStorage_getFile` — menu values (NAME: "text", "base64"; TYPE: "text", "base64") */
 export const jwStorageGetFile = (nameBlock: Str, type: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwStorage_getFile', {
     inputs: {
@@ -6534,27 +6536,27 @@ export const jwStorageGetFile = (nameBlock: Str, type: Str) => {
     },
   })
 }
-/** [jwStorage] fileExists */
+/** `jwStorage_fileExists` */
 export const jwStorageFileExists = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jwStorage_fileExists', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwStorage] getAllFiles */
+/** `jwStorage_getAllFiles` */
 export const jwStorageGetAllFiles = () => {
   return block('jwStorage_getAllFiles', {})
 }
-/** [jwStorage] getAllDirectories */
+/** `jwStorage_getAllDirectories` */
 export const jwStorageGetAllDirectories = () => {
   return block('jwStorage_getAllDirectories', {})
 }
-/** [jwStorage] getFilesInFolder */
+/** `jwStorage_getFilesInFolder` */
 export const jwStorageGetFilesInFolder = (nameBlock: Str) => {
   return block('jwStorage_getFilesInFolder', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwStorage] getSubdirs */
+/** `jwStorage_getSubdirs` */
 export const jwStorageGetSubdirs = (nameBlock: Str) => {
   return block('jwStorage_getSubdirs', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
@@ -6562,13 +6564,13 @@ export const jwStorageGetSubdirs = (nameBlock: Str) => {
 }
 
 // ---- Extension: jwStructs (jw_structs/index.js) ----
-/** [jwStructs] createClass */
+/** `jwStructs_createClass` */
 export const jwStructsCreateClass = (nameBlock: Str) => {
   return block('jwStructs_createClass', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwStructs] createClassProperty */
+/** `jwStructs_createClassProperty` */
 export const jwStructsCreateClassProperty = (
   nameBlock: Str,
   value: Str,
@@ -6582,7 +6584,7 @@ export const jwStructsCreateClassProperty = (
     },
   })
 }
-/** [jwStructs] newObject */
+/** `jwStructs_newObject` */
 export const jwStructsNewObject = (nameBlock: Str, classBlock: Str) => {
   return block('jwStructs_newObject', {
     inputs: {
@@ -6591,7 +6593,7 @@ export const jwStructsNewObject = (nameBlock: Str, classBlock: Str) => {
     },
   })
 }
-/** [jwStructs] setObjectProperty */
+/** `jwStructs_setObjectProperty` */
 export const jwStructsSetObjectProperty = (
   property: Str,
   object: Str,
@@ -6605,7 +6607,7 @@ export const jwStructsSetObjectProperty = (
     },
   })
 }
-/** [jwStructs] returnObjectProperty */
+/** `jwStructs_returnObjectProperty` */
 export const jwStructsReturnObjectProperty = (property: Str, object: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwStructs_returnObjectProperty',
@@ -6617,7 +6619,7 @@ export const jwStructsReturnObjectProperty = (property: Str, object: Str) => {
     },
   )
 }
-/** [jwStructs] createClassMethod */
+/** `jwStructs_createClassMethod` */
 export const jwStructsCreateClassMethod = (
   nameBlock: Str,
   classBlock: Str,
@@ -6633,7 +6635,7 @@ export const jwStructsCreateClassMethod = (
   attachStack(res.id, stack)
   return res
 }
-/** [jwStructs] callObjectMethod */
+/** `jwStructs_callObjectMethod` */
 export const jwStructsCallObjectMethod = (nameBlock: Str, object: Str) => {
   return block('jwStructs_callObjectMethod', {
     inputs: {
@@ -6642,21 +6644,21 @@ export const jwStructsCallObjectMethod = (nameBlock: Str, object: Str) => {
     },
   })
 }
-/** [jwStructs] deleteClasses */
+/** `jwStructs_deleteClasses` */
 export const jwStructsDeleteClasses = () => {
   return block('jwStructs_deleteClasses', {})
 }
-/** [jwStructs] deleteObjects */
+/** `jwStructs_deleteObjects` */
 export const jwStructsDeleteObjects = () => {
   return block('jwStructs_deleteObjects', {})
 }
-/** [jwStructs] deleteClass */
+/** `jwStructs_deleteClass` */
 export const jwStructsDeleteClass = (classBlock: Str) => {
   return block('jwStructs_deleteClass', {
     inputs: { CLASS: fromPrimitiveSource(InputType.String, classBlock, '') },
   })
 }
-/** [jwStructs] deleteObject */
+/** `jwStructs_deleteObject` */
 export const jwStructsDeleteObject = (object: Str) => {
   return block('jwStructs_deleteObject', {
     inputs: { OBJECT: fromPrimitiveSource(InputType.String, object, '') },
@@ -6664,15 +6666,15 @@ export const jwStructsDeleteObject = (object: Str) => {
 }
 
 // ---- Extension: jwTargets (jwTargets/index.js) ----
-/** [jwTargets] this */
+/** `jwTargets_this` */
 export const jwTargetsThisBlock = () => {
   return block('jwTargets_this', {})
 }
-/** [jwTargets] stage */
+/** `jwTargets_stage` */
 export const jwTargetsStage = () => {
   return block('jwTargets_stage', {})
 }
-/** [jwTargets] fromName */
+/** `jwTargets_fromName` */
 export const jwTargetsFromName = (sprite: Str) => {
   return block('jwTargets_fromName', {
     inputs: {
@@ -6682,11 +6684,11 @@ export const jwTargetsFromName = (sprite: Str) => {
     },
   })
 }
-/** [jwTargets] cloneOrigin */
+/** `jwTargets_cloneOrigin` */
 export const jwTargetsCloneOrigin = () => {
   return block('jwTargets_cloneOrigin', {})
 }
-/** [jwTargets] get — menu values (MENU: "name", "id", "x", "y", "direction", "size", "stretch x", "stretch y", "costume #", "costume name", "visible", "layer", "volume") */
+/** `jwTargets_get` — menu values (MENU: "name", "id", "x", "y", "direction", "size", "stretch x", "stretch y", "costume #", "costume name", "visible", "layer", "volume") */
 export const jwTargetsGet = (menu: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwTargets_get', {
     inputs: {
@@ -6701,7 +6703,7 @@ export const jwTargetsGet = (menu: Str) => {
     },
   })
 }
-/** [jwTargets] set — menu values (MENU: "x", "y", "direction", "size", "stretch x", "stretch y", "costume #", "costume name", "visible", "layer", "volume") */
+/** `jwTargets_set` — menu values (MENU: "x", "y", "direction", "size", "stretch x", "stretch y", "costume #", "costume name", "visible", "layer", "volume") */
 export const jwTargetsSet = (menu: Str, value: Str) => {
   return block('jwTargets_set', {
     inputs: {
@@ -6717,15 +6719,15 @@ export const jwTargetsSet = (menu: Str, value: Str) => {
     },
   })
 }
-/** [jwTargets] isClone */
+/** `jwTargets_isClone` */
 export const jwTargetsIsClone = () => {
   return valueBlock<HikkakuBool>('jwTargets_isClone', {})
 }
-/** [jwTargets] isTouching */
+/** `jwTargets_isTouching` */
 export const jwTargetsIsTouching = () => {
   return valueBlock<HikkakuBool>('jwTargets_isTouching', {})
 }
-/** [jwTargets] isTouchingObject — menu values (B: "_mouse_", "_edge_") */
+/** `jwTargets_isTouchingObject` — menu values (B: "_mouse_", "_edge_") */
 export const jwTargetsIsTouchingObject = (b: Str) => {
   return valueBlock<HikkakuBool>('jwTargets_isTouchingObject', {
     inputs: {
@@ -6740,13 +6742,13 @@ export const jwTargetsIsTouchingObject = (b: Str) => {
     },
   })
 }
-/** [jwTargets] getVar */
+/** `jwTargets_getVar` */
 export const jwTargetsGetVar = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwTargets_getVar', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwTargets] setVar */
+/** `jwTargets_setVar` */
 export const jwTargetsSetVar = (nameBlock: Str, value: Str) => {
   return block('jwTargets_setVar', {
     inputs: {
@@ -6755,35 +6757,35 @@ export const jwTargetsSetVar = (nameBlock: Str, value: Str) => {
     },
   })
 }
-/** [jwTargets] clone */
+/** `jwTargets_clone` */
 export const jwTargetsClone = () => {
   return block('jwTargets_clone', {})
 }
-/** [jwTargets] cloneR */
+/** `jwTargets_cloneR` */
 export const jwTargetsCloneR = () => {
   return block('jwTargets_cloneR', {})
 }
-/** [jwTargets] deleteClone */
+/** `jwTargets_deleteClone` */
 export const jwTargetsDeleteClone = () => {
   return block('jwTargets_deleteClone', {})
 }
-/** [jwTargets] all */
+/** `jwTargets_all` */
 export const jwTargetsAll = () => {
   return block('jwTargets_all', {})
 }
-/** [jwTargets] touching */
+/** `jwTargets_touching` */
 export const jwTargetsTouching = () => {
   return block('jwTargets_touching', {})
 }
-/** [jwTargets] clones */
+/** `jwTargets_clones` */
 export const jwTargetsClones = () => {
   return block('jwTargets_clones', {})
 }
-/** [jwTargets] arrayHasTarget */
+/** `jwTargets_arrayHasTarget` */
 export const jwTargetsArrayHasTarget = () => {
   return valueBlock<HikkakuBool>('jwTargets_arrayHasTarget', {})
 }
-/** [jwTargets] whenStart */
+/** `jwTargets_whenStart` */
 export const jwTargetsWhenStart = (stack?: () => void) => {
   const res = block('jwTargets_whenStart', { topLevel: true })
   attachStack(res.id, stack)
@@ -6791,13 +6793,13 @@ export const jwTargetsWhenStart = (stack?: () => void) => {
 }
 
 // ---- Extension: jwUnite (jw_unite/index.js) ----
-/** [jwUnite] always */
+/** `jwUnite_always` */
 export const jwUniteAlways = (stack?: () => void) => {
   const res = block('jwUnite_always', { topLevel: true })
   attachStack(res.id, stack)
   return res
 }
-/** [jwUnite] whenanything */
+/** `jwUnite_whenanything` */
 export const jwUniteWhenanything = (anything: Bool, stack?: () => void) => {
   const res = block('jwUnite_whenanything', {
     inputs: { ANYTHING: fromBooleanSource(anything) },
@@ -6806,7 +6808,7 @@ export const jwUniteWhenanything = (anything: Bool, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [jwUnite] getspritewithattrib */
+/** `jwUnite_getspritewithattrib` */
 export const jwUniteGetspritewithattrib = (varBlock: Str, val: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwUnite_getspritewithattrib',
@@ -6818,41 +6820,41 @@ export const jwUniteGetspritewithattrib = (varBlock: Str, val: Str) => {
     },
   )
 }
-/** [jwUnite] backToGreenFlag */
+/** `jwUnite_backToGreenFlag` */
 export const jwUniteBackToGreenFlag = (flag: Str) => {
   return block('jwUnite_backToGreenFlag', {
     inputs: { FLAG: fromPrimitiveSource(InputType.String, flag, '') },
   })
 }
-/** [jwUnite] trueBoolean */
+/** `jwUnite_trueBoolean` */
 export const jwUniteTrueBoolean = () => {
   return valueBlock<HikkakuBool>('jwUnite_trueBoolean', {})
 }
-/** [jwUnite] falseBoolean */
+/** `jwUnite_falseBoolean` */
 export const jwUniteFalseBoolean = () => {
   return valueBlock<HikkakuBool>('jwUnite_falseBoolean', {})
 }
-/** [jwUnite] randomBoolean */
+/** `jwUnite_randomBoolean` */
 export const jwUniteRandomBoolean = () => {
   return valueBlock<HikkakuBool>('jwUnite_randomBoolean', {})
 }
-/** [jwUnite] mobile */
+/** `jwUnite_mobile` */
 export const jwUniteMobile = () => {
   return valueBlock<HikkakuBool>('jwUnite_mobile', {})
 }
-/** [jwUnite] thing_is_text */
+/** `jwUnite_thing_is_text` */
 export const jwUniteThingIsText = (text1: Str) => {
   return valueBlock<HikkakuBool>('jwUnite_thing_is_text', {
     inputs: { TEXT1: fromPrimitiveSource(InputType.String, text1, '') },
   })
 }
-/** [jwUnite] thing_is_number */
+/** `jwUnite_thing_is_number` */
 export const jwUniteThingIsNumber = (text1: Str) => {
   return valueBlock<HikkakuBool>('jwUnite_thing_is_number', {
     inputs: { TEXT1: fromPrimitiveSource(InputType.String, text1, '') },
   })
 }
-/** [jwUnite] if_return_else_return */
+/** `jwUnite_if_return_else_return` */
 export const jwUniteIfReturnElseReturn = (
   boolean: Bool,
   text1: Str,
@@ -6869,7 +6871,7 @@ export const jwUniteIfReturnElseReturn = (
     },
   )
 }
-/** [jwUnite] indexOfTextInText */
+/** `jwUnite_indexOfTextInText` */
 export const jwUniteIndexOfTextInText = (text1: Str, text2: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwUnite_indexOfTextInText',
@@ -6881,7 +6883,7 @@ export const jwUniteIndexOfTextInText = (text1: Str, text2: Str) => {
     },
   )
 }
-/** [jwUnite] regextest */
+/** `jwUnite_regextest` */
 export const jwUniteRegextest = (text: Str, reg: Str) => {
   return valueBlock<HikkakuBool>('jwUnite_regextest', {
     inputs: {
@@ -6890,7 +6892,7 @@ export const jwUniteRegextest = (text: Str, reg: Str) => {
     },
   })
 }
-/** [jwUnite] regexmatch */
+/** `jwUnite_regexmatch` */
 export const jwUniteRegexmatch = (text: Str, reg: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwUnite_regexmatch', {
     inputs: {
@@ -6899,7 +6901,7 @@ export const jwUniteRegexmatch = (text: Str, reg: Str) => {
     },
   })
 }
-/** [jwUnite] replaceAll */
+/** `jwUnite_replaceAll` */
 export const jwUniteReplaceAll = (text: Str, term: Str, res: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwUnite_replaceAll', {
     inputs: {
@@ -6909,7 +6911,7 @@ export const jwUniteReplaceAll = (text: Str, term: Str, res: Str) => {
     },
   })
 }
-/** [jwUnite] getLettersFromIndexToIndexInText */
+/** `jwUnite_getLettersFromIndexToIndexInText` */
 export const jwUniteGetLettersFromIndexToIndexInText = (
   index1: Num,
   index2: Num,
@@ -6926,7 +6928,7 @@ export const jwUniteGetLettersFromIndexToIndexInText = (
     },
   )
 }
-/** [jwUnite] readLineInMultilineText */
+/** `jwUnite_readLineInMultilineText` */
 export const jwUniteReadLineInMultilineText = (line: Num, text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwUnite_readLineInMultilineText',
@@ -6938,17 +6940,17 @@ export const jwUniteReadLineInMultilineText = (line: Num, text: Str) => {
     },
   )
 }
-/** [jwUnite] newLine */
+/** `jwUnite_newLine` */
 export const jwUniteNewLine = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwUnite_newLine', {})
 }
-/** [jwUnite] stringify */
+/** `jwUnite_stringify` */
 export const jwUniteStringify = (one: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwUnite_stringify', {
     inputs: { ONE: fromPrimitiveSource(InputType.String, one, '') },
   })
 }
-/** [jwUnite] lerpFunc */
+/** `jwUnite_lerpFunc` */
 export const jwUniteLerpFunc = (one: Num, two: Num, amount: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwUnite_lerpFunc', {
     inputs: {
@@ -6958,7 +6960,7 @@ export const jwUniteLerpFunc = (one: Num, two: Num, amount: Num) => {
     },
   })
 }
-/** [jwUnite] advMath — menu values (OPTION: "^", "root", "log") */
+/** `jwUnite_advMath` — menu values (OPTION: "^", "root", "log") */
 export const jwUniteAdvMath = (one: Num, option: Num, two: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwUnite_advMath', {
     inputs: {
@@ -6970,7 +6972,7 @@ export const jwUniteAdvMath = (one: Num, option: Num, two: Num) => {
     },
   })
 }
-/** [jwUnite] constrainnumber */
+/** `jwUnite_constrainnumber` */
 export const jwUniteConstrainnumber = (inp: Num, min: Num, max: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwUnite_constrainnumber', {
     inputs: {
@@ -6980,7 +6982,7 @@ export const jwUniteConstrainnumber = (inp: Num, min: Num, max: Num) => {
     },
   })
 }
-/** [jwUnite] setReplacer */
+/** `jwUnite_setReplacer` */
 export const jwUniteSetReplacer = (replacer: Str, value: Str) => {
   return block('jwUnite_setReplacer', {
     inputs: {
@@ -6989,7 +6991,7 @@ export const jwUniteSetReplacer = (replacer: Str, value: Str) => {
     },
   })
 }
-/** [jwUnite] replaceWithReplacers */
+/** `jwUnite_replaceWithReplacers` */
 export const jwUniteReplaceWithReplacers = (string: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'jwUnite_replaceWithReplacers',
@@ -6998,7 +7000,7 @@ export const jwUniteReplaceWithReplacers = (string: Str) => {
 }
 
 // ---- Extension: jwVector (jwVector/index.js) ----
-/** [jwVector] newVector */
+/** `jwVector_newVector` */
 export const jwVectorNewVector = (x: Num, y: Num) => {
   return block('jwVector_newVector', {
     inputs: {
@@ -7007,7 +7009,7 @@ export const jwVectorNewVector = (x: Num, y: Num) => {
     },
   })
 }
-/** [jwVector] newVectorFromMagnitude */
+/** `jwVector_newVectorFromMagnitude` */
 export const jwVectorNewVectorFromMagnitude = (x: Num, y: Num) => {
   return block('jwVector_newVectorFromMagnitude', {
     inputs: {
@@ -7016,65 +7018,65 @@ export const jwVectorNewVectorFromMagnitude = (x: Num, y: Num) => {
     },
   })
 }
-/** [jwVector] vectorX */
+/** `jwVector_vectorX` */
 export const jwVectorVectorX = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwVector_vectorX', {})
 }
-/** [jwVector] vectorY */
+/** `jwVector_vectorY` */
 export const jwVectorVectorY = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwVector_vectorY', {})
 }
-/** [jwVector] add */
+/** `jwVector_add` */
 export const jwVectorAdd = () => {
   return block('jwVector_add', {})
 }
-/** [jwVector] subtract */
+/** `jwVector_subtract` */
 export const jwVectorSubtract = () => {
   return block('jwVector_subtract', {})
 }
-/** [jwVector] multiplyA */
+/** `jwVector_multiplyA` */
 export const jwVectorMultiplyA = (y: Num) => {
   return block('jwVector_multiplyA', {
     inputs: { Y: fromPrimitiveSource(InputType.Number, y, 0) },
   })
 }
-/** [jwVector] multiplyB */
+/** `jwVector_multiplyB` */
 export const jwVectorMultiplyB = () => {
   return block('jwVector_multiplyB', {})
 }
-/** [jwVector] divideA */
+/** `jwVector_divideA` */
 export const jwVectorDivideA = (y: Num) => {
   return block('jwVector_divideA', {
     inputs: { Y: fromPrimitiveSource(InputType.Number, y, 0) },
   })
 }
-/** [jwVector] divideB */
+/** `jwVector_divideB` */
 export const jwVectorDivideB = () => {
   return block('jwVector_divideB', {})
 }
-/** [jwVector] magnitude */
+/** `jwVector_magnitude` */
 export const jwVectorMagnitude = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwVector_magnitude', {})
 }
-/** [jwVector] angle */
+/** `jwVector_angle` */
 export const jwVectorAngle = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwVector_angle', {})
 }
-/** [jwVector] normalize */
+/** `jwVector_normalize` */
 export const jwVectorNormalize = () => {
   return block('jwVector_normalize', {})
 }
-/** [jwVector] absolute */
+/** `jwVector_absolute` */
 export const jwVectorAbsolute = () => {
   return block('jwVector_absolute', {})
 }
-/** [jwVector] rotate */
+/** `jwVector_rotate` */
 export const jwVectorRotate = (angle: Num) => {
   return block('jwVector_rotate', {
     inputs: { ANGLE: fromPrimitiveSource(InputType.Number, angle, 0) },
   })
 }
-/** [jwVector] round — menu values (ROUNDING: "round", "ceil", "floor") */
+/** `jwVector_round` — menu values (ROUNDING: "round", "ceil", "floor") */
 export const jwVectorRound = (rounding: Str) => {
   return block('jwVector_round', {
     inputs: {
@@ -7089,81 +7091,81 @@ export const jwVectorRound = (rounding: Str) => {
     },
   })
 }
-/** [jwVector] getPos */
+/** `jwVector_getPos` */
 export const jwVectorGetPos = () => {
   return block('jwVector_getPos', {})
 }
-/** [jwVector] setPos */
+/** `jwVector_setPos` */
 export const jwVectorSetPos = () => {
   return block('jwVector_setPos', {})
 }
-/** [jwVector] getStretch */
+/** `jwVector_getStretch` */
 export const jwVectorGetStretch = () => {
   return block('jwVector_getStretch', {})
 }
-/** [jwVector] setStretch */
+/** `jwVector_setStretch` */
 export const jwVectorSetStretch = () => {
   return block('jwVector_setStretch', {})
 }
-/** [jwVector] getMouse */
+/** `jwVector_getMouse` */
 export const jwVectorGetMouse = () => {
   return block('jwVector_getMouse', {})
 }
 
 // ---- Extension: jwXML (jwXML/index.js) ----
-/** [jwXML] newNode */
+/** `jwXML_newNode` */
 export const jwXMLNewNode = (nameBlock: Str) => {
   return block('jwXML_newNode', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwXML] parse */
+/** `jwXML_parse` */
 export const jwXMLParse = (input: Str) => {
   return block('jwXML_parse', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [jwXML] parseMultiple */
+/** `jwXML_parseMultiple` */
 export const jwXMLParseMultiple = (input: Str) => {
   return block('jwXML_parseMultiple', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [jwXML] getName */
+/** `jwXML_getName` */
 export const jwXMLGetName = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXML_getName', {})
 }
-/** [jwXML] setName */
+/** `jwXML_setName` */
 export const jwXMLSetName = (nameBlock: Str) => {
   return block('jwXML_setName', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwXML] appendChild */
+/** `jwXML_appendChild` */
 export const jwXMLAppendChild = (child: Str) => {
   return block('jwXML_appendChild', {
     inputs: { CHILD: fromPrimitiveSource(InputType.String, child, '') },
   })
 }
-/** [jwXML] removeChildren */
+/** `jwXML_removeChildren` */
 export const jwXMLRemoveChildren = () => {
   return block('jwXML_removeChildren', {})
 }
-/** [jwXML] getChildren */
+/** `jwXML_getChildren` */
 export const jwXMLGetChildren = () => {
   return block('jwXML_getChildren', {})
 }
-/** [jwXML] setChildren */
+/** `jwXML_setChildren` */
 export const jwXMLSetChildren = () => {
   return block('jwXML_setChildren', {})
 }
-/** [jwXML] getAttribute */
+/** `jwXML_getAttribute` */
 export const jwXMLGetAttribute = (attribute: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXML_getAttribute', {
     inputs: { ATTRIBUTE: fromPrimitiveSource(InputType.String, attribute, '') },
   })
 }
-/** [jwXML] setAttribute */
+/** `jwXML_setAttribute` */
 export const jwXMLSetAttribute = (attribute: Str, value: Str) => {
   return block('jwXML_setAttribute', {
     inputs: {
@@ -7172,27 +7174,27 @@ export const jwXMLSetAttribute = (attribute: Str, value: Str) => {
     },
   })
 }
-/** [jwXML] removeAttribute */
+/** `jwXML_removeAttribute` */
 export const jwXMLRemoveAttribute = (attribute: Str) => {
   return block('jwXML_removeAttribute', {
     inputs: { ATTRIBUTE: fromPrimitiveSource(InputType.String, attribute, '') },
   })
 }
-/** [jwXML] removeAttributes */
+/** `jwXML_removeAttributes` */
 export const jwXMLRemoveAttributes = () => {
   return block('jwXML_removeAttributes', {})
 }
-/** [jwXML] hasAttribute */
+/** `jwXML_hasAttribute` */
 export const jwXMLHasAttribute = (attribute: Str) => {
   return valueBlock<HikkakuBool>('jwXML_hasAttribute', {
     inputs: { ATTRIBUTE: fromPrimitiveSource(InputType.String, attribute, '') },
   })
 }
-/** [jwXML] getAttributes */
+/** `jwXML_getAttributes` */
 export const jwXMLGetAttributes = () => {
   return block('jwXML_getAttributes', {})
 }
-/** [jwXML] toString — menu values (FORMAT: "compact", "pretty") */
+/** `jwXML_toString` — menu values (FORMAT: "compact", "pretty") */
 export const jwXMLToString = (format: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXML_toString', {
     inputs: {
@@ -7207,19 +7209,19 @@ export const jwXMLToString = (format: Str) => {
     },
   })
 }
-/** [jwXML] validName */
+/** `jwXML_validName` */
 export const jwXMLValidName = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('jwXML_validName', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [jwXML] toStringSafe */
+/** `jwXML_toStringSafe` */
 export const jwXMLToStringSafe = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXML_toStringSafe', {
     inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') },
   })
 }
-/** [jwXML] filterArray */
+/** `jwXML_filterArray` */
 export const jwXMLFilterArray = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXML_filterArray', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
@@ -7227,7 +7229,7 @@ export const jwXMLFilterArray = (nameBlock: Str) => {
 }
 
 // ---- Extension: jwXml (jw_xml/index.js) ----
-/** [jwXml] createNewXML */
+/** `jwXml_createNewXML` */
 export const jwXmlCreateNewXML = (root: Str, handler: () => void) => {
   const subSubstack = substack(handler)
   return block('jwXml_createNewXML', {
@@ -7237,19 +7239,19 @@ export const jwXmlCreateNewXML = (root: Str, handler: () => void) => {
     },
   })
 }
-/** [jwXml] addText */
+/** `jwXml_addText` */
 export const jwXmlAddText = (text: Str) => {
   return block('jwXml_addText', {
     inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') },
   })
 }
-/** [jwXml] addChild */
+/** `jwXml_addChild` */
 export const jwXmlAddChild = (child: Str) => {
   return block('jwXml_addChild', {
     inputs: { CHILD: fromPrimitiveSource(InputType.String, child, '') },
   })
 }
-/** [jwXml] addAttribute */
+/** `jwXml_addAttribute` */
 export const jwXmlAddAttribute = (att: Str, text: Str) => {
   return block('jwXml_addAttribute', {
     inputs: {
@@ -7258,27 +7260,27 @@ export const jwXmlAddAttribute = (att: Str, text: Str) => {
     },
   })
 }
-/** [jwXml] generated */
+/** `jwXml_generated` */
 export const jwXmlGenerated = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXml_generated', {})
 }
-/** [jwXml] clear */
+/** `jwXml_clear` */
 export const jwXmlClear = () => {
   return block('jwXml_clear', {})
 }
-/** [jwXml] getChild */
+/** `jwXml_getChild` */
 export const jwXmlGetChild = (num: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXml_getChild', {
     inputs: { NUM: fromPrimitiveSource(InputType.Number, num, 0) },
   })
 }
-/** [jwXml] getNamed */
+/** `jwXml_getNamed` */
 export const jwXmlGetNamed = (str: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXml_getNamed', {
     inputs: { STR: fromPrimitiveSource(InputType.String, str, '') },
   })
 }
-/** [jwXml] getAttr */
+/** `jwXml_getAttr` */
 export const jwXmlGetAttr = (att: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('jwXml_getAttr', {
     inputs: { ATT: fromPrimitiveSource(InputType.String, att, '') },
@@ -7286,7 +7288,7 @@ export const jwXmlGetAttr = (att: Str) => {
 }
 
 // ---- Extension: lmsTempVars2 (lily_tempVars2/index.js) ----
-/** [lmsTempVars2] setThreadVariable */
+/** `lmsTempVars2_setThreadVariable` */
 export const lmsTempVars2SetThreadVariable = (varBlock: Str, string: Str) => {
   return block('lmsTempVars2_setThreadVariable', {
     inputs: {
@@ -7295,7 +7297,7 @@ export const lmsTempVars2SetThreadVariable = (varBlock: Str, string: Str) => {
     },
   })
 }
-/** [lmsTempVars2] changeThreadVariable */
+/** `lmsTempVars2_changeThreadVariable` */
 export const lmsTempVars2ChangeThreadVariable = (varBlock: Str, num: Num) => {
   return block('lmsTempVars2_changeThreadVariable', {
     inputs: {
@@ -7304,20 +7306,20 @@ export const lmsTempVars2ChangeThreadVariable = (varBlock: Str, num: Num) => {
     },
   })
 }
-/** [lmsTempVars2] getThreadVariable */
+/** `lmsTempVars2_getThreadVariable` */
 export const lmsTempVars2GetThreadVariable = (varBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsTempVars2_getThreadVariable',
     { inputs: { VAR: fromPrimitiveSource(InputType.String, varBlock, '') } },
   )
 }
-/** [lmsTempVars2] threadVariableExists */
+/** `lmsTempVars2_threadVariableExists` */
 export const lmsTempVars2ThreadVariableExists = (varBlock: Str) => {
   return valueBlock<HikkakuBool>('lmsTempVars2_threadVariableExists', {
     inputs: { VAR: fromPrimitiveSource(InputType.String, varBlock, '') },
   })
 }
-/** [lmsTempVars2] forEachThreadVariable */
+/** `lmsTempVars2_forEachThreadVariable` */
 export const lmsTempVars2ForEachThreadVariable = (
   varBlock: Str,
   num: Num,
@@ -7332,14 +7334,14 @@ export const lmsTempVars2ForEachThreadVariable = (
     },
   })
 }
-/** [lmsTempVars2] listThreadVariables */
+/** `lmsTempVars2_listThreadVariables` */
 export const lmsTempVars2ListThreadVariables = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsTempVars2_listThreadVariables',
     {},
   )
 }
-/** [lmsTempVars2] setRuntimeVariable */
+/** `lmsTempVars2_setRuntimeVariable` */
 export const lmsTempVars2SetRuntimeVariable = (varBlock: Str, string: Str) => {
   return block('lmsTempVars2_setRuntimeVariable', {
     inputs: {
@@ -7348,7 +7350,7 @@ export const lmsTempVars2SetRuntimeVariable = (varBlock: Str, string: Str) => {
     },
   })
 }
-/** [lmsTempVars2] changeRuntimeVariable */
+/** `lmsTempVars2_changeRuntimeVariable` */
 export const lmsTempVars2ChangeRuntimeVariable = (varBlock: Str, num: Str) => {
   return block('lmsTempVars2_changeRuntimeVariable', {
     inputs: {
@@ -7357,30 +7359,30 @@ export const lmsTempVars2ChangeRuntimeVariable = (varBlock: Str, num: Str) => {
     },
   })
 }
-/** [lmsTempVars2] getRuntimeVariable */
+/** `lmsTempVars2_getRuntimeVariable` */
 export const lmsTempVars2GetRuntimeVariable = (varBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsTempVars2_getRuntimeVariable',
     { inputs: { VAR: fromPrimitiveSource(InputType.String, varBlock, '') } },
   )
 }
-/** [lmsTempVars2] runtimeVariableExists */
+/** `lmsTempVars2_runtimeVariableExists` */
 export const lmsTempVars2RuntimeVariableExists = (varBlock: Str) => {
   return valueBlock<HikkakuBool>('lmsTempVars2_runtimeVariableExists', {
     inputs: { VAR: fromPrimitiveSource(InputType.String, varBlock, '') },
   })
 }
-/** [lmsTempVars2] deleteRuntimeVariable */
+/** `lmsTempVars2_deleteRuntimeVariable` */
 export const lmsTempVars2DeleteRuntimeVariable = (varBlock: Str) => {
   return block('lmsTempVars2_deleteRuntimeVariable', {
     inputs: { VAR: fromPrimitiveSource(InputType.String, varBlock, '') },
   })
 }
-/** [lmsTempVars2] deleteAllRuntimeVariables */
+/** `lmsTempVars2_deleteAllRuntimeVariables` */
 export const lmsTempVars2DeleteAllRuntimeVariables = () => {
   return block('lmsTempVars2_deleteAllRuntimeVariables', {})
 }
-/** [lmsTempVars2] listRuntimeVariables */
+/** `lmsTempVars2_listRuntimeVariables` */
 export const lmsTempVars2ListRuntimeVariables = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsTempVars2_listRuntimeVariables',
@@ -7389,7 +7391,7 @@ export const lmsTempVars2ListRuntimeVariables = () => {
 }
 
 // ---- Extension: lmsutilsblocks (lmsutilsblocks/index.js) ----
-/** [lmsutilsblocks] whenBooleanHat */
+/** `lmsutilsblocks_whenBooleanHat` */
 export const lmsutilsblocksWhenBooleanHat = (
   input: Bool,
   stack?: () => void,
@@ -7401,7 +7403,7 @@ export const lmsutilsblocksWhenBooleanHat = (
   attachStack(res.id, stack)
   return res
 }
-/** [lmsutilsblocks] whenKeyString */
+/** `lmsutilsblocks_whenKeyString` */
 export const lmsutilsblocksWhenKeyString = (
   keyOption: Str,
   stack?: () => void,
@@ -7415,7 +7417,7 @@ export const lmsutilsblocksWhenKeyString = (
   attachStack(res.id, stack)
   return res
 }
-/** [lmsutilsblocks] keyStringPressed */
+/** `lmsutilsblocks_keyStringPressed` */
 export const lmsutilsblocksKeyStringPressed = (keyOption: Str) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_keyStringPressed', {
     inputs: {
@@ -7423,7 +7425,7 @@ export const lmsutilsblocksKeyStringPressed = (keyOption: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] trueFalseBoolean — menu values (TRUEFALSE: "true", "false", "random") */
+/** `lmsutilsblocks_trueFalseBoolean` — menu values (TRUEFALSE: "true", "false", "random") */
 export const lmsutilsblocksTrueFalseBoolean = (truefalse: Str) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_trueFalseBoolean', {
     inputs: {
@@ -7438,7 +7440,7 @@ export const lmsutilsblocksTrueFalseBoolean = (truefalse: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] stringIf */
+/** `lmsutilsblocks_stringIf` */
 export const lmsutilsblocksStringIf = (boolean: Bool, inputa: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('lmsutilsblocks_stringIf', {
     inputs: {
@@ -7447,7 +7449,7 @@ export const lmsutilsblocksStringIf = (boolean: Bool, inputa: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] stringIfElse */
+/** `lmsutilsblocks_stringIfElse` */
 export const lmsutilsblocksStringIfElse = (
   boolean: Bool,
   inputa: Str,
@@ -7464,7 +7466,7 @@ export const lmsutilsblocksStringIfElse = (
     },
   )
 }
-/** [lmsutilsblocks] getEffectValue — menu values (INPUT: "color", "fisheye", "whirl", "pixelate", "mosaic", "brightness", "ghost") */
+/** `lmsutilsblocks_getEffectValue` — menu values (INPUT: "color", "fisheye", "whirl", "pixelate", "mosaic", "brightness", "ghost") */
 export const lmsutilsblocksGetEffectValue = (input: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_getEffectValue',
@@ -7477,22 +7479,22 @@ export const lmsutilsblocksGetEffectValue = (input: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] clonesBeingUsed */
+/** `lmsutilsblocks_clonesBeingUsed` */
 export const lmsutilsblocksClonesBeingUsed = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_clonesBeingUsed',
     {},
   )
 }
-/** [lmsutilsblocks] isClone */
+/** `lmsutilsblocks_isClone` */
 export const lmsutilsblocksIsClone = () => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_isClone', {})
 }
-/** [lmsutilsblocks] spriteClicked */
+/** `lmsutilsblocks_spriteClicked` */
 export const lmsutilsblocksSpriteClicked = () => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_spriteClicked', {})
 }
-/** [lmsutilsblocks] lettersToOf */
+/** `lmsutilsblocks_lettersToOf` */
 export const lmsutilsblocksLettersToOf = (
   inputa: Num,
   inputb: Num,
@@ -7509,7 +7511,7 @@ export const lmsutilsblocksLettersToOf = (
     },
   )
 }
-/** [lmsutilsblocks] replaceWords */
+/** `lmsutilsblocks_replaceWords` */
 export const lmsutilsblocksReplaceWords = (
   inputa: Str,
   inputb: Str,
@@ -7526,7 +7528,7 @@ export const lmsutilsblocksReplaceWords = (
     },
   )
 }
-/** [lmsutilsblocks] findIndexOfString */
+/** `lmsutilsblocks_findIndexOfString` */
 export const lmsutilsblocksFindIndexOfString = (inputa: Str, inputb: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_findIndexOfString',
@@ -7538,7 +7540,7 @@ export const lmsutilsblocksFindIndexOfString = (inputa: Str, inputb: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] itemOfFromString */
+/** `lmsutilsblocks_itemOfFromString` */
 export const lmsutilsblocksItemOfFromString = (
   inputa: Num,
   inputb: Str,
@@ -7555,28 +7557,28 @@ export const lmsutilsblocksItemOfFromString = (
     },
   )
 }
-/** [lmsutilsblocks] stringToUpperCase */
+/** `lmsutilsblocks_stringToUpperCase` */
 export const lmsutilsblocksStringToUpperCase = (string: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_stringToUpperCase',
     { inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') } },
   )
 }
-/** [lmsutilsblocks] stringToLowerCase */
+/** `lmsutilsblocks_stringToLowerCase` */
 export const lmsutilsblocksStringToLowerCase = (string: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_stringToLowerCase',
     { inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') } },
   )
 }
-/** [lmsutilsblocks] reverseString */
+/** `lmsutilsblocks_reverseString` */
 export const lmsutilsblocksReverseString = (string: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_reverseString',
     { inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') } },
   )
 }
-/** [lmsutilsblocks] norBoolean */
+/** `lmsutilsblocks_norBoolean` */
 export const lmsutilsblocksNorBoolean = (inputa: Bool, inputb: Bool) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_norBoolean', {
     inputs: {
@@ -7585,7 +7587,7 @@ export const lmsutilsblocksNorBoolean = (inputa: Bool, inputb: Bool) => {
     },
   })
 }
-/** [lmsutilsblocks] xorBoolean */
+/** `lmsutilsblocks_xorBoolean` */
 export const lmsutilsblocksXorBoolean = (inputa: Bool, inputb: Bool) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_xorBoolean', {
     inputs: {
@@ -7594,7 +7596,7 @@ export const lmsutilsblocksXorBoolean = (inputa: Bool, inputb: Bool) => {
     },
   })
 }
-/** [lmsutilsblocks] xnorBoolean */
+/** `lmsutilsblocks_xnorBoolean` */
 export const lmsutilsblocksXnorBoolean = (inputa: Bool, inputb: Bool) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_xnorBoolean', {
     inputs: {
@@ -7603,7 +7605,7 @@ export const lmsutilsblocksXnorBoolean = (inputa: Bool, inputb: Bool) => {
     },
   })
 }
-/** [lmsutilsblocks] nandBoolean */
+/** `lmsutilsblocks_nandBoolean` */
 export const lmsutilsblocksNandBoolean = (inputa: Bool, inputb: Bool) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_nandBoolean', {
     inputs: {
@@ -7612,48 +7614,48 @@ export const lmsutilsblocksNandBoolean = (inputa: Bool, inputb: Bool) => {
     },
   })
 }
-/** [lmsutilsblocks] stringReporter */
+/** `lmsutilsblocks_stringReporter` */
 export const lmsutilsblocksStringReporter = (string: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_stringReporter',
     { inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') } },
   )
 }
-/** [lmsutilsblocks] colourHex */
+/** `lmsutilsblocks_colourHex` */
 export const lmsutilsblocksColourHex = (colour: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('lmsutilsblocks_colourHex', {
     inputs: { COLOUR: fromPrimitiveSource(InputType.String, colour, '') },
   })
 }
-/** [lmsutilsblocks] angleReporter */
+/** `lmsutilsblocks_angleReporter` */
 export const lmsutilsblocksAngleReporter = (angle: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_angleReporter',
     { inputs: { ANGLE: fromPrimitiveSource(InputType.Number, angle, 0) } },
   )
 }
-/** [lmsutilsblocks] matrixReporter */
+/** `lmsutilsblocks_matrixReporter` */
 export const lmsutilsblocksMatrixReporter = (matrix: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_matrixReporter',
     { inputs: { MATRIX: fromPrimitiveSource(InputType.String, matrix, '') } },
   )
 }
-/** [lmsutilsblocks] noteReporter */
+/** `lmsutilsblocks_noteReporter` */
 export const lmsutilsblocksNoteReporter = (note: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_noteReporter',
     { inputs: { NOTE: fromPrimitiveSource(InputType.Number, note, 0) } },
   )
 }
-/** [lmsutilsblocks] newlineCharacter */
+/** `lmsutilsblocks_newlineCharacter` */
 export const lmsutilsblocksNewlineCharacter = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_newlineCharacter',
     {},
   )
 }
-/** [lmsutilsblocks] equalsExactly */
+/** `lmsutilsblocks_equalsExactly` */
 export const lmsutilsblocksEqualsExactly = (one: Str, two: Str) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_equalsExactly', {
     inputs: {
@@ -7662,7 +7664,7 @@ export const lmsutilsblocksEqualsExactly = (one: Str, two: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] notEqualTo */
+/** `lmsutilsblocks_notEqualTo` */
 export const lmsutilsblocksNotEqualTo = (inputa: Str, inputb: Str) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_notEqualTo', {
     inputs: {
@@ -7671,7 +7673,7 @@ export const lmsutilsblocksNotEqualTo = (inputa: Str, inputb: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] moreThanEqual */
+/** `lmsutilsblocks_moreThanEqual` */
 export const lmsutilsblocksMoreThanEqual = (inputa: Num, inputb: Num) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_moreThanEqual', {
     inputs: {
@@ -7680,7 +7682,7 @@ export const lmsutilsblocksMoreThanEqual = (inputa: Num, inputb: Num) => {
     },
   })
 }
-/** [lmsutilsblocks] lessThanEqual */
+/** `lmsutilsblocks_lessThanEqual` */
 export const lmsutilsblocksLessThanEqual = (inputa: Num, inputb: Num) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_lessThanEqual', {
     inputs: {
@@ -7689,7 +7691,7 @@ export const lmsutilsblocksLessThanEqual = (inputa: Num, inputb: Num) => {
     },
   })
 }
-/** [lmsutilsblocks] stringCheckBoolean — menu values (DROPDOWN: "text", "number", "uppercase", "lowercase") */
+/** `lmsutilsblocks_stringCheckBoolean` — menu values (DROPDOWN: "text", "number", "uppercase", "lowercase") */
 export const lmsutilsblocksStringCheckBoolean = (input: Str, dropdown: Str) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_stringCheckBoolean', {
     inputs: {
@@ -7705,7 +7707,7 @@ export const lmsutilsblocksStringCheckBoolean = (input: Str, dropdown: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] encodeToBlock — menu values (DROPDOWN: "base64", "binary") */
+/** `lmsutilsblocks_encodeToBlock` — menu values (DROPDOWN: "base64", "binary") */
 export const lmsutilsblocksEncodeToBlock = (string: Str, dropdown: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_encodeToBlock',
@@ -7724,7 +7726,7 @@ export const lmsutilsblocksEncodeToBlock = (string: Str, dropdown: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] decodeFromBlock — menu values (DROPDOWN: "base64", "binary") */
+/** `lmsutilsblocks_decodeFromBlock` — menu values (DROPDOWN: "base64", "binary") */
 export const lmsutilsblocksDecodeFromBlock = (string: Str, dropdown: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_decodeFromBlock',
@@ -7743,14 +7745,14 @@ export const lmsutilsblocksDecodeFromBlock = (string: Str, dropdown: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] negativeReporter */
+/** `lmsutilsblocks_negativeReporter` */
 export const lmsutilsblocksNegativeReporter = (input: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_negativeReporter',
     { inputs: { INPUT: fromPrimitiveSource(InputType.Number, input, 0) } },
   )
 }
-/** [lmsutilsblocks] exponentBlock */
+/** `lmsutilsblocks_exponentBlock` */
 export const lmsutilsblocksExponentBlock = (inputa: Num, inputb: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_exponentBlock',
@@ -7762,7 +7764,7 @@ export const lmsutilsblocksExponentBlock = (inputa: Num, inputb: Num) => {
     },
   )
 }
-/** [lmsutilsblocks] rootBlock */
+/** `lmsutilsblocks_rootBlock` */
 export const lmsutilsblocksRootBlock = (inputa: Num, inputb: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>('lmsutilsblocks_rootBlock', {
     inputs: {
@@ -7771,14 +7773,14 @@ export const lmsutilsblocksRootBlock = (inputa: Num, inputb: Num) => {
     },
   })
 }
-/** [lmsutilsblocks] normaliseValue */
+/** `lmsutilsblocks_normaliseValue` */
 export const lmsutilsblocksNormaliseValue = (input: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_normaliseValue',
     { inputs: { INPUT: fromPrimitiveSource(InputType.Number, input, 0) } },
   )
 }
-/** [lmsutilsblocks] clampNumber */
+/** `lmsutilsblocks_clampNumber` */
 export const lmsutilsblocksClampNumber = (
   inputa: Num,
   inputb: Num,
@@ -7795,7 +7797,7 @@ export const lmsutilsblocksClampNumber = (
     },
   )
 }
-/** [lmsutilsblocks] setVariableTo */
+/** `lmsutilsblocks_setVariableTo` */
 export const lmsutilsblocksSetVariableTo = (inputa: Str, inputb: Str) => {
   return block('lmsutilsblocks_setVariableTo', {
     inputs: {
@@ -7804,7 +7806,7 @@ export const lmsutilsblocksSetVariableTo = (inputa: Str, inputb: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] changeVariableBy */
+/** `lmsutilsblocks_changeVariableBy` */
 export const lmsutilsblocksChangeVariableBy = (inputa: Str, inputb: Str) => {
   return block('lmsutilsblocks_changeVariableBy', {
     inputs: {
@@ -7813,41 +7815,41 @@ export const lmsutilsblocksChangeVariableBy = (inputa: Str, inputb: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] getVariable */
+/** `lmsutilsblocks_getVariable` */
 export const lmsutilsblocksGetVariable = (input: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_getVariable',
     { inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') } },
   )
 }
-/** [lmsutilsblocks] deleteVariable */
+/** `lmsutilsblocks_deleteVariable` */
 export const lmsutilsblocksDeleteVariable = (input: Str) => {
   return block('lmsutilsblocks_deleteVariable', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [lmsutilsblocks] deleteAllVariables */
+/** `lmsutilsblocks_deleteAllVariables` */
 export const lmsutilsblocksDeleteAllVariables = () => {
   return block('lmsutilsblocks_deleteAllVariables', {})
 }
-/** [lmsutilsblocks] listVariables */
+/** `lmsutilsblocks_listVariables` */
 export const lmsutilsblocksListVariables = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_listVariables',
     {},
   )
 }
-/** [lmsutilsblocks] greenFlag */
+/** `lmsutilsblocks_greenFlag` */
 export const lmsutilsblocksGreenFlag = () => {
   return block('lmsutilsblocks_greenFlag', {})
 }
-/** [lmsutilsblocks] setUsername */
+/** `lmsutilsblocks_setUsername` */
 export const lmsutilsblocksSetUsername = (input: Str) => {
   return block('lmsutilsblocks_setUsername', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [lmsutilsblocks] setSpriteSVG */
+/** `lmsutilsblocks_setSpriteSVG` */
 export const lmsutilsblocksSetSpriteSVG = (inputa: Num, inputb: Str) => {
   return block('lmsutilsblocks_setSpriteSVG', {
     inputs: {
@@ -7856,55 +7858,55 @@ export const lmsutilsblocksSetSpriteSVG = (inputa: Num, inputb: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] alertBlock */
+/** `lmsutilsblocks_alertBlock` */
 export const lmsutilsblocksAlertBlock = (string: Str) => {
   return block('lmsutilsblocks_alertBlock', {
     inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') },
   })
 }
-/** [lmsutilsblocks] inputPromptBlock */
+/** `lmsutilsblocks_inputPromptBlock` */
 export const lmsutilsblocksInputPromptBlock = (string: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_inputPromptBlock',
     { inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') } },
   )
 }
-/** [lmsutilsblocks] confirmationBlock */
+/** `lmsutilsblocks_confirmationBlock` */
 export const lmsutilsblocksConfirmationBlock = (string: Str) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_confirmationBlock', {
     inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') },
   })
 }
-/** [lmsutilsblocks] goToLink */
+/** `lmsutilsblocks_goToLink` */
 export const lmsutilsblocksGoToLink = (input: Str) => {
   return block('lmsutilsblocks_goToLink', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [lmsutilsblocks] redirectToLink */
+/** `lmsutilsblocks_redirectToLink` */
 export const lmsutilsblocksRedirectToLink = (input: Str) => {
   return block('lmsutilsblocks_redirectToLink', {
     inputs: { INPUT: fromPrimitiveSource(InputType.String, input, '') },
   })
 }
-/** [lmsutilsblocks] setClipboard */
+/** `lmsutilsblocks_setClipboard` */
 export const lmsutilsblocksSetClipboard = (string: Str) => {
   return block('lmsutilsblocks_setClipboard', {
     inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') },
   })
 }
-/** [lmsutilsblocks] readClipboard */
+/** `lmsutilsblocks_readClipboard` */
 export const lmsutilsblocksReadClipboard = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_readClipboard',
     {},
   )
 }
-/** [lmsutilsblocks] isUserMobile */
+/** `lmsutilsblocks_isUserMobile` */
 export const lmsutilsblocksIsUserMobile = () => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_isUserMobile', {})
 }
-/** [lmsutilsblocks] screenReporter — menu values (DROPDOWN: "width", "height") */
+/** `lmsutilsblocks_screenReporter` — menu values (DROPDOWN: "width", "height") */
 export const lmsutilsblocksScreenReporter = (dropdown: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_screenReporter',
@@ -7922,7 +7924,7 @@ export const lmsutilsblocksScreenReporter = (dropdown: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] windowReporter — menu values (DROPDOWN: "width", "height") */
+/** `lmsutilsblocks_windowReporter` — menu values (DROPDOWN: "width", "height") */
 export const lmsutilsblocksWindowReporter = (dropdown: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_windowReporter',
@@ -7940,7 +7942,7 @@ export const lmsutilsblocksWindowReporter = (dropdown: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] osBrowserDetails — menu values (DROPDOWN: "operating system", "browser") */
+/** `lmsutilsblocks_osBrowserDetails` — menu values (DROPDOWN: "operating system", "browser") */
 export const lmsutilsblocksOsBrowserDetails = (dropdown: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_osBrowserDetails',
@@ -7958,14 +7960,14 @@ export const lmsutilsblocksOsBrowserDetails = (dropdown: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] projectURL */
+/** `lmsutilsblocks_projectURL` */
 export const lmsutilsblocksProjectURL = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_projectURL',
     {},
   )
 }
-/** [lmsutilsblocks] consoleLog — menu values (DROPDOWN: "log", "error", "warn") */
+/** `lmsutilsblocks_consoleLog` — menu values (DROPDOWN: "log", "error", "warn") */
 export const lmsutilsblocksConsoleLog = (dropdown: Str, input: Str) => {
   return block('lmsutilsblocks_consoleLog', {
     inputs: {
@@ -7981,11 +7983,11 @@ export const lmsutilsblocksConsoleLog = (dropdown: Str, input: Str) => {
     },
   })
 }
-/** [lmsutilsblocks] clearConsole */
+/** `lmsutilsblocks_clearConsole` */
 export const lmsutilsblocksClearConsole = () => {
   return block('lmsutilsblocks_clearConsole', {})
 }
-/** [lmsutilsblocks] commentHat */
+/** `lmsutilsblocks_commentHat` */
 export const lmsutilsblocksCommentHat = (string: Str, stack?: () => void) => {
   const res = block('lmsutilsblocks_commentHat', {
     inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') },
@@ -7994,13 +7996,13 @@ export const lmsutilsblocksCommentHat = (string: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [lmsutilsblocks] commentCommand */
+/** `lmsutilsblocks_commentCommand` */
 export const lmsutilsblocksCommentCommand = (string: Str) => {
   return block('lmsutilsblocks_commentCommand', {
     inputs: { STRING: fromPrimitiveSource(InputType.String, string, '') },
   })
 }
-/** [lmsutilsblocks] commentString */
+/** `lmsutilsblocks_commentString` */
 export const lmsutilsblocksCommentString = (inputa: Str, inputb: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'lmsutilsblocks_commentString',
@@ -8012,7 +8014,7 @@ export const lmsutilsblocksCommentString = (inputa: Str, inputb: Str) => {
     },
   )
 }
-/** [lmsutilsblocks] commentBool */
+/** `lmsutilsblocks_commentBool` */
 export const lmsutilsblocksCommentBool = (inputa: Str, inputb: Bool) => {
   return valueBlock<HikkakuBool>('lmsutilsblocks_commentBool', {
     inputs: {
@@ -8023,7 +8025,7 @@ export const lmsutilsblocksCommentBool = (inputa: Str, inputb: Bool) => {
 }
 
 // ---- Extension: makeymakey (scratch3_makeymakey/index.js) ----
-/** [makeymakey] whenMakeyKeyPressed — menu values (KEY: "w", "a", "s", "d", "f", "g") */
+/** `makeymakey_whenMakeyKeyPressed` — menu values (KEY: "w", "a", "s", "d", "f", "g") */
 export const makeymakeyWhenMakeyKeyPressed = (key: Str, stack?: () => void) => {
   const res = block('makeymakey_whenMakeyKeyPressed', {
     inputs: {
@@ -8036,7 +8038,7 @@ export const makeymakeyWhenMakeyKeyPressed = (key: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [makeymakey] whenCodePressed */
+/** `makeymakey_whenCodePressed` */
 export const makeymakeyWhenCodePressed = (
   sequence: Str,
   stack?: () => void,
@@ -8052,7 +8054,7 @@ export const makeymakeyWhenCodePressed = (
   attachStack(res.id, stack)
   return res
 }
-/** [makeymakey] isMakeyKeyPressed — menu values (KEY: "w", "a", "s", "d", "f", "g") */
+/** `makeymakey_isMakeyKeyPressed` — menu values (KEY: "w", "a", "s", "d", "f", "g") */
 export const makeymakeyIsMakeyKeyPressed = (key: Str) => {
   return valueBlock<HikkakuBool>('makeymakey_isMakeyKeyPressed', {
     inputs: {
@@ -8066,11 +8068,11 @@ export const makeymakeyIsMakeyKeyPressed = (key: Str) => {
 // ---- Extension: music (scratch3_music/index.js) ----
 
 // ---- Extension: newCanvas (gsa_canvas/index.js) ----
-/** [newCanvas] createNewCanvas */
+/** `newCanvas_createNewCanvas` */
 export const newCanvasCreateNewCanvas = () => {
   return block('newCanvas_createNewCanvas', {})
 }
-/** [newCanvas] canvasGetter */
+/** `newCanvas_canvasGetter` */
 export const newCanvasCanvasGetter = (canvas: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('newCanvas_canvasGetter', {
     inputs: {
@@ -8080,11 +8082,11 @@ export const newCanvasCanvasGetter = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] putOffSprite */
+/** `newCanvas_putOffSprite` */
 export const newCanvasPutOffSprite = () => {
   return block('newCanvas_putOffSprite', {})
 }
-/** [newCanvas] putOntoSprite */
+/** `newCanvas_putOntoSprite` */
 export const newCanvasPutOntoSprite = (canvas: Str) => {
   return block('newCanvas_putOntoSprite', {
     inputs: {
@@ -8094,7 +8096,7 @@ export const newCanvasPutOntoSprite = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] getDataURI */
+/** `newCanvas_getDataURI` */
 export const newCanvasGetDataURI = (canvas: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('newCanvas_getDataURI', {
     inputs: {
@@ -8104,7 +8106,7 @@ export const newCanvasGetDataURI = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] getWidthOfCanvas */
+/** `newCanvas_getWidthOfCanvas` */
 export const newCanvasGetWidthOfCanvas = (canvas: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'newCanvas_getWidthOfCanvas',
@@ -8117,7 +8119,7 @@ export const newCanvasGetWidthOfCanvas = (canvas: Str) => {
     },
   )
 }
-/** [newCanvas] getHeightOfCanvas */
+/** `newCanvas_getHeightOfCanvas` */
 export const newCanvasGetHeightOfCanvas = (canvas: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'newCanvas_getHeightOfCanvas',
@@ -8130,7 +8132,7 @@ export const newCanvasGetHeightOfCanvas = (canvas: Str) => {
     },
   )
 }
-/** [newCanvas] setSize */
+/** `newCanvas_setSize` */
 export const newCanvasSetSize = (canvas: Str, width: Num, height: Num) => {
   return block('newCanvas_setSize', {
     inputs: {
@@ -8142,7 +8144,7 @@ export const newCanvasSetSize = (canvas: Str, width: Num, height: Num) => {
     },
   })
 }
-/** [newCanvas] setProperty */
+/** `newCanvas_setProperty` */
 export const newCanvasSetProperty = (canvas: Str, prop: Str) => {
   return block('newCanvas_setProperty', {
     inputs: {
@@ -8155,7 +8157,7 @@ export const newCanvasSetProperty = (canvas: Str, prop: Str) => {
     },
   })
 }
-/** [newCanvas] getProperty */
+/** `newCanvas_getProperty` */
 export const newCanvasGetProperty = (canvas: Str, prop: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('newCanvas_getProperty', {
     inputs: {
@@ -8168,7 +8170,7 @@ export const newCanvasGetProperty = (canvas: Str, prop: Str) => {
     },
   })
 }
-/** [newCanvas] dash */
+/** `newCanvas_dash` */
 export const newCanvasDash = (dashing: Str, canvas: Str) => {
   return block('newCanvas_dash', {
     inputs: {
@@ -8181,7 +8183,7 @@ export const newCanvasDash = (dashing: Str, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] clearCanvas */
+/** `newCanvas_clearCanvas` */
 export const newCanvasClearCanvas = (canvas: Str) => {
   return block('newCanvas_clearCanvas', {
     inputs: {
@@ -8191,7 +8193,7 @@ export const newCanvasClearCanvas = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] clearAria */
+/** `newCanvas_clearAria` */
 export const newCanvasClearAria = (
   canvas: Str,
   x: Num,
@@ -8211,7 +8213,7 @@ export const newCanvasClearAria = (
     },
   })
 }
-/** [newCanvas] drawRect */
+/** `newCanvas_drawRect` */
 export const newCanvasDrawRect = (
   canvas: Str,
   x: Num,
@@ -8231,7 +8233,7 @@ export const newCanvasDrawRect = (
     },
   })
 }
-/** [newCanvas] outlineRect */
+/** `newCanvas_outlineRect` */
 export const newCanvasOutlineRect = (
   canvas: Str,
   x: Num,
@@ -8251,7 +8253,7 @@ export const newCanvasOutlineRect = (
     },
   })
 }
-/** [newCanvas] drawText */
+/** `newCanvas_drawText` */
 export const newCanvasDrawText = (canvas: Str, text: Str, x: Num, y: Num) => {
   return block('newCanvas_drawText', {
     inputs: {
@@ -8264,7 +8266,7 @@ export const newCanvasDrawText = (canvas: Str, text: Str, x: Num, y: Num) => {
     },
   })
 }
-/** [newCanvas] drawTextWithCap */
+/** `newCanvas_drawTextWithCap` */
 export const newCanvasDrawTextWithCap = (
   canvas: Str,
   text: Str,
@@ -8284,7 +8286,7 @@ export const newCanvasDrawTextWithCap = (
     },
   })
 }
-/** [newCanvas] outlineText */
+/** `newCanvas_outlineText` */
 export const newCanvasOutlineText = (
   canvas: Str,
   text: Str,
@@ -8302,7 +8304,7 @@ export const newCanvasOutlineText = (
     },
   })
 }
-/** [newCanvas] outlineTextWithCap */
+/** `newCanvas_outlineTextWithCap` */
 export const newCanvasOutlineTextWithCap = (
   canvas: Str,
   text: Str,
@@ -8322,7 +8324,7 @@ export const newCanvasOutlineTextWithCap = (
     },
   })
 }
-/** [newCanvas] getDrawnWidthOfText — menu values (dimension: "width", "height", "bounding box left", "actualBoundingBoxLeft", "bounding box right", "actualBoundingBoxRight", "bounding box ascent", "actualBoundingBoxAscent", "bounding box descent", "actualBoundingBoxDescent", "font bounding box ascent", "fontBoundingBoxAscent", "font bounding box descent", "fontBoundingBoxDescent") */
+/** `newCanvas_getDrawnWidthOfText` — menu values (dimension: "width", "height", "bounding box left", "actualBoundingBoxLeft", "bounding box right", "actualBoundingBoxRight", "bounding box ascent", "actualBoundingBoxAscent", "bounding box descent", "actualBoundingBoxDescent", "font bounding box ascent", "fontBoundingBoxAscent", "font bounding box descent", "fontBoundingBoxDescent") */
 export const newCanvasGetDrawnWidthOfText = (
   dimension: Str,
   text: Str,
@@ -8350,7 +8352,7 @@ export const newCanvasGetDrawnWidthOfText = (
     },
   )
 }
-/** [newCanvas] preloadUriImage */
+/** `newCanvas_preloadUriImage` */
 export const newCanvasPreloadUriImage = (uri: Str, nameBlock: Str) => {
   return block('newCanvas_preloadUriImage', {
     inputs: {
@@ -8359,27 +8361,27 @@ export const newCanvasPreloadUriImage = (uri: Str, nameBlock: Str) => {
     },
   })
 }
-/** [newCanvas] unloadUriImage */
+/** `newCanvas_unloadUriImage` */
 export const newCanvasUnloadUriImage = (nameBlock: Str) => {
   return block('newCanvas_unloadUriImage', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [newCanvas] getWidthOfPreloaded */
+/** `newCanvas_getWidthOfPreloaded` */
 export const newCanvasGetWidthOfPreloaded = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'newCanvas_getWidthOfPreloaded',
     { inputs: { name: fromPrimitiveSource(InputType.String, nameBlock, '') } },
   )
 }
-/** [newCanvas] getHeightOfPreloaded */
+/** `newCanvas_getHeightOfPreloaded` */
 export const newCanvasGetHeightOfPreloaded = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'newCanvas_getHeightOfPreloaded',
     { inputs: { name: fromPrimitiveSource(InputType.String, nameBlock, '') } },
   )
 }
-/** [newCanvas] drawUriImage */
+/** `newCanvas_drawUriImage` */
 export const newCanvasDrawUriImage = (
   canvas: Str,
   uri: Str,
@@ -8397,7 +8399,7 @@ export const newCanvasDrawUriImage = (
     },
   })
 }
-/** [newCanvas] drawUriImageWHR */
+/** `newCanvas_drawUriImageWHR` */
 export const newCanvasDrawUriImageWHR = (
   canvas: Str,
   uri: Str,
@@ -8421,7 +8423,7 @@ export const newCanvasDrawUriImageWHR = (
     },
   })
 }
-/** [newCanvas] drawUriImageWHCX1Y1X2Y2R */
+/** `newCanvas_drawUriImageWHCX1Y1X2Y2R` */
 export const newCanvasDrawUriImageWHCX1Y1X2Y2R = (
   canvas: Str,
   uri: Str,
@@ -8453,7 +8455,7 @@ export const newCanvasDrawUriImageWHCX1Y1X2Y2R = (
     },
   })
 }
-/** [newCanvas] beginPath */
+/** `newCanvas_beginPath` */
 export const newCanvasBeginPath = (canvas: Str) => {
   return block('newCanvas_beginPath', {
     inputs: {
@@ -8463,7 +8465,7 @@ export const newCanvasBeginPath = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] moveTo */
+/** `newCanvas_moveTo` */
 export const newCanvasMoveTo = (x: Num, y: Num, canvas: Str) => {
   return block('newCanvas_moveTo', {
     inputs: {
@@ -8477,7 +8479,7 @@ export const newCanvasMoveTo = (x: Num, y: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] lineTo */
+/** `newCanvas_lineTo` */
 export const newCanvasLineTo = (x: Num, y: Num, canvas: Str) => {
   return block('newCanvas_lineTo', {
     inputs: {
@@ -8491,7 +8493,7 @@ export const newCanvasLineTo = (x: Num, y: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] arcTo */
+/** `newCanvas_arcTo` */
 export const newCanvasArcTo = (
   x: Num,
   y: Num,
@@ -8513,7 +8515,7 @@ export const newCanvasArcTo = (
     },
   })
 }
-/** [newCanvas] addRect */
+/** `newCanvas_addRect` */
 export const newCanvasAddRect = (
   x: Num,
   y: Num,
@@ -8535,7 +8537,7 @@ export const newCanvasAddRect = (
     },
   })
 }
-/** [newCanvas] addEllipse */
+/** `newCanvas_addEllipse` */
 export const newCanvasAddEllipse = (
   x: Num,
   y: Num,
@@ -8559,7 +8561,7 @@ export const newCanvasAddEllipse = (
     },
   })
 }
-/** [newCanvas] addEllipseStartStop */
+/** `newCanvas_addEllipseStartStop` */
 export const newCanvasAddEllipseStartStop = (
   x: Num,
   y: Num,
@@ -8587,7 +8589,7 @@ export const newCanvasAddEllipseStartStop = (
     },
   })
 }
-/** [newCanvas] closePath */
+/** `newCanvas_closePath` */
 export const newCanvasClosePath = (canvas: Str) => {
   return block('newCanvas_closePath', {
     inputs: {
@@ -8597,7 +8599,7 @@ export const newCanvasClosePath = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] stroke */
+/** `newCanvas_stroke` */
 export const newCanvasStroke = (canvas: Str) => {
   return block('newCanvas_stroke', {
     inputs: {
@@ -8607,7 +8609,7 @@ export const newCanvasStroke = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] fill */
+/** `newCanvas_fill` */
 export const newCanvasFill = (canvas: Str) => {
   return block('newCanvas_fill', {
     inputs: {
@@ -8617,7 +8619,7 @@ export const newCanvasFill = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] resetTransform */
+/** `newCanvas_resetTransform` */
 export const newCanvasResetTransform = (canvas: Str) => {
   return block('newCanvas_resetTransform', {
     inputs: {
@@ -8627,7 +8629,7 @@ export const newCanvasResetTransform = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] saveTransform */
+/** `newCanvas_saveTransform` */
 export const newCanvasSaveTransform = (canvas: Str) => {
   return block('newCanvas_saveTransform', {
     inputs: {
@@ -8637,7 +8639,7 @@ export const newCanvasSaveTransform = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] restoreTransform */
+/** `newCanvas_restoreTransform` */
 export const newCanvasRestoreTransform = (canvas: Str) => {
   return block('newCanvas_restoreTransform', {
     inputs: {
@@ -8647,7 +8649,7 @@ export const newCanvasRestoreTransform = (canvas: Str) => {
     },
   })
 }
-/** [newCanvas] turnRotationLeft */
+/** `newCanvas_turnRotationLeft` */
 export const newCanvasTurnRotationLeft = (degrees: Num, canvas: Str) => {
   return block('newCanvas_turnRotationLeft', {
     inputs: {
@@ -8660,7 +8662,7 @@ export const newCanvasTurnRotationLeft = (degrees: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] turnRotationRight */
+/** `newCanvas_turnRotationRight` */
 export const newCanvasTurnRotationRight = (degrees: Num, canvas: Str) => {
   return block('newCanvas_turnRotationRight', {
     inputs: {
@@ -8673,7 +8675,7 @@ export const newCanvasTurnRotationRight = (degrees: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] setRotation */
+/** `newCanvas_setRotation` */
 export const newCanvasSetRotation = (degrees: Num, canvas: Str) => {
   return block('newCanvas_setRotation', {
     inputs: {
@@ -8686,7 +8688,7 @@ export const newCanvasSetRotation = (degrees: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] setTranslateXY */
+/** `newCanvas_setTranslateXY` */
 export const newCanvasSetTranslateXY = (x: Num, y: Num, canvas: Str) => {
   return block('newCanvas_setTranslateXY', {
     inputs: {
@@ -8700,7 +8702,7 @@ export const newCanvasSetTranslateXY = (x: Num, y: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] changeTranslateXY */
+/** `newCanvas_changeTranslateXY` */
 export const newCanvasChangeTranslateXY = (x: Num, y: Num, canvas: Str) => {
   return block('newCanvas_changeTranslateXY', {
     inputs: {
@@ -8714,7 +8716,7 @@ export const newCanvasChangeTranslateXY = (x: Num, y: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] changeTranslateX */
+/** `newCanvas_changeTranslateX` */
 export const newCanvasChangeTranslateX = (amount: Num, canvas: Str) => {
   return block('newCanvas_changeTranslateX', {
     inputs: {
@@ -8727,7 +8729,7 @@ export const newCanvasChangeTranslateX = (amount: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] setTranslateX */
+/** `newCanvas_setTranslateX` */
 export const newCanvasSetTranslateX = (amount: Num, canvas: Str) => {
   return block('newCanvas_setTranslateX', {
     inputs: {
@@ -8740,7 +8742,7 @@ export const newCanvasSetTranslateX = (amount: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] changeTranslateY */
+/** `newCanvas_changeTranslateY` */
 export const newCanvasChangeTranslateY = (amount: Num, canvas: Str) => {
   return block('newCanvas_changeTranslateY', {
     inputs: {
@@ -8753,7 +8755,7 @@ export const newCanvasChangeTranslateY = (amount: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] setTranslateY */
+/** `newCanvas_setTranslateY` */
 export const newCanvasSetTranslateY = (amount: Num, canvas: Str) => {
   return block('newCanvas_setTranslateY', {
     inputs: {
@@ -8766,7 +8768,7 @@ export const newCanvasSetTranslateY = (amount: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] changeScaleXY */
+/** `newCanvas_changeScaleXY` */
 export const newCanvasChangeScaleXY = (percent: Num, canvas: Str) => {
   return block('newCanvas_changeScaleXY', {
     inputs: {
@@ -8779,7 +8781,7 @@ export const newCanvasChangeScaleXY = (percent: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] setScaleXY */
+/** `newCanvas_setScaleXY` */
 export const newCanvasSetScaleXY = (percent: Num, canvas: Str) => {
   return block('newCanvas_setScaleXY', {
     inputs: {
@@ -8792,7 +8794,7 @@ export const newCanvasSetScaleXY = (percent: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] changeScaleX */
+/** `newCanvas_changeScaleX` */
 export const newCanvasChangeScaleX = (percent: Num, canvas: Str) => {
   return block('newCanvas_changeScaleX', {
     inputs: {
@@ -8805,7 +8807,7 @@ export const newCanvasChangeScaleX = (percent: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] setScaleX */
+/** `newCanvas_setScaleX` */
 export const newCanvasSetScaleX = (percent: Num, canvas: Str) => {
   return block('newCanvas_setScaleX', {
     inputs: {
@@ -8818,7 +8820,7 @@ export const newCanvasSetScaleX = (percent: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] changeScaleY */
+/** `newCanvas_changeScaleY` */
 export const newCanvasChangeScaleY = (percent: Num, canvas: Str) => {
   return block('newCanvas_changeScaleY', {
     inputs: {
@@ -8831,7 +8833,7 @@ export const newCanvasChangeScaleY = (percent: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] setScaleY */
+/** `newCanvas_setScaleY` */
 export const newCanvasSetScaleY = (percent: Num, canvas: Str) => {
   return block('newCanvas_setScaleY', {
     inputs: {
@@ -8844,7 +8846,7 @@ export const newCanvasSetScaleY = (percent: Num, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] loadTransform */
+/** `newCanvas_loadTransform` */
 export const newCanvasLoadTransform = (transform: Str, canvas: Str) => {
   return block('newCanvas_loadTransform', {
     inputs: {
@@ -8857,7 +8859,7 @@ export const newCanvasLoadTransform = (transform: Str, canvas: Str) => {
     },
   })
 }
-/** [newCanvas] getTransform */
+/** `newCanvas_getTransform` */
 export const newCanvasGetTransform = (canvas: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('newCanvas_getTransform', {
     inputs: {
@@ -8869,7 +8871,7 @@ export const newCanvasGetTransform = (canvas: Str) => {
 }
 
 // ---- Extension: oddMessage (silvxrcat_oddmessages/index.js) ----
-/** [oddMessage] emit */
+/** `oddMessage_emit` */
 export const oddMessageEmit = (a: Str, b: Str) => {
   return block('oddMessage_emit', {
     inputs: {
@@ -8878,7 +8880,7 @@ export const oddMessageEmit = (a: Str, b: Str) => {
     },
   })
 }
-/** [oddMessage] on */
+/** `oddMessage_on` */
 export const oddMessageOn = (a: Str, b: Str, stack?: () => void) => {
   const res = block('oddMessage_on', {
     inputs: {
@@ -8894,7 +8896,7 @@ export const oddMessageOn = (a: Str, b: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [oddMessage] whenVarChange */
+/** `oddMessage_whenVarChange` */
 export const oddMessageWhenVarChange = (a: Str, stack?: () => void) => {
   const res = block('oddMessage_whenVarChange', {
     inputs: {
@@ -8907,7 +8909,7 @@ export const oddMessageWhenVarChange = (a: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [oddMessage] recordVar */
+/** `oddMessage_recordVar` */
 export const oddMessageRecordVar = (a: Str, b: Str) => {
   return block('oddMessage_recordVar', {
     inputs: {
@@ -8920,7 +8922,7 @@ export const oddMessageRecordVar = (a: Str, b: Str) => {
     },
   })
 }
-/** [oddMessage] stopRecording */
+/** `oddMessage_stopRecording` */
 export const oddMessageStopRecording = (a: Str) => {
   return block('oddMessage_stopRecording', {
     inputs: {
@@ -8930,17 +8932,17 @@ export const oddMessageStopRecording = (a: Str) => {
     },
   })
 }
-/** [oddMessage] setRecordingDelay */
+/** `oddMessage_setRecordingDelay` */
 export const oddMessageSetRecordingDelay = (a: Str) => {
   return block('oddMessage_setRecordingDelay', {
     inputs: { a: fromPrimitiveSource(InputType.String, a, '') },
   })
 }
-/** [oddMessage] logToJSON */
+/** `oddMessage_logToJSON` */
 export const oddMessageLogToJSON = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('oddMessage_logToJSON', {})
 }
-/** [oddMessage] log */
+/** `oddMessage_log` */
 export const oddMessageLog = (a: Str, b: Str) => {
   return block('oddMessage_log', {
     inputs: {
@@ -8949,11 +8951,11 @@ export const oddMessageLog = (a: Str, b: Str) => {
     },
   })
 }
-/** [oddMessage] logClear */
+/** `oddMessage_logClear` */
 export const oddMessageLogClear = () => {
   return block('oddMessage_logClear', {})
 }
-/** [oddMessage] logToArray */
+/** `oddMessage_logToArray` */
 export const oddMessageLogToArray = (n: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('oddMessage_logToArray', {
     inputs: { n: fromPrimitiveSource(InputType.String, n, '') },
@@ -8961,7 +8963,7 @@ export const oddMessageLogToArray = (n: Str) => {
 }
 
 // ---- Extension: pen (scratch3_pen/index.js) ----
-/** [pen] drawRect */
+/** `pen_drawRect` */
 export const penDrawRect = (
   color: Str,
   x: Num,
@@ -8979,7 +8981,7 @@ export const penDrawRect = (
     },
   })
 }
-/** [pen] drawArrayComplexShape */
+/** `pen_drawArrayComplexShape` */
 export const penDrawArrayComplexShape = (shape: Str, color: Str) => {
   return block('pen_drawArrayComplexShape', {
     inputs: {
@@ -8988,7 +8990,7 @@ export const penDrawArrayComplexShape = (shape: Str, color: Str) => {
     },
   })
 }
-/** [pen] preloadUriImage */
+/** `pen_preloadUriImage` */
 export const penPreloadUriImage = (uri: Str, nameBlock: Str) => {
   return block('pen_preloadUriImage', {
     inputs: {
@@ -8997,13 +8999,13 @@ export const penPreloadUriImage = (uri: Str, nameBlock: Str) => {
     },
   })
 }
-/** [pen] unloadUriImage */
+/** `pen_unloadUriImage` */
 export const penUnloadUriImage = (nameBlock: Str) => {
   return block('pen_unloadUriImage', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [pen] drawUriImage */
+/** `pen_drawUriImage` */
 export const penDrawUriImage = (uri: Str, x: Num, y: Num) => {
   return block('pen_drawUriImage', {
     inputs: {
@@ -9013,7 +9015,7 @@ export const penDrawUriImage = (uri: Str, x: Num, y: Num) => {
     },
   })
 }
-/** [pen] drawUriImageWHR */
+/** `pen_drawUriImageWHR` */
 export const penDrawUriImageWHR = (
   uri: Str,
   x: Num,
@@ -9033,7 +9035,7 @@ export const penDrawUriImageWHR = (
     },
   })
 }
-/** [pen] drawUriImageWHCX1Y1X2Y2R */
+/** `pen_drawUriImageWHCX1Y1X2Y2R` */
 export const penDrawUriImageWHCX1Y1X2Y2R = (
   uri: Str,
   x: Num,
@@ -9061,7 +9063,7 @@ export const penDrawUriImageWHCX1Y1X2Y2R = (
     },
   })
 }
-/** [pen] printText */
+/** `pen_printText` */
 export const penPrintText = (text: Str, x: Num, y: Num) => {
   return block('pen_printText', {
     inputs: {
@@ -9071,7 +9073,7 @@ export const penPrintText = (text: Str, x: Num, y: Num) => {
     },
   })
 }
-/** [pen] setPrintFont */
+/** `pen_setPrintFont` */
 export const penSetPrintFont = (font: Str) => {
   return block('pen_setPrintFont', {
     inputs: {
@@ -9081,37 +9083,37 @@ export const penSetPrintFont = (font: Str) => {
     },
   })
 }
-/** [pen] setPrintFontSize */
+/** `pen_setPrintFontSize` */
 export const penSetPrintFontSize = (size: Num) => {
   return block('pen_setPrintFontSize', {
     inputs: { SIZE: fromPrimitiveSource(InputType.Number, size, 0) },
   })
 }
-/** [pen] setPrintFontColor */
+/** `pen_setPrintFontColor` */
 export const penSetPrintFontColor = (color: Str) => {
   return block('pen_setPrintFontColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [pen] setPrintFontStrokeColor */
+/** `pen_setPrintFontStrokeColor` */
 export const penSetPrintFontStrokeColor = (color: Str) => {
   return block('pen_setPrintFontStrokeColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [pen] setPrintFontStrokeWidth */
+/** `pen_setPrintFontStrokeWidth` */
 export const penSetPrintFontStrokeWidth = (width: Num) => {
   return block('pen_setPrintFontStrokeWidth', {
     inputs: { WIDTH: fromPrimitiveSource(InputType.Number, width, 0) },
   })
 }
-/** [pen] setPrintFontWeight */
+/** `pen_setPrintFontWeight` */
 export const penSetPrintFontWeight = (weight: Num) => {
   return block('pen_setPrintFontWeight', {
     inputs: { WEIGHT: fromPrimitiveSource(InputType.Number, weight, 0) },
   })
 }
-/** [pen] setPrintFontItalics */
+/** `pen_setPrintFontItalics` */
 export const penSetPrintFontItalics = (option: Str) => {
   return block('pen_setPrintFontItalics', {
     inputs: {
@@ -9121,7 +9123,7 @@ export const penSetPrintFontItalics = (option: Str) => {
     },
   })
 }
-/** [pen] drawComplexShape */
+/** `pen_drawComplexShape` */
 export const penDrawComplexShape = (shape: Str, color: Str) => {
   return block('pen_drawComplexShape', {
     inputs: {
@@ -9130,7 +9132,7 @@ export const penDrawComplexShape = (shape: Str, color: Str) => {
     },
   })
 }
-/** [pen] draw4SidedComplexShape */
+/** `pen_draw4SidedComplexShape` */
 export const penDraw4SidedComplexShape = (shape: Str, color: Str) => {
   return block('pen_draw4SidedComplexShape', {
     inputs: {
@@ -9139,7 +9141,7 @@ export const penDraw4SidedComplexShape = (shape: Str, color: Str) => {
     },
   })
 }
-/** [pen] goPenLayer */
+/** `pen_goPenLayer` */
 export const penGoPenLayer = (option: Str) => {
   return block('pen_goPenLayer', {
     inputs: {
@@ -9151,13 +9153,13 @@ export const penGoPenLayer = (option: Str) => {
 }
 
 // ---- Extension: pmCamera (pm_camera/index.js) ----
-/** [pmCamera] moveSteps */
+/** `pmCamera_moveSteps` */
 export const pmCameraMoveSteps = (steps: Num) => {
   return block('pmCamera_moveSteps', {
     inputs: { STEPS: fromPrimitiveSource(InputType.Number, steps, 0) },
   })
 }
-/** [pmCamera] turnRight */
+/** `pmCamera_turnRight` */
 export const pmCameraTurnRight = (direction: Str, degrees: Num) => {
   return block('pmCamera_turnRight', {
     inputs: {
@@ -9166,7 +9168,7 @@ export const pmCameraTurnRight = (direction: Str, degrees: Num) => {
     },
   })
 }
-/** [pmCamera] turnLeft */
+/** `pmCamera_turnLeft` */
 export const pmCameraTurnLeft = (direction: Str, degrees: Num) => {
   return block('pmCamera_turnLeft', {
     inputs: {
@@ -9175,7 +9177,7 @@ export const pmCameraTurnLeft = (direction: Str, degrees: Num) => {
     },
   })
 }
-/** [pmCamera] bindTarget */
+/** `pmCamera_bindTarget` */
 export const pmCameraBindTarget = (target: Str, screen: Str) => {
   return block('pmCamera_bindTarget', {
     inputs: {
@@ -9186,7 +9188,7 @@ export const pmCameraBindTarget = (target: Str, screen: Str) => {
     },
   })
 }
-/** [pmCamera] unbindTarget */
+/** `pmCamera_unbindTarget` */
 export const pmCameraUnbindTarget = (target: Str) => {
   return block('pmCamera_unbindTarget', {
     inputs: {
@@ -9196,13 +9198,13 @@ export const pmCameraUnbindTarget = (target: Str) => {
     },
   })
 }
-/** [pmCamera] setCurrentCamera */
+/** `pmCamera_setCurrentCamera` */
 export const pmCameraSetCurrentCamera = (screen: Str) => {
   return block('pmCamera_setCurrentCamera', {
     inputs: { SCREEN: fromPrimitiveSource(InputType.String, screen, '') },
   })
 }
-/** [pmCamera] setRenderImediat — menu values (RENDER_MODE: "immediate", "manual") */
+/** `pmCamera_setRenderImediat` — menu values (RENDER_MODE: "immediate", "manual") */
 export const pmCameraSetRenderImediat = (renderMode: Str) => {
   return block('pmCamera_setRenderImediat', {
     inputs: {
@@ -9217,11 +9219,11 @@ export const pmCameraSetRenderImediat = (renderMode: Str) => {
     },
   })
 }
-/** [pmCamera] manualRender */
+/** `pmCamera_manualRender` */
 export const pmCameraManualRender = () => {
   return block('pmCamera_manualRender', {})
 }
-/** [pmCamera] gotoXY */
+/** `pmCamera_gotoXY` */
 export const pmCameraGotoXY = (x: Num, y: Num) => {
   return block('pmCamera_gotoXY', {
     inputs: {
@@ -9230,25 +9232,25 @@ export const pmCameraGotoXY = (x: Num, y: Num) => {
     },
   })
 }
-/** [pmCamera] setSize */
+/** `pmCamera_setSize` */
 export const pmCameraSetSize = (zoom: Num) => {
   return block('pmCamera_setSize', {
     inputs: { ZOOM: fromPrimitiveSource(InputType.Number, zoom, 0) },
   })
 }
-/** [pmCamera] changeSize */
+/** `pmCamera_changeSize` */
 export const pmCameraChangeSize = (zoom: Num) => {
   return block('pmCamera_changeSize', {
     inputs: { ZOOM: fromPrimitiveSource(InputType.Number, zoom, 0) },
   })
 }
-/** [pmCamera] pointTowards */
+/** `pmCamera_pointTowards` */
 export const pmCameraPointTowards = (direction: Num) => {
   return block('pmCamera_pointTowards', {
     inputs: { DIRECTION: fromPrimitiveSource(InputType.Number, direction, 0) },
   })
 }
-/** [pmCamera] pointTowardsPoint */
+/** `pmCamera_pointTowardsPoint` */
 export const pmCameraPointTowardsPoint = (x: Num, y: Num) => {
   return block('pmCamera_pointTowardsPoint', {
     inputs: {
@@ -9257,47 +9259,47 @@ export const pmCameraPointTowardsPoint = (x: Num, y: Num) => {
     },
   })
 }
-/** [pmCamera] changeXpos */
+/** `pmCamera_changeXpos` */
 export const pmCameraChangeXpos = (x: Num) => {
   return block('pmCamera_changeXpos', {
     inputs: { X: fromPrimitiveSource(InputType.Number, x, 0) },
   })
 }
-/** [pmCamera] setXpos */
+/** `pmCamera_setXpos` */
 export const pmCameraSetXpos = (x: Num) => {
   return block('pmCamera_setXpos', {
     inputs: { X: fromPrimitiveSource(InputType.Number, x, 0) },
   })
 }
-/** [pmCamera] changeYpos */
+/** `pmCamera_changeYpos` */
 export const pmCameraChangeYpos = (y: Num) => {
   return block('pmCamera_changeYpos', {
     inputs: { Y: fromPrimitiveSource(InputType.Number, y, 0) },
   })
 }
-/** [pmCamera] setYpos */
+/** `pmCamera_setYpos` */
 export const pmCameraSetYpos = (y: Num) => {
   return block('pmCamera_setYpos', {
     inputs: { Y: fromPrimitiveSource(InputType.Number, y, 0) },
   })
 }
-/** [pmCamera] xPosition */
+/** `pmCamera_xPosition` */
 export const pmCameraXPosition = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('pmCamera_xPosition', {})
 }
-/** [pmCamera] yPosition */
+/** `pmCamera_yPosition` */
 export const pmCameraYPosition = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('pmCamera_yPosition', {})
 }
-/** [pmCamera] direction */
+/** `pmCamera_direction` */
 export const pmCameraDirection = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('pmCamera_direction', {})
 }
-/** [pmCamera] getSize */
+/** `pmCamera_getSize` */
 export const pmCameraGetSize = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('pmCamera_getSize', {})
 }
-/** [pmCamera] getCurrentCamera */
+/** `pmCamera_getCurrentCamera` */
 export const pmCameraGetCurrentCamera = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmCamera_getCurrentCamera',
@@ -9306,7 +9308,7 @@ export const pmCameraGetCurrentCamera = () => {
 }
 
 // ---- Extension: pmControlsExpansion (pm_controlsExpansion/index.js) ----
-/** [pmControlsExpansion] ifElseIf */
+/** `pmControlsExpansion_ifElseIf` */
 export const pmControlsExpansionIfElseIf = (
   condition1: Bool,
   condition2: Bool,
@@ -9324,7 +9326,7 @@ export const pmControlsExpansionIfElseIf = (
     },
   })
 }
-/** [pmControlsExpansion] ifElseIfElse */
+/** `pmControlsExpansion_ifElseIfElse` */
 export const pmControlsExpansionIfElseIfElse = (
   condition1: Bool,
   condition2: Bool,
@@ -9345,7 +9347,7 @@ export const pmControlsExpansionIfElseIfElse = (
     },
   })
 }
-/** [pmControlsExpansion] asNewBroadcast */
+/** `pmControlsExpansion_asNewBroadcast` */
 export const pmControlsExpansionAsNewBroadcast = (
   icon: Str,
   handler: () => void,
@@ -9358,13 +9360,13 @@ export const pmControlsExpansionAsNewBroadcast = (
     },
   })
 }
-/** [pmControlsExpansion] restartFromTheTop */
+/** `pmControlsExpansion_restartFromTheTop` */
 export const pmControlsExpansionRestartFromTheTop = (icon: Str) => {
   return block('pmControlsExpansion_restartFromTheTop', {
     inputs: { ICON: fromPrimitiveSource(InputType.String, icon, '') },
   })
 }
-/** [pmControlsExpansion] asNewBroadcastArgs */
+/** `pmControlsExpansion_asNewBroadcastArgs` */
 export const pmControlsExpansionAsNewBroadcastArgs = (
   data: Str,
   icon: Str,
@@ -9379,7 +9381,7 @@ export const pmControlsExpansionAsNewBroadcastArgs = (
     },
   })
 }
-/** [pmControlsExpansion] asNewBroadcastArgBlock */
+/** `pmControlsExpansion_asNewBroadcastArgBlock` */
 export const pmControlsExpansionAsNewBroadcastArgBlock = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmControlsExpansion_asNewBroadcastArgBlock',
@@ -9388,19 +9390,19 @@ export const pmControlsExpansionAsNewBroadcastArgBlock = () => {
 }
 
 // ---- Extension: pmEventsExpansion (pm_eventsExpansion/index.js) ----
-/** [pmEventsExpansion] everyOtherFrame */
+/** `pmEventsExpansion_everyOtherFrame` */
 export const pmEventsExpansionEveryOtherFrame = (stack?: () => void) => {
   const res = block('pmEventsExpansion_everyOtherFrame', { topLevel: true })
   attachStack(res.id, stack)
   return res
 }
-/** [pmEventsExpansion] neverr */
+/** `pmEventsExpansion_neverr` */
 export const pmEventsExpansionNeverr = (stack?: () => void) => {
   const res = block('pmEventsExpansion_neverr', { topLevel: true })
   attachStack(res.id, stack)
   return res
 }
-/** [pmEventsExpansion] whenSpriteClicked */
+/** `pmEventsExpansion_whenSpriteClicked` */
 export const pmEventsExpansionWhenSpriteClicked = (
   sprite: Str,
   stack?: () => void,
@@ -9416,7 +9418,7 @@ export const pmEventsExpansionWhenSpriteClicked = (
   attachStack(res.id, stack)
   return res
 }
-/** [pmEventsExpansion] sendWithData */
+/** `pmEventsExpansion_sendWithData` */
 export const pmEventsExpansionSendWithData = (broadcast: Str, data: Str) => {
   return block('pmEventsExpansion_sendWithData', {
     inputs: {
@@ -9425,7 +9427,7 @@ export const pmEventsExpansionSendWithData = (broadcast: Str, data: Str) => {
     },
   })
 }
-/** [pmEventsExpansion] receivedData */
+/** `pmEventsExpansion_receivedData` */
 export const pmEventsExpansionReceivedData = (
   broadcast: Str,
   stack?: () => void,
@@ -9446,20 +9448,20 @@ export const pmEventsExpansionReceivedData = (
   attachStack(res.id, stack)
   return res
 }
-/** [pmEventsExpansion] isBroadcastReceived */
+/** `pmEventsExpansion_isBroadcastReceived` */
 export const pmEventsExpansionIsBroadcastReceived = (broadcast: Str) => {
   return valueBlock<HikkakuBool>('pmEventsExpansion_isBroadcastReceived', {
     inputs: { BROADCAST: fromPrimitiveSource(InputType.String, broadcast, '') },
   })
 }
-/** [pmEventsExpansion] recievedDataReporter */
+/** `pmEventsExpansion_recievedDataReporter` */
 export const pmEventsExpansionRecievedDataReporter = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmEventsExpansion_recievedDataReporter',
     {},
   )
 }
-/** [pmEventsExpansion] broadcastToSprite */
+/** `pmEventsExpansion_broadcastToSprite` */
 export const pmEventsExpansionBroadcastToSprite = (
   broadcast: Str,
   sprite: Str,
@@ -9473,7 +9475,7 @@ export const pmEventsExpansionBroadcastToSprite = (
     },
   })
 }
-/** [pmEventsExpansion] broadcastFunction */
+/** `pmEventsExpansion_broadcastFunction` */
 export const pmEventsExpansionBroadcastFunction = (broadcast: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmEventsExpansion_broadcastFunction',
@@ -9484,13 +9486,13 @@ export const pmEventsExpansionBroadcastFunction = (broadcast: Str) => {
     },
   )
 }
-/** [pmEventsExpansion] returnFromBroadcastFunc */
+/** `pmEventsExpansion_returnFromBroadcastFunc` */
 export const pmEventsExpansionReturnFromBroadcastFunc = (value: Str) => {
   return block('pmEventsExpansion_returnFromBroadcastFunc', {
     inputs: { VALUE: fromPrimitiveSource(InputType.String, value, '') },
   })
 }
-/** [pmEventsExpansion] broadcastThreadCount */
+/** `pmEventsExpansion_broadcastThreadCount` */
 export const pmEventsExpansionBroadcastThreadCount = (broadcast: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmEventsExpansion_broadcastThreadCount',
@@ -9501,7 +9503,7 @@ export const pmEventsExpansionBroadcastThreadCount = (broadcast: Str) => {
     },
   )
 }
-/** [pmEventsExpansion] broadcastFunctionArgs */
+/** `pmEventsExpansion_broadcastFunctionArgs` */
 export const pmEventsExpansionBroadcastFunctionArgs = (
   broadcast: Str,
   args: Str,
@@ -9518,18 +9520,18 @@ export const pmEventsExpansionBroadcastFunctionArgs = (
 }
 
 // ---- Extension: pmMotionExpansion (pm_motionExpansion/index.js) ----
-/** [pmMotionExpansion] rotationStyle */
+/** `pmMotionExpansion_rotationStyle` */
 export const pmMotionExpansionRotationStyle = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmMotionExpansion_rotationStyle',
     {},
   )
 }
-/** [pmMotionExpansion] fence */
+/** `pmMotionExpansion_fence` */
 export const pmMotionExpansionFence = () => {
   return block('pmMotionExpansion_fence', {})
 }
-/** [pmMotionExpansion] steptowards */
+/** `pmMotionExpansion_steptowards` */
 export const pmMotionExpansionSteptowards = (steps: Num, x: Num, y: Num) => {
   return block('pmMotionExpansion_steptowards', {
     inputs: {
@@ -9539,7 +9541,7 @@ export const pmMotionExpansionSteptowards = (steps: Num, x: Num, y: Num) => {
     },
   })
 }
-/** [pmMotionExpansion] tweentowards */
+/** `pmMotionExpansion_tweentowards` */
 export const pmMotionExpansionTweentowards = (percent: Num, x: Num, y: Num) => {
   return block('pmMotionExpansion_tweentowards', {
     inputs: {
@@ -9549,7 +9551,7 @@ export const pmMotionExpansionTweentowards = (percent: Num, x: Num, y: Num) => {
     },
   })
 }
-/** [pmMotionExpansion] touchingxy */
+/** `pmMotionExpansion_touchingxy` */
 export const pmMotionExpansionTouchingxy = (x: Num, y: Num) => {
   return valueBlock<HikkakuBool>('pmMotionExpansion_touchingxy', {
     inputs: {
@@ -9558,7 +9560,7 @@ export const pmMotionExpansionTouchingxy = (x: Num, y: Num) => {
     },
   })
 }
-/** [pmMotionExpansion] touchingrect */
+/** `pmMotionExpansion_touchingrect` */
 export const pmMotionExpansionTouchingrect = (
   x1: Num,
   y1: Num,
@@ -9574,17 +9576,17 @@ export const pmMotionExpansionTouchingrect = (
     },
   })
 }
-/** [pmMotionExpansion] setHome */
+/** `pmMotionExpansion_setHome` */
 export const pmMotionExpansionSetHome = () => {
   return block('pmMotionExpansion_setHome', {})
 }
-/** [pmMotionExpansion] gotoHome */
+/** `pmMotionExpansion_gotoHome` */
 export const pmMotionExpansionGotoHome = () => {
   return block('pmMotionExpansion_gotoHome', {})
 }
 
 // ---- Extension: pmOperatorsExpansion (pm_operatorsExpansion/index.js) ----
-/** [pmOperatorsExpansion] shiftLeft */
+/** `pmOperatorsExpansion_shiftLeft` */
 export const pmOperatorsExpansionShiftLeft = (num1: Num, num2: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_shiftLeft',
@@ -9596,7 +9598,7 @@ export const pmOperatorsExpansionShiftLeft = (num1: Num, num2: Num) => {
     },
   )
 }
-/** [pmOperatorsExpansion] shiftRight */
+/** `pmOperatorsExpansion_shiftRight` */
 export const pmOperatorsExpansionShiftRight = (num1: Num, num2: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_shiftRight',
@@ -9608,7 +9610,7 @@ export const pmOperatorsExpansionShiftRight = (num1: Num, num2: Num) => {
     },
   )
 }
-/** [pmOperatorsExpansion] binnaryAnd */
+/** `pmOperatorsExpansion_binnaryAnd` */
 export const pmOperatorsExpansionBinnaryAnd = (num1: Num, num2: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_binnaryAnd',
@@ -9620,7 +9622,7 @@ export const pmOperatorsExpansionBinnaryAnd = (num1: Num, num2: Num) => {
     },
   )
 }
-/** [pmOperatorsExpansion] binnaryOr */
+/** `pmOperatorsExpansion_binnaryOr` */
 export const pmOperatorsExpansionBinnaryOr = (num1: Num, num2: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_binnaryOr',
@@ -9632,7 +9634,7 @@ export const pmOperatorsExpansionBinnaryOr = (num1: Num, num2: Num) => {
     },
   )
 }
-/** [pmOperatorsExpansion] binnaryXor */
+/** `pmOperatorsExpansion_binnaryXor` */
 export const pmOperatorsExpansionBinnaryXor = (num1: Num, num2: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_binnaryXor',
@@ -9644,14 +9646,14 @@ export const pmOperatorsExpansionBinnaryXor = (num1: Num, num2: Num) => {
     },
   )
 }
-/** [pmOperatorsExpansion] binnaryNot */
+/** `pmOperatorsExpansion_binnaryNot` */
 export const pmOperatorsExpansionBinnaryNot = (num1: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_binnaryNot',
     { inputs: { num1: fromPrimitiveSource(InputType.Number, num1, 0) } },
   )
 }
-/** [pmOperatorsExpansion] orIfFalsey */
+/** `pmOperatorsExpansion_orIfFalsey` */
 export const pmOperatorsExpansionOrIfFalsey = (one: Str, two: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_orIfFalsey',
@@ -9663,7 +9665,7 @@ export const pmOperatorsExpansionOrIfFalsey = (one: Str, two: Str) => {
     },
   )
 }
-/** [pmOperatorsExpansion] ifIsTruthy */
+/** `pmOperatorsExpansion_ifIsTruthy` */
 export const pmOperatorsExpansionIfIsTruthy = (one: Bool, two: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_ifIsTruthy',
@@ -9675,7 +9677,7 @@ export const pmOperatorsExpansionIfIsTruthy = (one: Bool, two: Str) => {
     },
   )
 }
-/** [pmOperatorsExpansion] isNumberMultipleOf */
+/** `pmOperatorsExpansion_isNumberMultipleOf` */
 export const pmOperatorsExpansionIsNumberMultipleOf = (
   num: Num,
   multiple: Num,
@@ -9687,25 +9689,25 @@ export const pmOperatorsExpansionIsNumberMultipleOf = (
     },
   })
 }
-/** [pmOperatorsExpansion] isInteger */
+/** `pmOperatorsExpansion_isInteger` */
 export const pmOperatorsExpansionIsInteger = (num: Num) => {
   return valueBlock<HikkakuBool>('pmOperatorsExpansion_isInteger', {
     inputs: { NUM: fromPrimitiveSource(InputType.Number, num, 0) },
   })
 }
-/** [pmOperatorsExpansion] isPrime */
+/** `pmOperatorsExpansion_isPrime` */
 export const pmOperatorsExpansionIsPrime = (num: Num) => {
   return valueBlock<HikkakuBool>('pmOperatorsExpansion_isPrime', {
     inputs: { NUM: fromPrimitiveSource(InputType.Number, num, 0) },
   })
 }
-/** [pmOperatorsExpansion] isEven */
+/** `pmOperatorsExpansion_isEven` */
 export const pmOperatorsExpansionIsEven = (num: Num) => {
   return valueBlock<HikkakuBool>('pmOperatorsExpansion_isEven', {
     inputs: { NUM: fromPrimitiveSource(InputType.Number, num, 0) },
   })
 }
-/** [pmOperatorsExpansion] betweenNumbers */
+/** `pmOperatorsExpansion_betweenNumbers` */
 export const pmOperatorsExpansionBetweenNumbers = (
   num: Num,
   min: Num,
@@ -9719,7 +9721,7 @@ export const pmOperatorsExpansionBetweenNumbers = (
     },
   })
 }
-/** [pmOperatorsExpansion] evaluateMath */
+/** `pmOperatorsExpansion_evaluateMath` */
 export const pmOperatorsExpansionEvaluateMath = (equation: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_evaluateMath',
@@ -9728,7 +9730,7 @@ export const pmOperatorsExpansionEvaluateMath = (equation: Str) => {
     },
   )
 }
-/** [pmOperatorsExpansion] partOfRatio — menu values (PART: "first", "last") */
+/** `pmOperatorsExpansion_partOfRatio` — menu values (PART: "first", "last") */
 export const pmOperatorsExpansionPartOfRatio = (part: Str, ratio: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_partOfRatio',
@@ -9742,42 +9744,42 @@ export const pmOperatorsExpansionPartOfRatio = (part: Str, ratio: Str) => {
     },
   )
 }
-/** [pmOperatorsExpansion] simplifyRatio */
+/** `pmOperatorsExpansion_simplifyRatio` */
 export const pmOperatorsExpansionSimplifyRatio = (ratio: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_simplifyRatio',
     { inputs: { RATIO: fromPrimitiveSource(InputType.String, ratio, '') } },
   )
 }
-/** [pmOperatorsExpansion] pi */
+/** `pmOperatorsExpansion_pi` */
 export const pmOperatorsExpansionPi = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_pi',
     {},
   )
 }
-/** [pmOperatorsExpansion] euler */
+/** `pmOperatorsExpansion_euler` */
 export const pmOperatorsExpansionEuler = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_euler',
     {},
   )
 }
-/** [pmOperatorsExpansion] infinity */
+/** `pmOperatorsExpansion_infinity` */
 export const pmOperatorsExpansionInfinity = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_infinity',
     {},
   )
 }
-/** [pmOperatorsExpansion] truncateNumber */
+/** `pmOperatorsExpansion_truncateNumber` */
 export const pmOperatorsExpansionTruncateNumber = (num: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_truncateNumber',
     { inputs: { NUM: fromPrimitiveSource(InputType.Number, num, 0) } },
   )
 }
-/** [pmOperatorsExpansion] atan2 */
+/** `pmOperatorsExpansion_atan2` */
 export const pmOperatorsExpansionAtan2 = (x: Num, y: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_atan2',
@@ -9789,21 +9791,21 @@ export const pmOperatorsExpansionAtan2 = (x: Num, y: Num) => {
     },
   )
 }
-/** [pmOperatorsExpansion] reverseChars */
+/** `pmOperatorsExpansion_reverseChars` */
 export const pmOperatorsExpansionReverseChars = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_reverseChars',
     { inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') } },
   )
 }
-/** [pmOperatorsExpansion] shuffleChars */
+/** `pmOperatorsExpansion_shuffleChars` */
 export const pmOperatorsExpansionShuffleChars = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_shuffleChars',
     { inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') } },
   )
 }
-/** [pmOperatorsExpansion] textAfter */
+/** `pmOperatorsExpansion_textAfter` */
 export const pmOperatorsExpansionTextAfter = (text: Str, base: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_textAfter',
@@ -9815,7 +9817,7 @@ export const pmOperatorsExpansionTextAfter = (text: Str, base: Str) => {
     },
   )
 }
-/** [pmOperatorsExpansion] textBefore */
+/** `pmOperatorsExpansion_textBefore` */
 export const pmOperatorsExpansionTextBefore = (text: Str, base: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_textBefore',
@@ -9827,7 +9829,7 @@ export const pmOperatorsExpansionTextBefore = (text: Str, base: Str) => {
     },
   )
 }
-/** [pmOperatorsExpansion] exactlyEqual */
+/** `pmOperatorsExpansion_exactlyEqual` */
 export const pmOperatorsExpansionExactlyEqual = (one: Str, two: Str) => {
   return valueBlock<HikkakuBool>('pmOperatorsExpansion_exactlyEqual', {
     inputs: {
@@ -9836,7 +9838,7 @@ export const pmOperatorsExpansionExactlyEqual = (one: Str, two: Str) => {
     },
   })
 }
-/** [pmOperatorsExpansion] setReplacer */
+/** `pmOperatorsExpansion_setReplacer` */
 export const pmOperatorsExpansionSetReplacer = (replacer: Str, text: Str) => {
   return block('pmOperatorsExpansion_setReplacer', {
     inputs: {
@@ -9845,25 +9847,25 @@ export const pmOperatorsExpansionSetReplacer = (replacer: Str, text: Str) => {
     },
   })
 }
-/** [pmOperatorsExpansion] resetReplacers */
+/** `pmOperatorsExpansion_resetReplacers` */
 export const pmOperatorsExpansionResetReplacers = () => {
   return block('pmOperatorsExpansion_resetReplacers', {})
 }
-/** [pmOperatorsExpansion] applyReplacers */
+/** `pmOperatorsExpansion_applyReplacers` */
 export const pmOperatorsExpansionApplyReplacers = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_applyReplacers',
     { inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') } },
   )
 }
-/** [pmOperatorsExpansion] speedToPitch */
+/** `pmOperatorsExpansion_speedToPitch` */
 export const pmOperatorsExpansionSpeedToPitch = (speed: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_speedToPitch',
     { inputs: { SPEED: fromPrimitiveSource(InputType.Number, speed, 0) } },
   )
 }
-/** [pmOperatorsExpansion] pitchToSpeed */
+/** `pmOperatorsExpansion_pitchToSpeed` */
 export const pmOperatorsExpansionPitchToSpeed = (pitch: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmOperatorsExpansion_pitchToSpeed',
@@ -9872,29 +9874,29 @@ export const pmOperatorsExpansionPitchToSpeed = (pitch: Num) => {
 }
 
 // ---- Extension: pmSensingExpansion (pm_sensingExpansion/index.js) ----
-/** [pmSensingExpansion] batteryPercentage */
+/** `pmSensingExpansion_batteryPercentage` */
 export const pmSensingExpansionBatteryPercentage = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_batteryPercentage',
     {},
   )
 }
-/** [pmSensingExpansion] batteryCharging */
+/** `pmSensingExpansion_batteryCharging` */
 export const pmSensingExpansionBatteryCharging = () => {
   return valueBlock<HikkakuBool>('pmSensingExpansion_batteryCharging', {})
 }
-/** [pmSensingExpansion] vibrateDevice */
+/** `pmSensingExpansion_vibrateDevice` */
 export const pmSensingExpansionVibrateDevice = () => {
   return block('pmSensingExpansion_vibrateDevice', {})
 }
-/** [pmSensingExpansion] browserLanguage */
+/** `pmSensingExpansion_browserLanguage` */
 export const pmSensingExpansionBrowserLanguage = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_browserLanguage',
     {},
   )
 }
-/** [pmSensingExpansion] urlOptions — menu values (OPTIONS: "protocol", "host", "hostname", "port", "pathname", "search", "hash", "origin", "subdomain", "path") */
+/** `pmSensingExpansion_urlOptions` — menu values (OPTIONS: "protocol", "host", "hostname", "port", "pathname", "search", "hash", "origin", "subdomain", "path") */
 export const pmSensingExpansionUrlOptions = (options: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_urlOptions',
@@ -9912,7 +9914,7 @@ export const pmSensingExpansionUrlOptions = (options: Str) => {
     },
   )
 }
-/** [pmSensingExpansion] urlOptionsOf — menu values (OPTIONS: "protocol", "host", "hostname", "port", "pathname", "search", "hash", "origin", "subdomain", "path") */
+/** `pmSensingExpansion_urlOptionsOf` — menu values (OPTIONS: "protocol", "host", "hostname", "port", "pathname", "search", "hash", "origin", "subdomain", "path") */
 export const pmSensingExpansionUrlOptionsOf = (options: Str, url: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_urlOptionsOf',
@@ -9931,19 +9933,19 @@ export const pmSensingExpansionUrlOptionsOf = (options: Str, url: Str) => {
     },
   )
 }
-/** [pmSensingExpansion] setUsername */
+/** `pmSensingExpansion_setUsername` */
 export const pmSensingExpansionSetUsername = (nameBlock: Str) => {
   return block('pmSensingExpansion_setUsername', {
     inputs: { NAME: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [pmSensingExpansion] setUrlEnd */
+/** `pmSensingExpansion_setUrlEnd` */
 export const pmSensingExpansionSetUrlEnd = (path: Str) => {
   return block('pmSensingExpansion_setUrlEnd', {
     inputs: { PATH: fromPrimitiveSource(InputType.String, path, '') },
   })
 }
-/** [pmSensingExpansion] queryParamOfUrl */
+/** `pmSensingExpansion_queryParamOfUrl` */
 export const pmSensingExpansionQueryParamOfUrl = (param: Str, url: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_queryParamOfUrl',
@@ -9955,36 +9957,36 @@ export const pmSensingExpansionQueryParamOfUrl = (param: Str, url: Str) => {
     },
   )
 }
-/** [pmSensingExpansion] packaged */
+/** `pmSensingExpansion_packaged` */
 export const pmSensingExpansionPackaged = () => {
   return valueBlock<HikkakuBool>('pmSensingExpansion_packaged', {})
 }
-/** [pmSensingExpansion] spriteName */
+/** `pmSensingExpansion_spriteName` */
 export const pmSensingExpansionSpriteName = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_spriteName',
     {},
   )
 }
-/** [pmSensingExpansion] framed */
+/** `pmSensingExpansion_framed` */
 export const pmSensingExpansionFramed = () => {
   return valueBlock<HikkakuBool>('pmSensingExpansion_framed', {})
 }
-/** [pmSensingExpansion] currentMillisecond */
+/** `pmSensingExpansion_currentMillisecond` */
 export const pmSensingExpansionCurrentMillisecond = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_currentMillisecond',
     {},
   )
 }
-/** [pmSensingExpansion] deltaTime */
+/** `pmSensingExpansion_deltaTime` */
 export const pmSensingExpansionDeltaTime = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_deltaTime',
     {},
   )
 }
-/** [pmSensingExpansion] pickColor */
+/** `pmSensingExpansion_pickColor` */
 export const pmSensingExpansionPickColor = (x: Num, y: Num) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_pickColor',
@@ -9996,61 +9998,61 @@ export const pmSensingExpansionPickColor = (x: Num, y: Num) => {
     },
   )
 }
-/** [pmSensingExpansion] maxSpriteLayers */
+/** `pmSensingExpansion_maxSpriteLayers` */
 export const pmSensingExpansionMaxSpriteLayers = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_maxSpriteLayers',
     {},
   )
 }
-/** [pmSensingExpansion] averageLoudness */
+/** `pmSensingExpansion_averageLoudness` */
 export const pmSensingExpansionAverageLoudness = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_averageLoudness',
     {},
   )
 }
-/** [pmSensingExpansion] scrollingDistance */
+/** `pmSensingExpansion_scrollingDistance` */
 export const pmSensingExpansionScrollingDistance = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_scrollingDistance',
     {},
   )
 }
-/** [pmSensingExpansion] setScrollingDistance */
+/** `pmSensingExpansion_setScrollingDistance` */
 export const pmSensingExpansionSetScrollingDistance = (amount: Num) => {
   return block('pmSensingExpansion_setScrollingDistance', {
     inputs: { AMOUNT: fromPrimitiveSource(InputType.Number, amount, 0) },
   })
 }
-/** [pmSensingExpansion] changeScrollingDistanceBy */
+/** `pmSensingExpansion_changeScrollingDistanceBy` */
 export const pmSensingExpansionChangeScrollingDistanceBy = (amount: Num) => {
   return block('pmSensingExpansion_changeScrollingDistanceBy', {
     inputs: { AMOUNT: fromPrimitiveSource(InputType.Number, amount, 0) },
   })
 }
-/** [pmSensingExpansion] currentKeyPressed */
+/** `pmSensingExpansion_currentKeyPressed` */
 export const pmSensingExpansionCurrentKeyPressed = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_currentKeyPressed',
     {},
   )
 }
-/** [pmSensingExpansion] amountOfTimeKeyHasBeenHeld */
+/** `pmSensingExpansion_amountOfTimeKeyHasBeenHeld` */
 export const pmSensingExpansionAmountOfTimeKeyHasBeenHeld = (key: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_amountOfTimeKeyHasBeenHeld',
     { inputs: { KEY: fromPrimitiveSource(InputType.String, key, '') } },
   )
 }
-/** [pmSensingExpansion] getLastKeyPressed */
+/** `pmSensingExpansion_getLastKeyPressed` */
 export const pmSensingExpansionGetLastKeyPressed = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'pmSensingExpansion_getLastKeyPressed',
     {},
   )
 }
-/** [pmSensingExpansion] getButtonIsDown — menu values (MOUSE_BUTTON: "0", "1", "2") */
+/** `pmSensingExpansion_getButtonIsDown` — menu values (MOUSE_BUTTON: "0", "1", "2") */
 export const pmSensingExpansionGetButtonIsDown = (mouseButton: Num) => {
   return valueBlock<HikkakuBool>('pmSensingExpansion_getButtonIsDown', {
     inputs: {
@@ -10065,7 +10067,7 @@ export const pmSensingExpansionGetButtonIsDown = (mouseButton: Num) => {
     },
   })
 }
-/** [pmSensingExpansion] changed */
+/** `pmSensingExpansion_changed` */
 export const pmSensingExpansionChanged = (one: Str) => {
   return valueBlock<HikkakuBool>('pmSensingExpansion_changed', {
     inputs: { ONE: fromPrimitiveSource(InputType.String, one, '') },
@@ -10073,7 +10075,7 @@ export const pmSensingExpansionChanged = (one: Str) => {
 }
 
 // ---- Extension: profanityAPI (theshovel_profanity/index.js) ----
-/** [profanityAPI] checkProfanity */
+/** `profanityAPI_checkProfanity` */
 export const profanityAPICheckProfanity = (text: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'profanityAPI_checkProfanity',
@@ -10082,7 +10084,7 @@ export const profanityAPICheckProfanity = (text: Str) => {
 }
 
 // ---- Extension: scratch3_boost (scratch3_boost/index.js) ----
-/** [scratch3_boost] motorOnFor — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
+/** `scratch3_boost_motorOnFor` — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
 export const scratch3BoostMotorOnFor = (motorId: Str, duration: Num) => {
   return block('scratch3_boost_motorOnFor', {
     inputs: {
@@ -10093,7 +10095,7 @@ export const scratch3BoostMotorOnFor = (motorId: Str, duration: Num) => {
     },
   })
 }
-/** [scratch3_boost] motorOnForRotation — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
+/** `scratch3_boost_motorOnForRotation` — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
 export const scratch3BoostMotorOnForRotation = (
   motorId: Str,
   rotation: Num,
@@ -10107,7 +10109,7 @@ export const scratch3BoostMotorOnForRotation = (
     },
   })
 }
-/** [scratch3_boost] motorOn — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
+/** `scratch3_boost_motorOn` — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
 export const scratch3BoostMotorOn = (motorId: Str) => {
   return block('scratch3_boost_motorOn', {
     inputs: {
@@ -10117,7 +10119,7 @@ export const scratch3BoostMotorOn = (motorId: Str) => {
     },
   })
 }
-/** [scratch3_boost] motorOff — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
+/** `scratch3_boost_motorOff` — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
 export const scratch3BoostMotorOff = (motorId: Str) => {
   return block('scratch3_boost_motorOff', {
     inputs: {
@@ -10127,7 +10129,7 @@ export const scratch3BoostMotorOff = (motorId: Str) => {
     },
   })
 }
-/** [scratch3_boost] setMotorPower — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
+/** `scratch3_boost_setMotorPower` — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD") */
 export const scratch3BoostSetMotorPower = (motorId: Str, power: Num) => {
   return block('scratch3_boost_setMotorPower', {
     inputs: {
@@ -10138,7 +10140,7 @@ export const scratch3BoostSetMotorPower = (motorId: Str, power: Num) => {
     },
   })
 }
-/** [scratch3_boost] setMotorDirection — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD"; MOTOR_DIRECTION: "boost.motorDirection.forward", "this way", "label for forward element in motor direction menu for LEGO Boost extension", "boost.motorDirection.backward", "that way", "label for backward element in motor direction menu for LEGO Boost extension", "boost.motorDirection.reverse", "reverse", "label for reverse element in motor direction menu for LEGO Boost extension") */
+/** `scratch3_boost_setMotorDirection` — menu values (MOTOR_ID: "A", "B", "C", "D", "AB", "ABCD"; MOTOR_DIRECTION: "boost.motorDirection.forward", "this way", "label for forward element in motor direction menu for LEGO Boost extension", "boost.motorDirection.backward", "that way", "label for backward element in motor direction menu for LEGO Boost extension", "boost.motorDirection.reverse", "reverse", "label for reverse element in motor direction menu for LEGO Boost extension") */
 export const scratch3BoostSetMotorDirection = (
   motorId: Str,
   motorDirection: Str,
@@ -10159,7 +10161,7 @@ export const scratch3BoostSetMotorDirection = (
     },
   })
 }
-/** [scratch3_boost] getMotorPosition — menu values (MOTOR_REPORTER_ID: "A", "B", "C", "D") */
+/** `scratch3_boost_getMotorPosition` — menu values (MOTOR_REPORTER_ID: "A", "B", "C", "D") */
 export const scratch3BoostGetMotorPosition = (motorReporterId: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_boost_getMotorPosition',
@@ -10177,7 +10179,7 @@ export const scratch3BoostGetMotorPosition = (motorReporterId: Str) => {
     },
   )
 }
-/** [scratch3_boost] whenColor — menu values (COLOR: "boost.color.red", "red", "the color red", "boost.color.blue", "blue", "the color blue", "boost.color.green", "green", "the color green", "boost.color.yellow", "yellow", "the color yellow", "boost.color.white", "white", "the color white", "boost.color.black", "black", "the color black", "boost.color.any", "any color", "any color") */
+/** `scratch3_boost_whenColor` — menu values (COLOR: "boost.color.red", "red", "the color red", "boost.color.blue", "blue", "the color blue", "boost.color.green", "green", "the color green", "boost.color.yellow", "yellow", "the color yellow", "boost.color.white", "white", "the color white", "boost.color.black", "black", "the color black", "boost.color.any", "any color", "any color") */
 export const scratch3BoostWhenColor = (color: Str, stack?: () => void) => {
   const res = block('scratch3_boost_whenColor', {
     inputs: {
@@ -10190,7 +10192,7 @@ export const scratch3BoostWhenColor = (color: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_boost] seeingColor — menu values (COLOR: "boost.color.red", "red", "the color red", "boost.color.blue", "blue", "the color blue", "boost.color.green", "green", "the color green", "boost.color.yellow", "yellow", "the color yellow", "boost.color.white", "white", "the color white", "boost.color.black", "black", "the color black", "boost.color.any", "any color", "any color") */
+/** `scratch3_boost_seeingColor` — menu values (COLOR: "boost.color.red", "red", "the color red", "boost.color.blue", "blue", "the color blue", "boost.color.green", "green", "the color green", "boost.color.yellow", "yellow", "the color yellow", "boost.color.white", "white", "the color white", "boost.color.black", "black", "the color black", "boost.color.any", "any color", "any color") */
 export const scratch3BoostSeeingColor = (color: Str) => {
   return valueBlock<HikkakuBool>('scratch3_boost_seeingColor', {
     inputs: {
@@ -10200,7 +10202,7 @@ export const scratch3BoostSeeingColor = (color: Str) => {
     },
   })
 }
-/** [scratch3_boost] whenTilted — menu values (TILT_DIRECTION_ANY: "boost.tiltDirection.up", "up", "boost.tiltDirection.down", "down", "boost.tiltDirection.left", "left", "boost.tiltDirection.right", "right", "boost.tiltDirection.any", "any", "label for any element in tilt direction menu for LEGO Boost extension") */
+/** `scratch3_boost_whenTilted` — menu values (TILT_DIRECTION_ANY: "boost.tiltDirection.up", "up", "boost.tiltDirection.down", "down", "boost.tiltDirection.left", "left", "boost.tiltDirection.right", "right", "boost.tiltDirection.any", "any", "label for any element in tilt direction menu for LEGO Boost extension") */
 export const scratch3BoostWhenTilted = (
   tiltDirectionAny: Str,
   stack?: () => void,
@@ -10221,7 +10223,7 @@ export const scratch3BoostWhenTilted = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_boost] getTiltAngle — menu values (TILT_DIRECTION: "boost.tiltDirection.up", "up", "label for up element in tilt direction menu for LEGO Boost extension", "boost.tiltDirection.down", "down", "label for down element in tilt direction menu for LEGO Boost extension", "boost.tiltDirection.left", "left", "label for left element in tilt direction menu for LEGO Boost extension", "boost.tiltDirection.right", "right", "label for right element in tilt direction menu for LEGO Boost extension") */
+/** `scratch3_boost_getTiltAngle` — menu values (TILT_DIRECTION: "boost.tiltDirection.up", "up", "label for up element in tilt direction menu for LEGO Boost extension", "boost.tiltDirection.down", "down", "label for down element in tilt direction menu for LEGO Boost extension", "boost.tiltDirection.left", "left", "label for left element in tilt direction menu for LEGO Boost extension", "boost.tiltDirection.right", "right", "label for right element in tilt direction menu for LEGO Boost extension") */
 export const scratch3BoostGetTiltAngle = (tiltDirection: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_boost_getTiltAngle',
@@ -10239,7 +10241,7 @@ export const scratch3BoostGetTiltAngle = (tiltDirection: Str) => {
     },
   )
 }
-/** [scratch3_boost] setLightHue */
+/** `scratch3_boost_setLightHue` */
 export const scratch3BoostSetLightHue = (hue: Num) => {
   return block('scratch3_boost_setLightHue', {
     inputs: { HUE: fromPrimitiveSource(InputType.Number, hue, 0) },
@@ -10247,7 +10249,7 @@ export const scratch3BoostSetLightHue = (hue: Num) => {
 }
 
 // ---- Extension: scratch3_ev3 (scratch3_ev3/index.js) ----
-/** [scratch3_ev3] motorTurnClockwise */
+/** `scratch3_ev3_motorTurnClockwise` */
 export const scratch3Ev3MotorTurnClockwise = (port: Str, time: Num) => {
   return block('scratch3_ev3_motorTurnClockwise', {
     inputs: {
@@ -10258,7 +10260,7 @@ export const scratch3Ev3MotorTurnClockwise = (port: Str, time: Num) => {
     },
   })
 }
-/** [scratch3_ev3] motorTurnCounterClockwise */
+/** `scratch3_ev3_motorTurnCounterClockwise` */
 export const scratch3Ev3MotorTurnCounterClockwise = (port: Str, time: Num) => {
   return block('scratch3_ev3_motorTurnCounterClockwise', {
     inputs: {
@@ -10269,7 +10271,7 @@ export const scratch3Ev3MotorTurnCounterClockwise = (port: Str, time: Num) => {
     },
   })
 }
-/** [scratch3_ev3] motorSetPower */
+/** `scratch3_ev3_motorSetPower` */
 export const scratch3Ev3MotorSetPower = (port: Str, power: Num) => {
   return block('scratch3_ev3_motorSetPower', {
     inputs: {
@@ -10280,7 +10282,7 @@ export const scratch3Ev3MotorSetPower = (port: Str, power: Num) => {
     },
   })
 }
-/** [scratch3_ev3] getMotorPosition */
+/** `scratch3_ev3_getMotorPosition` */
 export const scratch3Ev3GetMotorPosition = (port: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_ev3_getMotorPosition',
@@ -10293,7 +10295,7 @@ export const scratch3Ev3GetMotorPosition = (port: Str) => {
     },
   )
 }
-/** [scratch3_ev3] whenButtonPressed */
+/** `scratch3_ev3_whenButtonPressed` */
 export const scratch3Ev3WhenButtonPressed = (port: Str, stack?: () => void) => {
   const res = block('scratch3_ev3_whenButtonPressed', {
     inputs: {
@@ -10306,7 +10308,7 @@ export const scratch3Ev3WhenButtonPressed = (port: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_ev3] whenDistanceLessThan */
+/** `scratch3_ev3_whenDistanceLessThan` */
 export const scratch3Ev3WhenDistanceLessThan = (
   distance: Num,
   stack?: () => void,
@@ -10318,7 +10320,7 @@ export const scratch3Ev3WhenDistanceLessThan = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_ev3] whenBrightnessLessThan */
+/** `scratch3_ev3_whenBrightnessLessThan` */
 export const scratch3Ev3WhenBrightnessLessThan = (
   distance: Num,
   stack?: () => void,
@@ -10330,7 +10332,7 @@ export const scratch3Ev3WhenBrightnessLessThan = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_ev3] buttonPressed */
+/** `scratch3_ev3_buttonPressed` */
 export const scratch3Ev3ButtonPressed = (port: Str) => {
   return valueBlock<HikkakuBool>('scratch3_ev3_buttonPressed', {
     inputs: {
@@ -10340,21 +10342,21 @@ export const scratch3Ev3ButtonPressed = (port: Str) => {
     },
   })
 }
-/** [scratch3_ev3] getDistance */
+/** `scratch3_ev3_getDistance` */
 export const scratch3Ev3GetDistance = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_ev3_getDistance',
     {},
   )
 }
-/** [scratch3_ev3] getBrightness */
+/** `scratch3_ev3_getBrightness` */
 export const scratch3Ev3GetBrightness = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_ev3_getBrightness',
     {},
   )
 }
-/** [scratch3_ev3] beep */
+/** `scratch3_ev3_beep` */
 export const scratch3Ev3Beep = (note: Num, time: Num) => {
   return block('scratch3_ev3_beep', {
     inputs: {
@@ -10365,7 +10367,7 @@ export const scratch3Ev3Beep = (note: Num, time: Num) => {
 }
 
 // ---- Extension: scratch3_gdx_for (scratch3_gdx_for/index.js) ----
-/** [scratch3_gdx_for] whenGesture */
+/** `scratch3_gdx_for_whenGesture` */
 export const scratch3GdxForWhenGesture = (gesture: Str, stack?: () => void) => {
   const res = block('scratch3_gdx_for_whenGesture', {
     inputs: {
@@ -10383,7 +10385,7 @@ export const scratch3GdxForWhenGesture = (gesture: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_gdx_for] whenForcePushedOrPulled */
+/** `scratch3_gdx_for_whenForcePushedOrPulled` */
 export const scratch3GdxForWhenForcePushedOrPulled = (
   pushPull: Str,
   stack?: () => void,
@@ -10404,14 +10406,14 @@ export const scratch3GdxForWhenForcePushedOrPulled = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_gdx_for] getForce */
+/** `scratch3_gdx_for_getForce` */
 export const scratch3GdxForGetForce = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_gdx_for_getForce',
     {},
   )
 }
-/** [scratch3_gdx_for] whenTilted */
+/** `scratch3_gdx_for_whenTilted` */
 export const scratch3GdxForWhenTilted = (tilt: Str, stack?: () => void) => {
   const res = block('scratch3_gdx_for_whenTilted', {
     inputs: {
@@ -10429,7 +10431,7 @@ export const scratch3GdxForWhenTilted = (tilt: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_gdx_for] isTilted */
+/** `scratch3_gdx_for_isTilted` */
 export const scratch3GdxForIsTilted = (tilt: Str) => {
   return valueBlock<HikkakuBool>('scratch3_gdx_for_isTilted', {
     inputs: {
@@ -10444,7 +10446,7 @@ export const scratch3GdxForIsTilted = (tilt: Str) => {
     },
   })
 }
-/** [scratch3_gdx_for] getTilt */
+/** `scratch3_gdx_for_getTilt` */
 export const scratch3GdxForGetTilt = (tilt: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('scratch3_gdx_for_getTilt', {
     inputs: {
@@ -10454,11 +10456,11 @@ export const scratch3GdxForGetTilt = (tilt: Str) => {
     },
   })
 }
-/** [scratch3_gdx_for] isFreeFalling */
+/** `scratch3_gdx_for_isFreeFalling` */
 export const scratch3GdxForIsFreeFalling = () => {
   return valueBlock<HikkakuBool>('scratch3_gdx_for_isFreeFalling', {})
 }
-/** [scratch3_gdx_for] getSpinSpeed */
+/** `scratch3_gdx_for_getSpinSpeed` */
 export const scratch3GdxForGetSpinSpeed = (direction: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_gdx_for_getSpinSpeed',
@@ -10471,7 +10473,7 @@ export const scratch3GdxForGetSpinSpeed = (direction: Str) => {
     },
   )
 }
-/** [scratch3_gdx_for] getAcceleration */
+/** `scratch3_gdx_for_getAcceleration` */
 export const scratch3GdxForGetAcceleration = (direction: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_gdx_for_getAcceleration',
@@ -10486,7 +10488,7 @@ export const scratch3GdxForGetAcceleration = (direction: Str) => {
 }
 
 // ---- Extension: scratch3_microbit (scratch3_microbit/index.js) ----
-/** [scratch3_microbit] whenButtonPressed */
+/** `scratch3_microbit_whenButtonPressed` */
 export const scratch3MicrobitWhenButtonPressed = (
   btn: Str,
   stack?: () => void,
@@ -10502,7 +10504,7 @@ export const scratch3MicrobitWhenButtonPressed = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_microbit] isButtonPressed */
+/** `scratch3_microbit_isButtonPressed` */
 export const scratch3MicrobitIsButtonPressed = (btn: Str) => {
   return valueBlock<HikkakuBool>('scratch3_microbit_isButtonPressed', {
     inputs: {
@@ -10512,7 +10514,7 @@ export const scratch3MicrobitIsButtonPressed = (btn: Str) => {
     },
   })
 }
-/** [scratch3_microbit] whenGesture */
+/** `scratch3_microbit_whenGesture` */
 export const scratch3MicrobitWhenGesture = (
   gesture: Str,
   stack?: () => void,
@@ -10528,23 +10530,23 @@ export const scratch3MicrobitWhenGesture = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_microbit] displaySymbol */
+/** `scratch3_microbit_displaySymbol` */
 export const scratch3MicrobitDisplaySymbol = (matrix: Str) => {
   return block('scratch3_microbit_displaySymbol', {
     inputs: { MATRIX: fromPrimitiveSource(InputType.String, matrix, '') },
   })
 }
-/** [scratch3_microbit] displayText */
+/** `scratch3_microbit_displayText` */
 export const scratch3MicrobitDisplayText = (text: Str) => {
   return block('scratch3_microbit_displayText', {
     inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') },
   })
 }
-/** [scratch3_microbit] displayClear */
+/** `scratch3_microbit_displayClear` */
 export const scratch3MicrobitDisplayClear = () => {
   return block('scratch3_microbit_displayClear', {})
 }
-/** [scratch3_microbit] whenTilted */
+/** `scratch3_microbit_whenTilted` */
 export const scratch3MicrobitWhenTilted = (
   direction: Str,
   stack?: () => void,
@@ -10565,7 +10567,7 @@ export const scratch3MicrobitWhenTilted = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_microbit] isTilted */
+/** `scratch3_microbit_isTilted` */
 export const scratch3MicrobitIsTilted = (direction: Str) => {
   return valueBlock<HikkakuBool>('scratch3_microbit_isTilted', {
     inputs: {
@@ -10580,7 +10582,7 @@ export const scratch3MicrobitIsTilted = (direction: Str) => {
     },
   })
 }
-/** [scratch3_microbit] getTiltAngle */
+/** `scratch3_microbit_getTiltAngle` */
 export const scratch3MicrobitGetTiltAngle = (direction: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_microbit_getTiltAngle',
@@ -10598,7 +10600,7 @@ export const scratch3MicrobitGetTiltAngle = (direction: Str) => {
     },
   )
 }
-/** [scratch3_microbit] whenPinConnected — menu values (PIN: "0", "1", "2") */
+/** `scratch3_microbit_whenPinConnected` — menu values (PIN: "0", "1", "2") */
 export const scratch3MicrobitWhenPinConnected = (
   pin: Str,
   stack?: () => void,
@@ -10616,7 +10618,7 @@ export const scratch3MicrobitWhenPinConnected = (
 }
 
 // ---- Extension: scratch3_wedo2 (scratch3_wedo2/index.js) ----
-/** [scratch3_wedo2] motorOnFor — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_motorOnFor` — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2MotorOnFor = (motorId: Str, duration: Num) => {
   return block('scratch3_wedo2_motorOnFor', {
     inputs: {
@@ -10632,7 +10634,7 @@ export const scratch3Wedo2MotorOnFor = (motorId: Str, duration: Num) => {
     },
   })
 }
-/** [scratch3_wedo2] motorOn — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_motorOn` — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2MotorOn = (motorId: Str) => {
   return block('scratch3_wedo2_motorOn', {
     inputs: {
@@ -10647,7 +10649,7 @@ export const scratch3Wedo2MotorOn = (motorId: Str) => {
     },
   })
 }
-/** [scratch3_wedo2] motorOff — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_motorOff` — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2MotorOff = (motorId: Str) => {
   return block('scratch3_wedo2_motorOff', {
     inputs: {
@@ -10662,7 +10664,7 @@ export const scratch3Wedo2MotorOff = (motorId: Str) => {
     },
   })
 }
-/** [scratch3_wedo2] startMotorPower — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_startMotorPower` — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2StartMotorPower = (motorId: Str, power: Num) => {
   return block('scratch3_wedo2_startMotorPower', {
     inputs: {
@@ -10678,7 +10680,7 @@ export const scratch3Wedo2StartMotorPower = (motorId: Str, power: Num) => {
     },
   })
 }
-/** [scratch3_wedo2] setMotorDirection — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension"; MOTOR_DIRECTION: "wedo2.motorDirection.forward", "this way", "label for forward element in motor direction menu for LEGO WeDo 2 extension", "wedo2.motorDirection.backward", "that way", "label for backward element in motor direction menu for LEGO WeDo 2 extension", "wedo2.motorDirection.reverse", "reverse", "label for reverse element in motor direction menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_setMotorDirection` — menu values (MOTOR_ID: "wedo2.motorId.default", "motor", "label for motor element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.a", "motor A", "label for motor A element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.b", "motor B", "label for motor B element in motor menu for LEGO WeDo 2 extension", "wedo2.motorId.all", "all motors", "label for all motors element in motor menu for LEGO WeDo 2 extension"; MOTOR_DIRECTION: "wedo2.motorDirection.forward", "this way", "label for forward element in motor direction menu for LEGO WeDo 2 extension", "wedo2.motorDirection.backward", "that way", "label for backward element in motor direction menu for LEGO WeDo 2 extension", "wedo2.motorDirection.reverse", "reverse", "label for reverse element in motor direction menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2SetMotorDirection = (
   motorId: Str,
   motorDirection: Str,
@@ -10704,13 +10706,13 @@ export const scratch3Wedo2SetMotorDirection = (
     },
   })
 }
-/** [scratch3_wedo2] setLightHue */
+/** `scratch3_wedo2_setLightHue` */
 export const scratch3Wedo2SetLightHue = (hue: Num) => {
   return block('scratch3_wedo2_setLightHue', {
     inputs: { HUE: fromPrimitiveSource(InputType.Number, hue, 0) },
   })
 }
-/** [scratch3_wedo2] playNoteFor */
+/** `scratch3_wedo2_playNoteFor` */
 export const scratch3Wedo2PlayNoteFor = (note: Num, duration: Num) => {
   return block('scratch3_wedo2_playNoteFor', {
     inputs: {
@@ -10719,7 +10721,7 @@ export const scratch3Wedo2PlayNoteFor = (note: Num, duration: Num) => {
     },
   })
 }
-/** [scratch3_wedo2] whenDistance — menu values (OP: "<", ">") */
+/** `scratch3_wedo2_whenDistance` — menu values (OP: "<", ">") */
 export const scratch3Wedo2WhenDistance = (
   op: Str,
   reference: Num,
@@ -10737,7 +10739,7 @@ export const scratch3Wedo2WhenDistance = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_wedo2] whenTilted — menu values (TILT_DIRECTION_ANY: "wedo2.tiltDirection.up", "up", "wedo2.tiltDirection.down", "down", "wedo2.tiltDirection.left", "left", "wedo2.tiltDirection.right", "right", "wedo2.tiltDirection.any", "any", "label for any element in tilt direction menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_whenTilted` — menu values (TILT_DIRECTION_ANY: "wedo2.tiltDirection.up", "up", "wedo2.tiltDirection.down", "down", "wedo2.tiltDirection.left", "left", "wedo2.tiltDirection.right", "right", "wedo2.tiltDirection.any", "any", "label for any element in tilt direction menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2WhenTilted = (
   tiltDirectionAny: Str,
   stack?: () => void,
@@ -10758,14 +10760,14 @@ export const scratch3Wedo2WhenTilted = (
   attachStack(res.id, stack)
   return res
 }
-/** [scratch3_wedo2] getDistance */
+/** `scratch3_wedo2_getDistance` */
 export const scratch3Wedo2GetDistance = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_wedo2_getDistance',
     {},
   )
 }
-/** [scratch3_wedo2] isTilted — menu values (TILT_DIRECTION_ANY: "wedo2.tiltDirection.up", "up", "wedo2.tiltDirection.down", "down", "wedo2.tiltDirection.left", "left", "wedo2.tiltDirection.right", "right", "wedo2.tiltDirection.any", "any", "label for any element in tilt direction menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_isTilted` — menu values (TILT_DIRECTION_ANY: "wedo2.tiltDirection.up", "up", "wedo2.tiltDirection.down", "down", "wedo2.tiltDirection.left", "left", "wedo2.tiltDirection.right", "right", "wedo2.tiltDirection.any", "any", "label for any element in tilt direction menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2IsTilted = (tiltDirectionAny: Str) => {
   return valueBlock<HikkakuBool>('scratch3_wedo2_isTilted', {
     inputs: {
@@ -10780,7 +10782,7 @@ export const scratch3Wedo2IsTilted = (tiltDirectionAny: Str) => {
     },
   })
 }
-/** [scratch3_wedo2] getTiltAngle — menu values (TILT_DIRECTION: "wedo2.tiltDirection.up", "up", "label for up element in tilt direction menu for LEGO WeDo 2 extension", "wedo2.tiltDirection.down", "down", "label for down element in tilt direction menu for LEGO WeDo 2 extension", "wedo2.tiltDirection.left", "left", "label for left element in tilt direction menu for LEGO WeDo 2 extension", "wedo2.tiltDirection.right", "right", "label for right element in tilt direction menu for LEGO WeDo 2 extension") */
+/** `scratch3_wedo2_getTiltAngle` — menu values (TILT_DIRECTION: "wedo2.tiltDirection.up", "up", "label for up element in tilt direction menu for LEGO WeDo 2 extension", "wedo2.tiltDirection.down", "down", "label for down element in tilt direction menu for LEGO WeDo 2 extension", "wedo2.tiltDirection.left", "left", "label for left element in tilt direction menu for LEGO WeDo 2 extension", "wedo2.tiltDirection.right", "right", "label for right element in tilt direction menu for LEGO WeDo 2 extension") */
 export const scratch3Wedo2GetTiltAngle = (tiltDirection: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'scratch3_wedo2_getTiltAngle',
@@ -10800,41 +10802,41 @@ export const scratch3Wedo2GetTiltAngle = (tiltDirection: Str) => {
 }
 
 // ---- Extension: sharkpoolPrinting (sharkpool_printing/index.js) ----
-/** [sharkpoolPrinting] isPrintingSupported */
+/** `sharkpoolPrinting_isPrintingSupported` */
 export const sharkpoolPrintingIsPrintingSupported = () => {
   return valueBlock<HikkakuBool>('sharkpoolPrinting_isPrintingSupported', {})
 }
-/** [sharkpoolPrinting] printElements */
+/** `sharkpoolPrinting_printElements` */
 export const sharkpoolPrintingPrintElements = () => {
   return block('sharkpoolPrinting_printElements', {})
 }
-/** [sharkpoolPrinting] addElementText */
+/** `sharkpoolPrinting_addElementText` */
 export const sharkpoolPrintingAddElementText = (txt: Str) => {
   return block('sharkpoolPrinting_addElementText', {
     inputs: { TXT: fromPrimitiveSource(InputType.String, txt, '') },
   })
 }
-/** [sharkpoolPrinting] addElementScreenshot */
+/** `sharkpoolPrinting_addElementScreenshot` */
 export const sharkpoolPrintingAddElementScreenshot = () => {
   return block('sharkpoolPrinting_addElementScreenshot', {})
 }
-/** [sharkpoolPrinting] addElementImg */
+/** `sharkpoolPrinting_addElementImg` */
 export const sharkpoolPrintingAddElementImg = (img: Str) => {
   return block('sharkpoolPrinting_addElementImg', {
     inputs: { IMG: fromPrimitiveSource(InputType.String, img, '') },
   })
 }
-/** [sharkpoolPrinting] addElementHtml */
+/** `sharkpoolPrinting_addElementHtml` */
 export const sharkpoolPrintingAddElementHtml = (html: Str) => {
   return block('sharkpoolPrinting_addElementHtml', {
     inputs: { HTML: fromPrimitiveSource(InputType.String, html, '') },
   })
 }
-/** [sharkpoolPrinting] removeElements */
+/** `sharkpoolPrinting_removeElements` */
 export const sharkpoolPrintingRemoveElements = () => {
   return block('sharkpoolPrinting_removeElements', {})
 }
-/** [sharkpoolPrinting] txtFont */
+/** `sharkpoolPrinting_txtFont` */
 export const sharkpoolPrintingTxtFont = (font: Str, sz: Num) => {
   return block('sharkpoolPrinting_txtFont', {
     inputs: {
@@ -10843,13 +10845,13 @@ export const sharkpoolPrintingTxtFont = (font: Str, sz: Num) => {
     },
   })
 }
-/** [sharkpoolPrinting] txtColor */
+/** `sharkpoolPrinting_txtColor` */
 export const sharkpoolPrintingTxtColor = (color: Str) => {
   return block('sharkpoolPrinting_txtColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [sharkpoolPrinting] txtAlign — menu values (ALIGN: "left", "right", "center") */
+/** `sharkpoolPrinting_txtAlign` — menu values (ALIGN: "left", "right", "center") */
 export const sharkpoolPrintingTxtAlign = (align: Str) => {
   return block('sharkpoolPrinting_txtAlign', {
     inputs: {
@@ -10864,7 +10866,7 @@ export const sharkpoolPrintingTxtAlign = (align: Str) => {
     },
   })
 }
-/** [sharkpoolPrinting] txtSpacing */
+/** `sharkpoolPrinting_txtSpacing` */
 export const sharkpoolPrintingTxtSpacing = (letBlock: Num, lin: Num) => {
   return block('sharkpoolPrinting_txtSpacing', {
     inputs: {
@@ -10873,7 +10875,7 @@ export const sharkpoolPrintingTxtSpacing = (letBlock: Num, lin: Num) => {
     },
   })
 }
-/** [sharkpoolPrinting] imgSize */
+/** `sharkpoolPrinting_imgSize` */
 export const sharkpoolPrintingImgSize = (w: Num, h: Num) => {
   return block('sharkpoolPrinting_imgSize', {
     inputs: {
@@ -10882,7 +10884,7 @@ export const sharkpoolPrintingImgSize = (w: Num, h: Num) => {
     },
   })
 }
-/** [sharkpoolPrinting] imgPos */
+/** `sharkpoolPrinting_imgPos` */
 export const sharkpoolPrintingImgPos = (x: Num, y: Num) => {
   return block('sharkpoolPrinting_imgPos', {
     inputs: {
@@ -10891,25 +10893,25 @@ export const sharkpoolPrintingImgPos = (x: Num, y: Num) => {
     },
   })
 }
-/** [sharkpoolPrinting] imgRot */
+/** `sharkpoolPrinting_imgRot` */
 export const sharkpoolPrintingImgRot = (rot: Num) => {
   return block('sharkpoolPrinting_imgRot', {
     inputs: { rot: fromPrimitiveSource(InputType.Number, rot, 0) },
   })
 }
-/** [sharkpoolPrinting] setBGColor */
+/** `sharkpoolPrinting_setBGColor` */
 export const sharkpoolPrintingSetBGColor = (color: Str) => {
   return block('sharkpoolPrinting_setBGColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [sharkpoolPrinting] setBGImage */
+/** `sharkpoolPrinting_setBGImage` */
 export const sharkpoolPrintingSetBGImage = (img: Str) => {
   return block('sharkpoolPrinting_setBGImage', {
     inputs: { IMG: fromPrimitiveSource(InputType.String, img, '') },
   })
 }
-/** [sharkpoolPrinting] setBGRepeat — menu values (BGMODE: "repeat", "not repeat", "fill", "stretch") */
+/** `sharkpoolPrinting_setBGRepeat` — menu values (BGMODE: "repeat", "not repeat", "fill", "stretch") */
 export const sharkpoolPrintingSetBGRepeat = (bgmode: Str) => {
   return block('sharkpoolPrinting_setBGRepeat', {
     inputs: {
@@ -10919,18 +10921,18 @@ export const sharkpoolPrintingSetBGRepeat = (bgmode: Str) => {
     },
   })
 }
-/** [sharkpoolPrinting] resetBackground */
+/** `sharkpoolPrinting_resetBackground` */
 export const sharkpoolPrintingResetBackground = () => {
   return block('sharkpoolPrinting_resetBackground', {})
 }
-/** [sharkpoolPrinting] elementCount */
+/** `sharkpoolPrinting_elementCount` */
 export const sharkpoolPrintingElementCount = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'sharkpoolPrinting_elementCount',
     {},
   )
 }
-/** [sharkpoolPrinting] lastHTML */
+/** `sharkpoolPrinting_lastHTML` */
 export const sharkpoolPrintingLastHTML = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'sharkpoolPrinting_lastHTML',
@@ -10939,11 +10941,11 @@ export const sharkpoolPrintingLastHTML = () => {
 }
 
 // ---- Extension: shovelColorPicker (theshovel_colorPicker/index.js) ----
-/** [shovelColorPicker] showPicker */
+/** `shovelColorPicker_showPicker` */
 export const shovelColorPickerShowPicker = () => {
   return block('shovelColorPicker_showPicker', {})
 }
-/** [shovelColorPicker] setPos */
+/** `shovelColorPicker_setPos` */
 export const shovelColorPickerSetPos = (x: Num, y: Num) => {
   return block('shovelColorPicker_setPos', {
     inputs: {
@@ -10952,13 +10954,13 @@ export const shovelColorPickerSetPos = (x: Num, y: Num) => {
     },
   })
 }
-/** [shovelColorPicker] setColor */
+/** `shovelColorPicker_setColor` */
 export const shovelColorPickerSetColor = (color: Str) => {
   return block('shovelColorPicker_setColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [shovelColorPicker] getColor — menu values (TYPE: "hex", "red", "green", "blue") */
+/** `shovelColorPicker_getColor` — menu values (TYPE: "hex", "red", "green", "blue") */
 export const shovelColorPickerGetColor = (type: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'shovelColorPicker_getColor',
@@ -10971,7 +10973,7 @@ export const shovelColorPickerGetColor = (type: Str) => {
     },
   )
 }
-/** [shovelColorPicker] getPos — menu values (COORD: "X", "Y") */
+/** `shovelColorPicker_getPos` — menu values (COORD: "X", "Y") */
 export const shovelColorPickerGetPos = (coord: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('shovelColorPicker_getPos', {
     inputs: {
@@ -10981,7 +10983,7 @@ export const shovelColorPickerGetPos = (coord: Str) => {
     },
   })
 }
-/** [shovelColorPicker] whenChanged */
+/** `shovelColorPicker_whenChanged` */
 export const shovelColorPickerWhenChanged = (stack?: () => void) => {
   const res = block('shovelColorPicker_whenChanged', { topLevel: true })
   attachStack(res.id, stack)
@@ -10989,7 +10991,7 @@ export const shovelColorPickerWhenChanged = (stack?: () => void) => {
 }
 
 // ---- Extension: shovelcss (theshovel_customStyles/index.js) ----
-/** [shovelcss] changecss — menu values (COLORABLE: "monitor text", "monitor background", "monitor border", "variable value background", "variable value text", "list header background", "list footer background", "list value background", "list value text", "ask prompt background", "ask prompt button background", "ask prompt input background", "ask prompt question text", "ask prompt input text", "ask prompt input border") */
+/** `shovelcss_changecss` — menu values (COLORABLE: "monitor text", "monitor background", "monitor border", "variable value background", "variable value text", "list header background", "list footer background", "list value background", "list value text", "ask prompt background", "ask prompt button background", "ask prompt input background", "ask prompt question text", "ask prompt input text", "ask prompt input border") */
 export const shovelcssChangecss = (colorable: Str, color: Str) => {
   return block('shovelcss_changecss', {
     inputs: {
@@ -11005,7 +11007,7 @@ export const shovelcssChangecss = (colorable: Str, color: Str) => {
     },
   })
 }
-/** [shovelcss] gradientAngle */
+/** `shovelcss_gradientAngle` */
 export const shovelcssGradientAngle = (
   color1: Str,
   color2: Str,
@@ -11019,26 +11021,26 @@ export const shovelcssGradientAngle = (
     },
   })
 }
-/** [shovelcss] transparentinput */
+/** `shovelcss_transparentinput` */
 export const shovelcssTransparentinput = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'shovelcss_transparentinput',
     {},
   )
 }
-/** [shovelcss] pictureinput */
+/** `shovelcss_pictureinput` */
 export const shovelcssPictureinput = (url: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('shovelcss_pictureinput', {
     inputs: { URL: fromPrimitiveSource(InputType.String, url, '') },
   })
 }
-/** [shovelcss] setAskURI */
+/** `shovelcss_setAskURI` */
 export const shovelcssSetAskURI = (url: Str) => {
   return block('shovelcss_setAskURI', {
     inputs: { URL: fromPrimitiveSource(InputType.String, url, '') },
   })
 }
-/** [shovelcss] setbordersize — menu values (BORDER: "monitor background", "ask prompt background", "ask prompt input") */
+/** `shovelcss_setbordersize` — menu values (BORDER: "monitor background", "ask prompt background", "ask prompt input") */
 export const shovelcssSetbordersize = (border: Str, size: Num) => {
   return block('shovelcss_setbordersize', {
     inputs: {
@@ -11054,7 +11056,7 @@ export const shovelcssSetbordersize = (border: Str, size: Num) => {
     },
   })
 }
-/** [shovelcss] setborderradius — menu values (SIZE: "monitor background", "variable value", "list value", "ask prompt background", "ask prompt button", "ask prompt input"; CORNER: "monitor background", "variable value", "list value", "ask prompt background", "ask prompt button", "ask prompt input") */
+/** `shovelcss_setborderradius` — menu values (SIZE: "monitor background", "variable value", "list value", "ask prompt background", "ask prompt button", "ask prompt input"; CORNER: "monitor background", "variable value", "list value", "ask prompt background", "ask prompt button", "ask prompt input") */
 export const shovelcssSetborderradius = (size: Num, corner: Str) => {
   return block('shovelcss_setborderradius', {
     inputs: {
@@ -11077,11 +11079,11 @@ export const shovelcssSetborderradius = (size: Num, corner: Str) => {
     },
   })
 }
-/** [shovelcss] clearCSS */
+/** `shovelcss_clearCSS` */
 export const shovelcssClearCSS = () => {
   return block('shovelcss_clearCSS', {})
 }
-/** [shovelcss] allowscrollrule — menu values (SCROLLRULE: "enabled", "disabled") */
+/** `shovelcss_allowscrollrule` — menu values (SCROLLRULE: "enabled", "disabled") */
 export const shovelcssAllowscrollrule = (scrollrule: Str) => {
   return block('shovelcss_allowscrollrule', {
     inputs: {
@@ -11091,7 +11093,7 @@ export const shovelcssAllowscrollrule = (scrollrule: Str) => {
     },
   })
 }
-/** [shovelcss] getValue — menu values (ITEM: "monitor text", "monitor background", "monitor border color", "variable value background", "variable value text", "list header background", "list footer background", "list value background", "list value text", "ask prompt background", "ask prompt button background", "ask prompt input background", "ask prompt input text", "ask prompt input border", "monitor background border width", "ask prompt background border width", "ask prompt input border width", "monitor background roundness", "variable value roundness", "list value roundness", "ask prompt background roundness", "ask prompt button roundness", "ask prompt input roundness", "ask prompt button image", "list scroll rule") */
+/** `shovelcss_getValue` — menu values (ITEM: "monitor text", "monitor background", "monitor border color", "variable value background", "variable value text", "list header background", "list footer background", "list value background", "list value text", "ask prompt background", "ask prompt button background", "ask prompt input background", "ask prompt input text", "ask prompt input border", "monitor background border width", "ask prompt background border width", "ask prompt input border width", "monitor background roundness", "variable value roundness", "list value roundness", "ask prompt background roundness", "ask prompt button roundness", "ask prompt input roundness", "ask prompt button image", "list scroll rule") */
 export const shovelcssGetValue = (item: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('shovelcss_getValue', {
     inputs: {
@@ -11106,7 +11108,7 @@ export const shovelcssGetValue = (item: Str) => {
     },
   })
 }
-/** [shovelcss] setvarpos */
+/** `shovelcss_setvarpos` */
 export const shovelcssSetvarpos = (x: Num, y: Num, nameBlock: Str) => {
   return block('shovelcss_setvarpos', {
     inputs: {
@@ -11116,7 +11118,7 @@ export const shovelcssSetvarpos = (x: Num, y: Num, nameBlock: Str) => {
     },
   })
 }
-/** [shovelcss] setlistpos */
+/** `shovelcss_setlistpos` */
 export const shovelcssSetlistpos = (x: Num, y: Num, nameBlock: Str) => {
   return block('shovelcss_setlistpos', {
     inputs: {
@@ -11128,7 +11130,7 @@ export const shovelcssSetlistpos = (x: Num, y: Num, nameBlock: Str) => {
 }
 
 // ---- Extension: shovellzcompresss (theshovel_lzString/index.js) ----
-/** [shovellzcompresss] compress — menu values (TEXT: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16"; TYPE: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16") */
+/** `shovellzcompresss_compress` — menu values (TEXT: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16"; TYPE: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16") */
 export const shovellzcompresssCompress = (text: Str, type: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'shovellzcompresss_compress',
@@ -11154,7 +11156,7 @@ export const shovellzcompresssCompress = (text: Str, type: Str) => {
     },
   )
 }
-/** [shovellzcompresss] decompress — menu values (TEXT: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16"; TYPE: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16") */
+/** `shovellzcompresss_decompress` — menu values (TEXT: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16"; TYPE: "Raw", "Base64", "EncodedURIComponent", "ArrayBuffer", "UTF16") */
 export const shovellzcompresssDecompress = (text: Str, type: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'shovellzcompresss_decompress',
@@ -11182,11 +11184,11 @@ export const shovellzcompresssDecompress = (text: Str, type: Str) => {
 }
 
 // ---- Extension: speech2text (scratch3_speech2text/index.js) ----
-/** [speech2text] listenAndWait */
+/** `speech2text_listenAndWait` */
 export const speech2textListenAndWait = () => {
   return block('speech2text_listenAndWait', {})
 }
-/** [speech2text] whenIHearHat */
+/** `speech2text_whenIHearHat` */
 export const speech2textWhenIHearHat = (phrase: Str, stack?: () => void) => {
   const res = block('speech2text_whenIHearHat', {
     inputs: { PHRASE: fromPrimitiveSource(InputType.String, phrase, '') },
@@ -11195,13 +11197,13 @@ export const speech2textWhenIHearHat = (phrase: Str, stack?: () => void) => {
   attachStack(res.id, stack)
   return res
 }
-/** [speech2text] getSpeech */
+/** `speech2text_getSpeech` */
 export const speech2textGetSpeech = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('speech2text_getSpeech', {})
 }
 
 // ---- Extension: tempVars (gsa_tempVars/index.js) ----
-/** [tempVars] setVariable */
+/** `tempVars_setVariable` */
 export const tempVarsSetVariable = (nameBlock: Str, value: Str) => {
   return block('tempVars_setVariable', {
     inputs: {
@@ -11210,7 +11212,7 @@ export const tempVarsSetVariable = (nameBlock: Str, value: Str) => {
     },
   })
 }
-/** [tempVars] changeVariable */
+/** `tempVars_changeVariable` */
 export const tempVarsChangeVariable = (nameBlock: Str, value: Num) => {
   return block('tempVars_changeVariable', {
     inputs: {
@@ -11219,35 +11221,35 @@ export const tempVarsChangeVariable = (nameBlock: Str, value: Num) => {
     },
   })
 }
-/** [tempVars] getVariable */
+/** `tempVars_getVariable` */
 export const tempVarsGetVariable = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('tempVars_getVariable', {
     inputs: { name: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [tempVars] deleteVariable */
+/** `tempVars_deleteVariable` */
 export const tempVarsDeleteVariable = (nameBlock: Str) => {
   return block('tempVars_deleteVariable', {
     inputs: { name: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [tempVars] deleteAllVariables */
+/** `tempVars_deleteAllVariables` */
 export const tempVarsDeleteAllVariables = () => {
   return block('tempVars_deleteAllVariables', {})
 }
-/** [tempVars] variableExists */
+/** `tempVars_variableExists` */
 export const tempVarsVariableExists = (nameBlock: Str) => {
   return valueBlock<HikkakuBool>('tempVars_variableExists', {
     inputs: { name: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [tempVars] allVariables */
+/** `tempVars_allVariables` */
 export const tempVarsAllVariables = (nameBlock: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('tempVars_allVariables', {
     inputs: { name: fromPrimitiveSource(InputType.String, nameBlock, '') },
   })
 }
-/** [tempVars] forEachTempVar */
+/** `tempVars_forEachTempVar` */
 export const tempVarsForEachTempVar = (
   nameBlock: Str,
   repeat: Num,
@@ -11264,13 +11266,13 @@ export const tempVarsForEachTempVar = (
 }
 
 // ---- Extension: text (scratchLab_animatedText/index.js) ----
-/** [text] setText */
+/** `text_setText` */
 export const textSetText = (text: Str) => {
   return block('text_setText', {
     inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') },
   })
 }
-/** [text] animateText — menu values (ANIMATE: "type", "rainbow", "zoom") */
+/** `text_animateText` — menu values (ANIMATE: "type", "rainbow", "zoom") */
 export const textAnimateText = (animate: Str, text: Str) => {
   return block('text_animateText', {
     inputs: {
@@ -11281,11 +11283,11 @@ export const textAnimateText = (animate: Str, text: Str) => {
     },
   })
 }
-/** [text] clearText */
+/** `text_clearText` */
 export const textClearText = () => {
   return block('text_clearText', {})
 }
-/** [text] setFont */
+/** `text_setFont` */
 export const textSetFont = (font: Str) => {
   return block('text_setFont', {
     inputs: {
@@ -11295,13 +11297,13 @@ export const textSetFont = (font: Str) => {
     },
   })
 }
-/** [text] setColor */
+/** `text_setColor` */
 export const textSetColor = (color: Str) => {
   return block('text_setColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [text] setWidth — menu values (WIDTH: "left", "center", "right"; ALIGN: "left", "center", "right") */
+/** `text_setWidth` — menu values (WIDTH: "left", "center", "right"; ALIGN: "left", "center", "right") */
 export const textSetWidth = (width: Num, align: Str) => {
   return block('text_setWidth', {
     inputs: {
@@ -11314,51 +11316,51 @@ export const textSetWidth = (width: Num, align: Str) => {
     },
   })
 }
-/** [text] rainbow */
+/** `text_rainbow` */
 export const textRainbow = (secs: Num) => {
   return block('text_rainbow', {
     inputs: { SECS: fromPrimitiveSource(InputType.Number, secs, 0) },
   })
 }
-/** [text] addLine */
+/** `text_addLine` */
 export const textAddLine = (text: Str) => {
   return block('text_addLine', {
     inputs: { TEXT: fromPrimitiveSource(InputType.String, text, '') },
   })
 }
-/** [text] setOutlineWidth */
+/** `text_setOutlineWidth` */
 export const textSetOutlineWidth = (width: Num) => {
   return block('text_setOutlineWidth', {
     inputs: { WIDTH: fromPrimitiveSource(InputType.Number, width, 0) },
   })
 }
-/** [text] setOutlineColor */
+/** `text_setOutlineColor` */
 export const textSetOutlineColor = (color: Str) => {
   return block('text_setOutlineColor', {
     inputs: { COLOR: fromPrimitiveSource(InputType.String, color, '') },
   })
 }
-/** [text] getVisible */
+/** `text_getVisible` */
 export const textGetVisible = () => {
   return valueBlock<HikkakuBool>('text_getVisible', {})
 }
-/** [text] getWidth */
+/** `text_getWidth` */
 export const textGetWidth = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getWidth', {})
 }
-/** [text] getHeight */
+/** `text_getHeight` */
 export const textGetHeight = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getHeight', {})
 }
-/** [text] getDisplayedText */
+/** `text_getDisplayedText` */
 export const textGetDisplayedText = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getDisplayedText', {})
 }
-/** [text] getRender */
+/** `text_getRender` */
 export const textGetRender = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getRender', {})
 }
-/** [text] setAlignment — menu values (ALIGN: "left", "center", "right") */
+/** `text_setAlignment` — menu values (ALIGN: "left", "center", "right") */
 export const textSetAlignment = (align: Str) => {
   return block('text_setAlignment', {
     inputs: {
@@ -11368,21 +11370,21 @@ export const textSetAlignment = (align: Str) => {
     },
   })
 }
-/** [text] setWidthValue */
+/** `text_setWidthValue` */
 export const textSetWidthValue = (width: Num) => {
   return block('text_setWidthValue', {
     inputs: { WIDTH: fromPrimitiveSource(InputType.Number, width, 0) },
   })
 }
-/** [text] resetWidth */
+/** `text_resetWidth` */
 export const textResetWidth = () => {
   return block('text_resetWidth', {})
 }
-/** [text] getLines */
+/** `text_getLines` */
 export const textGetLines = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getLines', {})
 }
-/** [text] startAnimate — menu values (ANIMATE: "type", "rainbow", "zoom") */
+/** `text_startAnimate` — menu values (ANIMATE: "type", "rainbow", "zoom") */
 export const textStartAnimate = (animate: Str) => {
   return block('text_startAnimate', {
     inputs: {
@@ -11392,7 +11394,7 @@ export const textStartAnimate = (animate: Str) => {
     },
   })
 }
-/** [text] animateUntilDone — menu values (ANIMATE: "type", "rainbow", "zoom") */
+/** `text_animateUntilDone` — menu values (ANIMATE: "type", "rainbow", "zoom") */
 export const textAnimateUntilDone = (animate: Str) => {
   return block('text_animateUntilDone', {
     inputs: {
@@ -11402,11 +11404,11 @@ export const textAnimateUntilDone = (animate: Str) => {
     },
   })
 }
-/** [text] isAnimating */
+/** `text_isAnimating` */
 export const textIsAnimating = () => {
   return valueBlock<HikkakuBool>('text_isAnimating', {})
 }
-/** [text] setAnimateDuration — menu values (ANIMATE: "rainbow", "zoom") */
+/** `text_setAnimateDuration` — menu values (ANIMATE: "rainbow", "zoom") */
 export const textSetAnimateDuration = (animate: Str, num: Num) => {
   return block('text_setAnimateDuration', {
     inputs: {
@@ -11422,7 +11424,7 @@ export const textSetAnimateDuration = (animate: Str, num: Num) => {
     },
   })
 }
-/** [text] resetAnimateDuration — menu values (ANIMATE: "rainbow", "zoom") */
+/** `text_resetAnimateDuration` — menu values (ANIMATE: "rainbow", "zoom") */
 export const textResetAnimateDuration = (animate: Str) => {
   return block('text_resetAnimateDuration', {
     inputs: {
@@ -11437,7 +11439,7 @@ export const textResetAnimateDuration = (animate: Str) => {
     },
   })
 }
-/** [text] getAnimateDuration — menu values (ANIMATE: "rainbow", "zoom") */
+/** `text_getAnimateDuration` — menu values (ANIMATE: "rainbow", "zoom") */
 export const textGetAnimateDuration = (animate: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getAnimateDuration', {
     inputs: {
@@ -11452,25 +11454,25 @@ export const textGetAnimateDuration = (animate: Str) => {
     },
   })
 }
-/** [text] setTypeDelay */
+/** `text_setTypeDelay` */
 export const textSetTypeDelay = (num: Num) => {
   return block('text_setTypeDelay', {
     inputs: { NUM: fromPrimitiveSource(InputType.Number, num, 0) },
   })
 }
-/** [text] resetTypeDelay */
+/** `text_resetTypeDelay` */
 export const textResetTypeDelay = () => {
   return block('text_resetTypeDelay', {})
 }
-/** [text] getTypeDelay */
+/** `text_getTypeDelay` */
 export const textGetTypeDelay = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getTypeDelay', {})
 }
-/** [text] textActive */
+/** `text_textActive` */
 export const textTextActive = () => {
   return valueBlock<HikkakuBool>('text_textActive', {})
 }
-/** [text] getTextAttribute — menu values (ATTRIBUTE: "type", "rainbow", "zoom") */
+/** `text_getTextAttribute` — menu values (ATTRIBUTE: "type", "rainbow", "zoom") */
 export const textGetTextAttribute = (attribute: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('text_getTextAttribute', {
     inputs: {
@@ -11482,7 +11484,7 @@ export const textGetTextAttribute = (attribute: Str) => {
 }
 
 // ---- Extension: text2speech (scratch3_text2speech/index.js) ----
-/** [text2speech] setSpeed */
+/** `text2speech_setSpeed` */
 export const text2speechSetSpeed = (speed: Num) => {
   return block('text2speech_setSpeed', {
     inputs: { SPEED: fromPrimitiveSource(InputType.Number, speed, 0) },
@@ -11490,7 +11492,7 @@ export const text2speechSetSpeed = (speed: Num) => {
 }
 
 // ---- Extension: theshovelcanvaseffects (theshovel_canvasEffects/index.js) ----
-/** [theshovelcanvaseffects] seteffect — menu values (EFFECT: "blur", "contrast", "saturation", "color shift", "brightness", "invert", "sepia", "transparency", "scale", "skew X", "skew Y", "offset X", "offset Y", "rotation", "border radius") */
+/** `theshovelcanvaseffects_seteffect` — menu values (EFFECT: "blur", "contrast", "saturation", "color shift", "brightness", "invert", "sepia", "transparency", "scale", "skew X", "skew Y", "offset X", "offset Y", "rotation", "border radius") */
 export const theshovelcanvaseffectsSeteffect = (effect: Str, number: Num) => {
   return block('theshovelcanvaseffects_seteffect', {
     inputs: {
@@ -11506,7 +11508,7 @@ export const theshovelcanvaseffectsSeteffect = (effect: Str, number: Num) => {
     },
   })
 }
-/** [theshovelcanvaseffects] changeEffect — menu values (EFFECT: "blur", "contrast", "saturation", "color shift", "brightness", "invert", "sepia", "transparency", "scale", "skew X", "skew Y", "offset X", "offset Y", "rotation", "border radius") */
+/** `theshovelcanvaseffects_changeEffect` — menu values (EFFECT: "blur", "contrast", "saturation", "color shift", "brightness", "invert", "sepia", "transparency", "scale", "skew X", "skew Y", "offset X", "offset Y", "rotation", "border radius") */
 export const theshovelcanvaseffectsChangeEffect = (
   effect: Str,
   number: Num,
@@ -11525,7 +11527,7 @@ export const theshovelcanvaseffectsChangeEffect = (
     },
   })
 }
-/** [theshovelcanvaseffects] geteffect — menu values (EFFECT: "blur", "contrast", "saturation", "color shift", "brightness", "invert", "resize rendering mode", "sepia", "transparency", "scale", "skew X", "skew Y", "offset X", "offset Y", "rotation", "border radius") */
+/** `theshovelcanvaseffects_geteffect` — menu values (EFFECT: "blur", "contrast", "saturation", "color shift", "brightness", "invert", "resize rendering mode", "sepia", "transparency", "scale", "skew X", "skew Y", "offset X", "offset Y", "rotation", "border radius") */
 export const theshovelcanvaseffectsGeteffect = (effect: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'theshovelcanvaseffects_geteffect',
@@ -11543,7 +11545,7 @@ export const theshovelcanvaseffectsGeteffect = (effect: Str) => {
     },
   )
 }
-/** [theshovelcanvaseffects] setBorder — menu values (BORDER: "dotted", "dashed", "solid", "double", "groove", "ridge", "inset", "outset", "none") */
+/** `theshovelcanvaseffects_setBorder` — menu values (BORDER: "dotted", "dashed", "solid", "double", "groove", "ridge", "inset", "outset", "none") */
 export const theshovelcanvaseffectsSetBorder = (
   border: Str,
   thick: Num,
@@ -11566,7 +11568,7 @@ export const theshovelcanvaseffectsSetBorder = (
     },
   })
 }
-/** [theshovelcanvaseffects] setImage */
+/** `theshovelcanvaseffects_setImage` */
 export const theshovelcanvaseffectsSetImage = (image: Str, amt: Num) => {
   return block('theshovelcanvaseffects_setImage', {
     inputs: {
@@ -11575,11 +11577,11 @@ export const theshovelcanvaseffectsSetImage = (image: Str, amt: Num) => {
     },
   })
 }
-/** [theshovelcanvaseffects] cleareffects */
+/** `theshovelcanvaseffects_cleareffects` */
 export const theshovelcanvaseffectsCleareffects = () => {
   return block('theshovelcanvaseffects_cleareffects', {})
 }
-/** [theshovelcanvaseffects] renderscale */
+/** `theshovelcanvaseffects_renderscale` */
 export const theshovelcanvaseffectsRenderscale = (x: Num, y: Num) => {
   return block('theshovelcanvaseffects_renderscale', {
     inputs: {
@@ -11588,7 +11590,7 @@ export const theshovelcanvaseffectsRenderscale = (x: Num, y: Num) => {
     },
   })
 }
-/** [theshovelcanvaseffects] setrendermode — menu values (EFFECT: "pixelated", "default") */
+/** `theshovelcanvaseffects_setrendermode` — menu values (EFFECT: "pixelated", "default") */
 export const theshovelcanvaseffectsSetrendermode = (effect: Str) => {
   return block('theshovelcanvaseffects_setrendermode', {
     inputs: {
@@ -11607,11 +11609,11 @@ export const theshovelcanvaseffectsSetrendermode = (effect: Str) => {
 // ---- Extension: translate (scratch3_translate/index.js) ----
 
 // ---- Extension: tw (tw/index.js) ----
-/** [tw] getLastKeyPressed */
+/** `tw_getLastKeyPressed` */
 export const twGetLastKeyPressed = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('tw_getLastKeyPressed', {})
 }
-/** [tw] getButtonIsDown — menu values (MOUSE_BUTTON: "0", "1", "2") */
+/** `tw_getButtonIsDown` — menu values (MOUSE_BUTTON: "0", "1", "2") */
 export const twGetButtonIsDown = (mouseButton: Num) => {
   return valueBlock<HikkakuBool>('tw_getButtonIsDown', {
     inputs: {
@@ -11623,11 +11625,11 @@ export const twGetButtonIsDown = (mouseButton: Num) => {
 }
 
 // ---- Extension: twFiles (tw_files/index.js) ----
-/** [twFiles] showPicker */
+/** `twFiles_showPicker` */
 export const twFilesShowPicker = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('twFiles_showPicker', {})
 }
-/** [twFiles] showPickerExtensions */
+/** `twFiles_showPickerExtensions` */
 export const twFilesShowPickerExtensions = (extension: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'twFiles_showPickerExtensions',
@@ -11638,7 +11640,7 @@ export const twFilesShowPickerExtensions = (extension: Str) => {
     },
   )
 }
-/** [twFiles] showPickerAs — menu values (as: "text", "data: URL", "array buffer") */
+/** `twFiles_showPickerAs` — menu values (as: "text", "data: URL", "array buffer") */
 export const twFilesShowPickerAs = (as: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>('twFiles_showPickerAs', {
     inputs: {
@@ -11648,7 +11650,7 @@ export const twFilesShowPickerAs = (as: Str) => {
     },
   })
 }
-/** [twFiles] showPickerExtensionsAs — menu values (extension: "text", "data: URL", "array buffer"; as: "text", "data: URL", "array buffer") */
+/** `twFiles_showPickerExtensionsAs` — menu values (extension: "text", "data: URL", "array buffer"; as: "text", "data: URL", "array buffer") */
 export const twFilesShowPickerExtensionsAs = (extension: Str, as: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'twFiles_showPickerExtensionsAs',
@@ -11664,7 +11666,7 @@ export const twFilesShowPickerExtensionsAs = (extension: Str, as: Str) => {
     },
   )
 }
-/** [twFiles] download — menu values (encoding: "text", "data: URL", "array buffer") */
+/** `twFiles_download` — menu values (encoding: "text", "data: URL", "array buffer") */
 export const twFilesDownload = (encoding: Str, text: Str, file: Str) => {
   return block('twFiles_download', {
     inputs: {
@@ -11676,7 +11678,7 @@ export const twFilesDownload = (encoding: Str, text: Str, file: Str) => {
     },
   })
 }
-/** [twFiles] setOpenMode — menu values (mode: "show modal", "open selector immediately") */
+/** `twFiles_setOpenMode` — menu values (mode: "show modal", "open selector immediately") */
 export const twFilesSetOpenMode = (mode: Str) => {
   return block('twFiles_setOpenMode', {
     inputs: {
@@ -11691,13 +11693,13 @@ export const twFilesSetOpenMode = (mode: Str) => {
     },
   })
 }
-/** [twFiles] getFileName */
+/** `twFiles_getFileName` */
 export const twFilesGetFileName = () => {
   return valueBlock<HikkakuNumber | HikkakuString>('twFiles_getFileName', {})
 }
 
 // ---- Extension: tweening (jg_tween/turbowarp.js) ----
-/** [tweening] tweenValue — menu values (DIRECTION: "in", "out", "in out") */
+/** `tweening_tweenValue` — menu values (DIRECTION: "in", "out", "in out") */
 export const tweeningTweenValue = (
   mode: Str,
   direction: Str,
@@ -11723,7 +11725,7 @@ export const tweeningTweenValue = (
 // ---- Extension: videoSensing (scratch3_video_sensing/index.js) ----
 
 // ---- Extension: xeltallivclipblend (xeltalliv_clippingblending/index.js) ----
-/** [xeltallivclipblend] setClipbox */
+/** `xeltallivclipblend_setClipbox` */
 export const xeltallivclipblendSetClipbox = (
   x1: Num,
   y1: Num,
@@ -11739,11 +11741,11 @@ export const xeltallivclipblendSetClipbox = (
     },
   })
 }
-/** [xeltallivclipblend] clearClipbox */
+/** `xeltallivclipblend_clearClipbox` */
 export const xeltallivclipblendClearClipbox = () => {
   return block('xeltallivclipblend_clearClipbox', {})
 }
-/** [xeltallivclipblend] getClipbox — menu values (PROP: "width", "height", "min x", "min y", "max x", "max y") */
+/** `xeltallivclipblend_getClipbox` — menu values (PROP: "width", "height", "min x", "min y", "max x", "max y") */
 export const xeltallivclipblendGetClipbox = (prop: Str) => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'xeltallivclipblend_getClipbox',
@@ -11756,7 +11758,7 @@ export const xeltallivclipblendGetClipbox = (prop: Str) => {
     },
   )
 }
-/** [xeltallivclipblend] setBlend — menu values (BLENDMODE: "default", "additive", "subtract", "multiply", "invert") */
+/** `xeltallivclipblend_setBlend` — menu values (BLENDMODE: "default", "additive", "subtract", "multiply", "invert") */
 export const xeltallivclipblendSetBlend = (blendmode: Str) => {
   return block('xeltallivclipblend_setBlend', {
     inputs: {
@@ -11766,14 +11768,14 @@ export const xeltallivclipblendSetBlend = (blendmode: Str) => {
     },
   })
 }
-/** [xeltallivclipblend] getBlend */
+/** `xeltallivclipblend_getBlend` */
 export const xeltallivclipblendGetBlend = () => {
   return valueBlock<HikkakuNumber | HikkakuString>(
     'xeltallivclipblend_getBlend',
     {},
   )
 }
-/** [xeltallivclipblend] setAdditiveBlend — menu values (STATE: "on", "off") */
+/** `xeltallivclipblend_setAdditiveBlend` — menu values (STATE: "on", "off") */
 export const xeltallivclipblendSetAdditiveBlend = (state: Str) => {
   return block('xeltallivclipblend_setAdditiveBlend', {
     inputs: {
@@ -11783,7 +11785,7 @@ export const xeltallivclipblendSetAdditiveBlend = (state: Str) => {
     },
   })
 }
-/** [xeltallivclipblend] getAdditiveBlend */
+/** `xeltallivclipblend_getAdditiveBlend` */
 export const xeltallivclipblendGetAdditiveBlend = () => {
   return valueBlock<HikkakuBool>('xeltallivclipblend_getAdditiveBlend', {})
 }

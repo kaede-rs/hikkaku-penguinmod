@@ -91,16 +91,16 @@ for eid in sorted(exts):
             lines.append("attachStack(res.id, stack)")
             lines.append("return res")
             kind = "hat"
-            src = f"/** [{eid}] {b['opcode']} */\nexport const {fname} = ({decl2}) => {{\n  " + "\n  ".join(lines) + "\n}"
+            src = f"/** `{full}` */\nexport const {fname} = ({decl2}) => {{\n  " + "\n  ".join(lines) + "\n}"
         elif bt == "BOOLEAN":
             lines.append(f"return valueBlock<HikkakuBool>('{full}', {init})")
-            kind = "boolean"; src = f"/** [{eid}] {b['opcode']} */\nexport const {fname} = ({decl}) => {{\n  " + "\n  ".join(lines) + "\n}"
+            kind = "boolean"; src = f"/** `{full}` */\nexport const {fname} = ({decl}) => {{\n  " + "\n  ".join(lines) + "\n}"
         elif bt == "REPORTER":
             lines.append(f"return valueBlock<HikkakuNumber | HikkakuString>('{full}', {init})")
-            kind = "reporter"; src = f"/** [{eid}] {b['opcode']} */\nexport const {fname} = ({decl}) => {{\n  " + "\n  ".join(lines) + "\n}"
+            kind = "reporter"; src = f"/** `{full}` */\nexport const {fname} = ({decl}) => {{\n  " + "\n  ".join(lines) + "\n}"
         else:
             lines.append(f"return block('{full}', {init})")
-            kind = "command"; src = f"/** [{eid}] {b['opcode']} */\nexport const {fname} = ({decl}) => {{\n  " + "\n  ".join(lines) + "\n}"
+            kind = "command"; src = f"/** `{full}` */\nexport const {fname} = ({decl}) => {{\n  " + "\n  ".join(lines) + "\n}"
         menu_notes = []
         for a in b["args"]:
             if a.get("menu"):
@@ -136,6 +136,8 @@ import type {
 // Vanilla Scratch extensions that hikkaku already ships (music, pen,
 // text2speech, translate, videoSensing) are not duplicated here.
 // Menu arguments are passed as menu shadow blocks via menuInput.
+// Doc comments show the serialized opcode as `extension_opcode`; menu
+// arguments list their accepted menu values after an em dash.
 
 type Num = PrimitiveSource<HikkakuNumber>
 type Str = PrimitiveSource<HikkakuString>
