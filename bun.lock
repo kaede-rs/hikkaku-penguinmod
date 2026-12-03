@@ -153,6 +153,16 @@
         "vite": "8.0.0-beta.14",
       },
     },
+    "examples/penguinmod-simple": {
+      "name": "@repo/example-penguinmod-simple",
+      "dependencies": {
+        "hikkaku": "workspace:*",
+      },
+      "devDependencies": {
+        "@typescript/native-preview": "^7.0.0-dev.20260127.1",
+        "vite": "8.0.0-beta.14",
+      },
+    },
     "examples/rectangle": {
       "name": "@repo/example-rectangle",
       "dependencies": {
@@ -767,6 +777,8 @@
     "@repo/example-onnx-mnist-conv": ["@repo/example-onnx-mnist-conv@workspace:examples/onnx-mnist-conv"],
 
     "@repo/example-onnx-neural-network": ["@repo/example-onnx-neural-network@workspace:examples/onnx-neural-network"],
+
+    "@repo/example-penguinmod-simple": ["@repo/example-penguinmod-simple@workspace:examples/penguinmod-simple"],
 
     "@repo/example-rectangle": ["@repo/example-rectangle@workspace:examples/rectangle"],
 
