@@ -9,7 +9,7 @@
 - `packages/testing/` provides Vitest-oriented Hikkaku + MoonScratch test helpers.
 - `examples/example1/` is the dev playground app for running the library with Vite.
 - `examples/decimal/` demonstrates V8-oriented arbitrary-precision decimal arithmetic in Scratch.
-- Root configs: `biome.json`, `tsconfig.json`, and workspace `package.json`.
+- Root configs: `bunfig.toml`, `tsconfig.json`, and workspace `package.json`.
 
 ## AGENTS.md Maintenance Policy
 - Treat every `AGENTS.md` as a living contract for agents.
@@ -20,12 +20,13 @@
 ## Build, Test, and Development Commands
 - `bun install`: install workspace dependencies.
 - `bun run dev`: start the example app in `examples/example1` via Vite.
-- `bun lint`: run lint + format checks across the repo.
-- `bun fmt`: apply formatting (use before committing).
+- `bun fmt`: apply Bun formatting (use before committing).
+- `bun check`: check formatting without writing.
+- `bun typecheck`: run the workspace type checks.
 
 ## Coding Style & Naming Conventions
 - TypeScript/ESM (`type: module`); keep exports in `packages/hikkaku/src/index.ts` and related `src/*` entrypoints.
-- Biome formatting: spaces for indentation, single quotes, and semicolons only when needed.
+- Bun formatting: spaces for indentation, single quotes, and semicolons only when needed.
 - Prefer descriptive, domain-based names (`blocks`, `compiler`, `client`) and keep file names lower-case.
 
 ## Testing Guidelines
