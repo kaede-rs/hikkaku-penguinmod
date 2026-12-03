@@ -8,6 +8,7 @@ import {
   createListMonitor,
   createVariableMonitor,
 } from './monitors'
+import { PENGUINMOD_EXTENSION_IDS } from './penguinmod-ids'
 import type {
   CostumeData,
   CostumeReference,
@@ -43,6 +44,10 @@ const isBlockObject = (
   return typeof block === 'object' && block !== null && 'opcode' in block
 }
 
+const PENGUINMOD_IDS_BY_LENGTH = [...PENGUINMOD_EXTENSION_IDS].sort(
+  (a, b) => b.length - a.length,
+)
+
 const collectExtensions = (targets: Array<sb3.Stage | sb3.Sprite>) => {
   const extensions = new Set<string>()
 
@@ -52,6 +57,15 @@ const collectExtensions = (targets: Array<sb3.Stage | sb3.Sprite>) => {
         continue
       }
 
+      // PenguinMod extension ids may contain '_' or differ in case from the
+      // opcode prefix, so match the longest known id first.
+      const known = PENGUINMOD_IDS_BY_LENGTH.find(
+        (id) => block.opcode === id || block.opcode.startsWith(`${id}_`),
+      )
+      if (known) {
+        extensions.add(known)
+        continue
+      }
       const [prefix] = block.opcode.split('_')
       if (prefix && !coreOpcodePrefixes.has(prefix)) {
         extensions.add(prefix)
@@ -266,14 +280,55 @@ export class Target<IsStage extends boolean = boolean> {
   }
 }
 
+export type ProjectTargetPlatform = 'scratch' | 'penguinmod'
+
+export interface ProjectOptions {
+  /** Output platform. Default: 'scratch'. 'penguinmod' emits PenguinMod meta/platform and extension URL/data fields. */
+  target?: ProjectTargetPlatform
+  /** URL-loaded extensions: extension id -> URL (or data URL). PenguinMod only. */
+  extensionURLs?: Record<string, string>
+  /** Arbitrary per-extension data stored in the project file. PenguinMod only. */
+  extensionsData?: Record<string, unknown>
+}
+
+export const PENGUINMOD_PLATFORM = {
+  name: 'PenguinMod',
+  url: 'https://penguinmod.com/',
+  version: 'stable',
+} as const
+
+/** PenguinMod VM version written to meta.vm (Scratch projects omit meta.vm). */
+export const PENGUINMOD_VM_VERSION = '0.2.0'
+
 export class Project {
   readonly stage: Target<true>
+  readonly targetPlatform: ProjectTargetPlatform
   #targets: Target[] = []
-  constructor() {
+  #extensionURLs: Record<string, string> = {}
+  #extensionsData: Record<string, unknown> = {}
+  constructor(options?: ProjectOptions) {
+    this.targetPlatform = options?.target ?? 'scratch'
+    this.#extensionURLs = { ...options?.extensionURLs }
+    this.#extensionsData = { ...options?.extensionsData }
     const target = new Target(true, 'Stage')
     this.stage = target
     this.#targets.push(target)
   }
+
+  /**
+   * Register a (URL-loaded) extension so its id is listed in `extensions`
+   * and, for PenguinMod projects, its URL/data are stored in
+   * `extensionURLs` / `extensionsData`.
+   */
+  registerExtension(id: string, url?: string, data?: unknown): void {
+    if (url !== undefined) this.#extensionURLs[id] = url
+    if (data !== undefined) this.#extensionsData[id] = data
+    if (!this.#registeredExtensionIds.includes(id)) {
+      this.#registeredExtensionIds.push(id)
+    }
+  }
+
+  #registeredExtensionIds: string[] = []
   createSprite(name: string, options?: SpriteOptions): Target<false> {
     const sprite = new Target(false, name, options)
     this.#targets.push(sprite)
@@ -293,22 +348,38 @@ export class Project {
     const monitors = this.#targets.flatMap((target) =>
       target.monitors.map((monitor) => cloneMonitor(monitor)),
     )
-    const extensions = collectExtensions(targets)
+    const extensions = Array.from(
+      new Set([...collectExtensions(targets), ...this.#registeredExtensionIds]),
+    ).sort()
+    const agent = `Hikkaku | ${typeof navigator !== 'undefined' ? navigator.userAgent : 'unknown'}`
     const project: sb3.ScratchProject & {
       monitors: Monitor[]
       extensions: string[]
+      extensionURLs?: Record<string, string>
+      extensionsData?: Record<string, unknown>
     } = {
       targets,
       monitors,
       extensions,
-      meta: {
+      meta: { semver: '3.0.0', agent },
+    }
+
+    if (this.targetPlatform === 'penguinmod') {
+      // PenguinMod project.json: same shape as Scratch 3.0, plus meta.vm,
+      // meta.platform and the extension URL/data tables (wiki.penguinmod.com/wiki/Project_file).
+      project.meta = {
         semver: '3.0.0',
-        agent: `Hikkaku | ${typeof navigator !== 'undefined' ? navigator.userAgent : 'unknown'}`,
-      },
+        vm: PENGUINMOD_VM_VERSION,
+        agent,
+        platform: { ...PENGUINMOD_PLATFORM },
+      } as sb3.ScratchProject['meta']
+      project.extensionURLs = { ...this.#extensionURLs }
+      project.extensionsData = { ...this.#extensionsData }
     }
 
     return project
   }
+
   getAdditionalAssets(): Map<string, Uint8Array> {
     const assets = new Map<string, Uint8Array>()
     for (const target of this.#targets) {
