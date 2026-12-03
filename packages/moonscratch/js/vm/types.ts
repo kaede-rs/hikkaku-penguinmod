@@ -4,9 +4,7 @@ type MaybePromise<T> = T | Promise<T>
 
 export type JsonPrimitive = string | number | boolean | null
 export type JsonValue =
-  | JsonPrimitive
-  | { [key: string]: JsonValue }
-  | JsonValue[]
+  JsonPrimitive | { [key: string]: JsonValue } | JsonValue[]
 export type ProjectJson = JsonValue | ScratchProject
 
 export interface VMOptions {
@@ -247,8 +245,7 @@ export type ProgramWasmBytes = Uint8Array | ArrayBuffer
 
 export type WatToWasm = (wat: string) => ProgramWasmBytes
 
-export interface CompileProjectToWasmOptions
-  extends CompileProjectToWatOptions {
+export interface CompileProjectToWasmOptions extends CompileProjectToWatOptions {
   watToWasm?: WatToWasm
 }
 
@@ -304,8 +301,7 @@ export interface CreateProgramModuleOptions {
   manifest?: ProgramManifest
 }
 
-export interface CreateProgramModuleFromProjectOptions
-  extends CompileProjectToWasmOptions {}
+export interface CreateProgramModuleFromProjectOptions extends CompileProjectToWasmOptions {}
 
 export interface PrecompileProgramForRuntimeOptions {
   program: ProgramModule
@@ -322,7 +318,8 @@ export interface CreateHeadlessVMOptions {
 }
 
 export interface CreateHeadlessVMFromProjectOptions
-  extends Omit<CreateHeadlessVMOptions, 'program'>,
+  extends
+    Omit<CreateHeadlessVMOptions, 'program'>,
     CreateProgramModuleFromProjectOptions {}
 
 export interface ScratchAssetResponse {
@@ -348,8 +345,10 @@ export interface ResolveMissingScratchAssetsOptions {
   decodeImageBytes?: DecodeImageBytes
 }
 
-export interface CreateHeadlessVMWithScratchAssetsOptions
-  extends Omit<CreateHeadlessVMFromProjectOptions, 'assets'> {
+export interface CreateHeadlessVMWithScratchAssetsOptions extends Omit<
+  CreateHeadlessVMFromProjectOptions,
+  'assets'
+> {
   projectJson: string | ProjectJson
   assets?: string | Record<string, JsonValue>
   scratchCdnBaseUrl?: string

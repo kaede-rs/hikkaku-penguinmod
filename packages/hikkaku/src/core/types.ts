@@ -35,14 +35,14 @@ export interface HikkakuBlock {
   id: string
 }
 
-export interface HikkakuReporterBlock<T extends HikkakuType = HikkakuType>
-  extends HikkakuBlock {
+export interface HikkakuReporterBlock<
+  T extends HikkakuType = HikkakuType,
+> extends HikkakuBlock {
   readonly __hikkakuType: T['__hikkakuType']
 }
 
 export type PrimitiveSource<T extends HikkakuType> =
-  | HikkakuTypeToPrimitive<T>
-  | HikkakuReporterBlock
+  HikkakuTypeToPrimitive<T> | HikkakuReporterBlock
 
 export interface VariableBase {
   id: string

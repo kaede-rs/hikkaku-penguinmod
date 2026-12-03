@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @plugin "@egoist/tailwindcss-icons";
 
 .showcase-page-content {

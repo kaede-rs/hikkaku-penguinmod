@@ -25,9 +25,7 @@ export interface ProcedureProcStringOrNumber<T = string> {
   name: T
 }
 export type ProcedureProc =
-  | ProcedureProcLabel
-  | ProcedureProcBoolean
-  | ProcedureProcStringOrNumber
+  ProcedureProcLabel | ProcedureProcBoolean | ProcedureProcStringOrNumber
 
 /**
  * Creates a label fragment used in `defineProcedure`.
@@ -107,13 +105,11 @@ export interface ProcedureReferenceBase {
 export interface ProcedureBooleanReference extends ProcedureReferenceBase {
   type: 'boolean'
 }
-export interface ProcedureStringOrNumberReference
-  extends ProcedureReferenceBase {
+export interface ProcedureStringOrNumberReference extends ProcedureReferenceBase {
   type: 'stringOrNumber'
 }
 export type ProcedureReference =
-  | ProcedureBooleanReference
-  | ProcedureStringOrNumberReference
+  ProcedureBooleanReference | ProcedureStringOrNumberReference
 
 export interface ProcedureDefinitionReference<
   T extends ProcedureProc[] = ProcedureProc[],
@@ -221,8 +217,7 @@ export const defineProcedure = <T extends ProcedureProc[]>(
       argumentids: JSON.stringify(argumentids),
       argumentnames: JSON.stringify(argumentnames),
       argumentdefaults: JSON.stringify(argumentdefaults) as unknown as (
-        | string
-        | boolean
+        string | boolean
       )[],
       warp: warp.toString() as 'true' | 'false',
     },
@@ -315,9 +310,7 @@ export const defineProcedure = <T extends ProcedureProc[]>(
  */
 export const callProcedure = (
   proccodeOrReference:
-    | string
-    | ProcedureDefinitionReference
-    | ProcedureDefinition,
+    string | ProcedureDefinitionReference | ProcedureDefinition,
   argumentIdsOrInputs:
     | string[]
     | ProcedureCallInput[]

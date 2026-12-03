@@ -26,15 +26,17 @@ export interface GoboxBooleanType extends GoboxTypeBase<boolean> {
   readonly initial: boolean
 }
 
-export interface GoboxVectorType<TElement extends GoboxTypeAny>
-  extends GoboxTypeBase<Array<GoboxValueOf<TElement>>> {
+export interface GoboxVectorType<
+  TElement extends GoboxTypeAny,
+> extends GoboxTypeBase<Array<GoboxValueOf<TElement>>> {
   readonly tag: 'vector'
   readonly element: TElement
   readonly length: number
 }
 
-export interface GoboxStructType<TFields extends Record<string, GoboxTypeAny>>
-  extends GoboxTypeBase<{ [K in keyof TFields]: GoboxValueOf<TFields[K]> }> {
+export interface GoboxStructType<
+  TFields extends Record<string, GoboxTypeAny>,
+> extends GoboxTypeBase<{ [K in keyof TFields]: GoboxValueOf<TFields[K]> }> {
   readonly tag: 'struct'
   readonly fields: TFields
   readonly fieldOrder: Array<Extract<keyof TFields, string>>
@@ -49,9 +51,7 @@ export type GoboxTypeAny =
   | GoboxStructType<Record<string, GoboxTypeAny>>
 
 export type GoboxPrimitiveType =
-  | GoboxNumberType
-  | GoboxStringType
-  | GoboxBooleanType
+  GoboxNumberType | GoboxStringType | GoboxBooleanType
 
 export type GoboxTypeInitial<TType extends GoboxTypeAny> =
   TType extends GoboxNumberType

@@ -8,10 +8,7 @@ import type {
 } from '../core/types'
 
 export type PenColorParam =
-  | 'color'
-  | 'saturation'
-  | 'brightness'
-  | 'transparency'
+  'color' | 'saturation' | 'brightness' | 'transparency'
 
 /**
  * Clears all pen marks.

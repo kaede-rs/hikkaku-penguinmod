@@ -44,13 +44,7 @@ export const getMouseY = () => {
 }
 
 export type CurrentMenu =
-  | 'year'
-  | 'month'
-  | 'date'
-  | 'dayofweek'
-  | 'hour'
-  | 'minute'
-  | 'second'
+  'year' | 'month' | 'date' | 'dayofweek' | 'hour' | 'minute' | 'second'
 export type DragMode = 'draggable' | 'not draggable'
 
 /**

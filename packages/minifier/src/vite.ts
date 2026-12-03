@@ -2,8 +2,7 @@ import type { PluginOption } from 'vite'
 import type { MinifyScratchProjectOptions } from './minify'
 import { minifyScratchProjectJson } from './minify'
 
-export interface ScratchProjectMinifierPluginOptions
-  extends MinifyScratchProjectOptions {
+export interface ScratchProjectMinifierPluginOptions extends MinifyScratchProjectOptions {
   include?: Array<string | RegExp>
 }
 

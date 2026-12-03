@@ -1,7 +1,4 @@
-export type {
-  MinifyScratchProjectOptions,
-  ScratchProjectLike,
-} from './minify'
+export type { MinifyScratchProjectOptions, ScratchProjectLike } from './minify'
 export {
   defaultMinifyScratchProjectOptions,
   minifyScratchProject,

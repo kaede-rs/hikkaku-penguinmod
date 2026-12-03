@@ -173,14 +173,13 @@ type NormalizeImplMethods<
   TFields extends StructFields,
   TMethods extends Record<string, unknown>,
 > = {
-  [K in keyof TMethods as K extends 'constructor'
-    ? never
-    : K]: NormalizeImplMethod<TFields, TMethods[K]>
+  [
+    K in keyof TMethods as K extends 'constructor' ? never : K
+  ]: NormalizeImplMethod<TFields, TMethods[K]>
 }
 
 type ImplConstructorHandler<TFields extends StructFields> =
-  | ((ctx: { self: ImplSelf<TFields> }) => void)
-  | (() => void)
+  ((ctx: { self: ImplSelf<TFields> }) => void) | (() => void)
 
 type ImplConstructorInput<TFields extends StructFields> = {
   constructor?: ImplConstructorHandler<TFields> | unknown
@@ -233,9 +232,9 @@ type ImplFunctionInputLike =
   | DefineFunctionInput<FunctionArgSpec, GoboxPrimitiveTypeLike>
 
 type ImplNonFunctionMethodsInput<TMethods extends Record<string, unknown>> = {
-  [K in keyof TMethods as K extends 'constructor'
-    ? never
-    : K]: TMethods[K] extends ImplFunctionInputLike ? never : unknown
+  [
+    K in keyof TMethods as K extends 'constructor' ? never : K
+  ]: TMethods[K] extends ImplFunctionInputLike ? never : unknown
 }
 
 type ImplMethodCarrier<

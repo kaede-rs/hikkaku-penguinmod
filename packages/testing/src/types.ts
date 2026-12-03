@@ -27,10 +27,7 @@ type HikkakuProjectLike = {
  * Acceptable project inputs for test helpers.
  */
 export type HikkakuProjectInput =
-  | string
-  | ScratchProject
-  | HikkakuProject
-  | HikkakuProjectLike
+  string | ScratchProject | HikkakuProject | HikkakuProjectLike
 
 /**
  * Reference object for identifying a Scratch variable by id.
@@ -53,8 +50,7 @@ type ScratchAssetCreateOptions = Omit<
 >
 
 export interface ProjectHarnessOptions
-  extends RuntimeCreateOptions,
-    ScratchAssetCreateOptions {
+  extends RuntimeCreateOptions, ScratchAssetCreateOptions {
   /**
    * Whether to call `greenFlag` after harness creation.
    * @default true

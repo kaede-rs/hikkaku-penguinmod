@@ -127,8 +127,7 @@ const normalizePackageManager = (
 }
 
 const detectPackageManagerFromRuntimeFallback = ():
-  | PackageManager
-  | undefined => {
+  PackageManager | undefined => {
   if (process.versions?.bun) return 'bun'
   if (process.versions?.deno) return 'deno'
 

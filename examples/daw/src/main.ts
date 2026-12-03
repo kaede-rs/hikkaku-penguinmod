@@ -457,9 +457,7 @@ const PIXEL_FONT_GLYPHS = [
 ]
 
 type NumberSource =
-  | number
-  | ReturnType<typeof add>
-  | ReturnType<typeof getItemOfList>
+  number | ReturnType<typeof add> | ReturnType<typeof getItemOfList>
 type ColorSource = string | ReturnType<typeof getItemOfList>
 
 const toNumberSource = (value: NumberSource): ReturnType<typeof add> => {

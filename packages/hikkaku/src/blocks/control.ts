@@ -14,10 +14,7 @@ import type {
 } from '../core/types'
 
 export type StopOption =
-  | 'all'
-  | 'this script'
-  | 'other scripts in sprite'
-  | 'other scripts in stage'
+  'all' | 'this script' | 'other scripts in sprite' | 'other scripts in stage'
 
 /**
  * Repeats enclosed blocks a fixed number of times.

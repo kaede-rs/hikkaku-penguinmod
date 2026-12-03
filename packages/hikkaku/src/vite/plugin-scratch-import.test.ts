@@ -39,9 +39,7 @@ type LoadHook = (
   options?: { ssr?: boolean },
 ) => Promise<LoadReturn> | LoadReturn
 type LoadReturn =
-  | string
-  | null
-  | { code: string; map?: unknown; format?: unknown }
+  string | null | { code: string; map?: unknown; format?: unknown }
 
 type LoadHookResult = Awaited<ReturnType<LoadHook>>
 
@@ -72,9 +70,7 @@ describe('vite/plugin-scratch-import', () => {
     await writeFile(asset, '<svg></svg>')
 
     const resolveIdHook = plugin.resolveId as
-      | ResolveIdHook
-      | { handler: ResolveIdHook }
-      | undefined
+      ResolveIdHook | { handler: ResolveIdHook } | undefined
     const resolveIdTarget =
       typeof resolveIdHook === 'function'
         ? resolveIdHook

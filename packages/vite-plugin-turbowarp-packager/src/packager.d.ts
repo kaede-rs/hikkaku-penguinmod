@@ -76,10 +76,7 @@ declare module '@turbowarp/packager' {
       windowMode: 'window' | 'maximize' | 'fullscreen'
       version: string
       escapeBehavior:
-        | 'unfullscreen-only'
-        | 'unfullscreen-or-exit'
-        | 'exit-only'
-        | 'none'
+        'unfullscreen-only' | 'unfullscreen-or-exit' | 'exit-only' | 'none'
       windowControls: 'default' | 'frameless'
       backgroundThrottling: boolean
     }

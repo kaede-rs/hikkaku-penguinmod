@@ -9,18 +9,18 @@ import {
 } from './videosensing'
 
 describe('blocks/videosensing', () => {
-  test.each([
-    'stage',
-    'Stage',
-  ] as const)('serializes %s as the Scratch stage menu value', (subject) => {
-    const blocks = createBlocks(() => {
-      say(videoOn('motion', subject))
-    })
-    const menu = Object.values(blocks).find(
-      (block) => block.opcode === 'videoSensing_menu_SUBJECT',
-    )
-    expect(menu?.fields?.SUBJECT).toEqual(['Stage', null])
-  })
+  test.each(['stage', 'Stage'] as const)(
+    'serializes %s as the Scratch stage menu value',
+    (subject) => {
+      const blocks = createBlocks(() => {
+        say(videoOn('motion', subject))
+      })
+      const menu = Object.values(blocks).find(
+        (block) => block.opcode === 'videoSensing_menu_SUBJECT',
+      )
+      expect(menu?.fields?.SUBJECT).toEqual(['Stage', null])
+    },
+  )
 
   test('creates video sensing extension blocks', () => {
     const blocks = createBlocks(() => {

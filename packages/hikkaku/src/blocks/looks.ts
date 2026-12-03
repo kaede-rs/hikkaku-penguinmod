@@ -13,13 +13,7 @@ import type {
 } from '../core/types'
 
 export type LookEffect =
-  | 'color'
-  | 'fisheye'
-  | 'whirl'
-  | 'pixelate'
-  | 'mosaic'
-  | 'brightness'
-  | 'ghost'
+  'color' | 'fisheye' | 'whirl' | 'pixelate' | 'mosaic' | 'brightness' | 'ghost'
 
 export type FrontBack = 'front' | 'back'
 export type ForwardBackward = 'forward' | 'backward'
